@@ -4,7 +4,6 @@ import json
 import math
 
 import numpy as np
-from scipy.stats import t
 
 from ix_extension_data import GAMES, OUT
 from ix_extension_records import read_record, shard
@@ -24,6 +23,8 @@ def primary(results) -> np.ndarray:
 
 
 def allocate() -> None:
+    from scipy.stats import t
+
     pilot = {}
     for game in GAMES:
         values = []
@@ -58,9 +59,30 @@ def allocate() -> None:
         pilots={k: v.tolist() for k, v in pilot.items()},
     )
     path = OUT / "allocation.json"
-    if path.exists() and json.loads(path.read_text()) != json.loads(json.dumps(record)):
-        raise ValueError("Existing allocation differs")
-    path.write_text(json.dumps(record, indent=2) + "\n")
+    if path.exists():
+        saved = json.loads(path.read_text())
+        for key in (
+            "n",
+            "first",
+            "last",
+            "minimum",
+            "primary",
+            "target_halfwidth",
+            "margin_multiplier",
+        ):
+            if saved[key] != record[key]:
+                raise ValueError(f"Existing allocation differs in {key}")
+        for game in GAMES:
+            np.testing.assert_allclose(
+                pilot[game], saved["pilots"][game], rtol=0, atol=1e-14
+            )
+        np.testing.assert_allclose(sd, saved["expanded_pilot_sd"], rtol=1e-12)
+        for count, value in record["projected_halfwidth"].items():
+            np.testing.assert_allclose(
+                value, saved["projected_halfwidth"][str(count)], rtol=1e-9
+            )
+    else:
+        path.write_text(json.dumps(record, indent=2) + "\n")
     print(n, record["projected_halfwidth"])
 
 

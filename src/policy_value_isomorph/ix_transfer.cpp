@@ -252,59 +252,52 @@ struct Simulator : Game {
     return layers;
   }
 
-  void encode(State s, float *x) const {
-    for (int j = 0; j < n; j++)
-      x[j] = bool(s[0] & bit(j)) - int(bool(s[1] & bit(j)));
-    x[n] = 1 - 2 * int(s[2]);
-  }
-  static void propagate(const Layer &l, int model, const float *x, float *out,
-                        bool final) {
-    const float *weights =
-        l.w + (l.models == 1 ? 0 : model * l.outputs * (l.inputs + 1));
-    for (int o = 0; o < l.outputs; o++) {
-      auto w = weights + o * (l.inputs + 1);
-      float val = w[l.inputs];
-#pragma omp simd reduction(+ : val)
-      for (int j = 0; j < l.inputs; j++)
-        val += w[j] * x[j];
-      out[o] = final ? val : std::max(val, 0.f);
-    }
-  }
-
-  static int best_move(unsigned offered, const float *values) {
+  // Reuse the same floating-point sums for simulated play and enumerated move
+  // tables. Factoring a dot product differently can reorder nearly tied moves.
+  int select_move(const std::vector<Layer> &layers, int model, State s,
+                  unsigned offered) const {
     int a = first(offered);
+    float buf[2][128];
+    for (int j = 0; j < n; j++)
+      buf[0][j] = bool(s[0] & bit(j)) - int(bool(s[1] & bit(j)));
+    buf[0][n] = 1 - 2 * int(s[2]);
+    int k = 0;
+    for (auto &l : layers) {
+      const float *weights =
+          l.w + (l.models == 1 ? 0 : model * l.outputs * (l.inputs + 1));
+      for (int o = 0; o < l.outputs; o++) {
+        auto w = weights + o * (l.inputs + 1);
+        float val = w[l.inputs];
+#pragma omp simd reduction(+ : val)
+        for (int j = 0; j < l.inputs; j++)
+          val += w[j] * buf[k][j];
+        buf[1 - k][o] = (&l == &layers.back()) ? val : std::max(val, 0.f);
+      }
+      k = 1 - k;
+    }
     for (unsigned z = offered; z; z &= z - 1) {
       int j = first(z);
-      if (values[j] > values[a])
+      if (buf[k][j] > buf[k][a])
         a = j;
     }
     return a;
   }
 
-  // All direct readers for one representation share their hidden computation.
   Arr<int> direct_choices(const std::vector<Arr<float>> &packed, int count,
                           const std::vector<State> &boards) const {
     auto layers = unpack(packed, count);
-    if (layers.empty() || layers.size() > 2 ||
-        (layers.size() == 2 && layers.front().models != 1))
+    if (layers.empty())
       throw std::invalid_argument(
-          "expected a shared representation and an affine move readout");
+          "a deterministic move table requires fitted weights");
     Arr<int> table({count, int(boards.size())});
     auto choices = table.mutable_unchecked<2>();
 #pragma omp parallel for schedule(static)
     for (int i = 0; i < int(boards.size()); i++) {
-      float x[128], h[128], score[128];
-      encode(boards[i], x);
       unsigned legal = moves(boards[i]);
-      if (layers.size() == 2)
-        propagate(layers.front(), 0, x, h, false);
-      for (int p = 0; p < count; p++) {
-        if (bits(legal) > 1) {
-          propagate(layers.back(), p, layers.size() == 2 ? h : x, score, true);
-          choices(p, i) = best_move(legal, score);
-        } else
-          choices(p, i) = legal ? first(legal) : 0;
-      }
+      for (int p = 0; p < count; p++)
+        choices(p, i) = bits(legal) > 1
+                            ? select_move(layers, p, boards[i], legal)
+                            : (legal ? first(legal) : 0);
     }
     return table;
   }
@@ -341,16 +334,8 @@ struct Simulator : Game {
               a = pick(offered, keys[i] + 193 * length);
             else if (bits(offered) > 1 && layers.empty())
               a = pick(offered, scramble(keys[i] + 247) + 193 * length);
-            else if (bits(offered) > 1) {
-              float buf[2][128];
-              encode(s, buf[0]);
-              int k = 0;
-              for (const auto &l : layers) {
-                propagate(l, p, buf[k], buf[1 - k], &l == &layers.back());
-                k = 1 - k;
-              }
-              a = best_move(offered, buf[k]);
-            }
+            else if (bits(offered) > 1)
+              a = select_move(layers, p, s, offered);
             State c = step(s, a);
             unsigned after = moves(c);
             if (target[p] >= 16 && target[p] < 19)

@@ -33,6 +33,26 @@ def test_archived_case_totals_and_primary_repetitions():
         }
 
 
+def test_enumeration_matches_independent_saved_player_calculation():
+    d = OUT / "tictactoe" / "b100"
+    # Catalog order is win, lose, random prizes A, fork, raw cells for this check.
+    ids = [0, 1, 14, 16, 32]
+    with np.load(d / "checks.npz") as independently_evaluated:
+        for arm in ("sampled", "exact"):
+            with (
+                np.load(d / arm / "enumerated.npz") as exact,
+                np.load(d / arm / "group.npz") as data,
+            ):
+                sampled = data["direct"][ids, :, :6, 0].sum(-1) / 96
+                np.testing.assert_allclose(
+                    exact["held96"][ids] - sampled,
+                    independently_evaluated["enumerated_minus_played_" + arm],
+                    atol=1e-7,
+                    rtol=0,
+                )
+                assert exact["refitted_case_differences"] == 0
+
+
 @pytest.mark.skipif(
     sys.platform != "linux",
     reason="The native research simulator uses a Linux OpenMP C++ toolchain",

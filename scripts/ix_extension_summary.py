@@ -16,6 +16,7 @@ from ix_extension_data import (
 )
 from phase_ix_statistics import estimate, export, holm
 from ix_extension_records import read_record
+from ix_extension_rankings import write_rankings
 
 SOURCES = TEACHERS + ["cells", "menu", "random", "shared_matched", "shared_all"]
 PANELS = {
@@ -81,6 +82,17 @@ def read_groups(game: str, arm: str, blocks: range) -> dict[str, np.ndarray]:
             with read_record(d / arm / "enumerated.npz") as exact:
                 for k in ["held96", "held192", "initial"]:
                     arrays["enumerated_" + k].append(exact[k])
+                for k in ["refitted_case_differences", "replay_cases"]:
+                    arrays[k].append(exact[k])
+                arrays["first_refit_differences"].append(
+                    exact.get(
+                        "first_refit_differences", exact["refitted_case_differences"]
+                    )
+                )
+                previous = exact.get("previous_held96", exact["held96"])
+                arrays["largest_recheck_shift"].append(
+                    np.max(np.abs(previous - exact["held96"]))
+                )
     return {k: np.stack(v) for k, v in arrays.items()}
 
 
@@ -121,6 +133,8 @@ def write_tables(blocks: range, destination) -> None:
     calibration_comparison = []
     source_decisions = []
     exact_play = []
+    rank_uncertainty = []
+    replay = {}
     tictactoe_sample = None
     for game, arm in ARM_LIST:
         data = read_groups(game, arm, blocks)
@@ -129,7 +143,46 @@ def write_tables(blocks: range, destination) -> None:
             return dict(game=game, arm=arm, **more)
 
         direct = data["direct"]
+        # Every teacher is resampled on exactly the same independent groups.
+        rng = np.random.default_rng(8715)
+        sample_weights = rng.multinomial(
+            len(blocks), np.full(len(blocks), 1 / len(blocks)), size=10000
+        )
+        for panel in ("all44", "other43"):
+            block_scores = direct[:, :32, PANELS[panel]].mean(-1)
+            draws = (sample_weights @ block_scores) / len(blocks)
+            resampled_ranks = rankdata(-draws, method="average", axis=1)
+            observed = rankdata(-block_scores.mean(0), method="average")
+            for j, teacher in enumerate(TEACHERS):
+                ranks = resampled_ranks[:, j]
+                lo, median, hi = np.quantile(
+                    ranks, [0.025, 0.5, 0.975], method="inverted_cdf"
+                )
+                rank_uncertainty.append(
+                    keys(
+                        panel=panel,
+                        teacher=teacher,
+                        observed_rank=observed[j],
+                        rank_lo=lo,
+                        rank_median=median,
+                        rank_hi=hi,
+                        first_draws=int((ranks == 1).sum()),
+                        draws=len(draws),
+                        independent_groups=len(blocks),
+                    )
+                )
         if game == "tictactoe":
+            replay[arm] = {
+                k: int(data[k].sum())
+                for k in [
+                    "first_refit_differences",
+                    "refitted_case_differences",
+                    "replay_cases",
+                ]
+            }
+            replay[arm]["largest_single_group_teacher_job_prize_shift"] = float(
+                data["largest_recheck_shift"].max()
+            )
             for panel, ids in PANELS.items():
                 for mode in ["held96", "held192", "initial"]:
                     v = data["enumerated_" + mode][:, :, ids].mean(-1)
@@ -397,9 +450,22 @@ def write_tables(blocks: range, destination) -> None:
         export(destination / (title + ".tsv"), rows)
     export(destination / "label_error.tsv", calibration)
     export(destination / "fit.tsv", fitting)
+    export(destination / "rank_uncertainty.tsv", rank_uncertainty)
     (destination / "retention.json").write_text(
         json.dumps(measurements, indent=2) + "\n"
     )
+    inventory = dict(
+        groups_per_game=len(blocks),
+        group_ids=list(blocks),
+        teachers=len(TEACHERS),
+        fixed_jobs=32,
+        new_jobs_per_group=12,
+        held_starts_per_group=96,
+        initial_starts_per_group=32,
+        tic_tac_toe_direct_replay=replay,
+    )
+    (destination / "inventory.json").write_text(json.dumps(inventory, indent=2) + "\n")
+    write_rankings(destination)
 
 
 if __name__ == "__main__":

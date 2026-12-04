@@ -43,20 +43,28 @@ def evaluate(g, terminal, flow, actions, roots, seats):
 
 
 @torch.no_grad()
-def enumerate_group(b: int, arm: str) -> None:
+def enumerate_group(
+    b: int, arm: str, retry_differences: bool = False, rebuild: bool = False
+) -> None:
     game = "tictactoe"
     d = OUT / game / f"b{b:03d}" / arm
     dest = d / "enumerated.npz"
+    original = None
     if dest.exists():
-        return
+        with np.load(dest) as saved:
+            if not rebuild and (
+                not retry_differences or not int(saved["refitted_case_differences"])
+            ):
+                return
+            original = dict(saved)
     engine, data = prepare(game, b)
     g, term, flow = tic_tables(engine)
     nets = {
         n: restore(d / (n + ".npz")) for n in ("single", "shared_matched", "shared_all")
     }
     x = tensor(data["x"])
-    q = tensor(data["exact" if arm == "exact" else "q"])
     mask = tensor(data["mask"])
+    q = tensor(data["exact" if arm == "exact" else "q"])
     reps = representations(x, mask, game, b, nets)
     states = tic_states()
     lookup = {tuple(s): i for i, s in enumerate(states)}
@@ -83,18 +91,41 @@ def enumerate_group(b: int, arm: str) -> None:
             )
             diffs += np.count_nonzero(np.any(replay != played[j], axis=2))
             choices.append(engine.direct_choices(layers, 44, states))
-            if len(choices) == 5 or j == len(reps) - 1:
-                records.extend(evaluate(g, term, flow, np.stack(choices), ids, seats))
-                choices.clear()
+    for start in range(0, len(choices), 5):
+        records.extend(
+            evaluate(g, term, flow, np.stack(choices[start : start + 5]), ids, seats)
+        )
     scores = np.asarray(records)
-    np.savez_compressed(
-        dest,
+    estimates = dict(
         held96=scores[:, :, :96].mean(-1),
         held192=scores[:, :, 96:-2].mean(-1),
         initial=scores[:, :, -2:].mean(-1),
+    )
+    extra = {}
+    if original is not None:
+        previous_count = int(original["refitted_case_differences"])
+        if diffs > previous_count:
+            raise ValueError(
+                f"Replay of {b}/{arm} differs on {diffs} games (previous {previous_count})"
+            )
+        if diffs == previous_count and all(
+            np.array_equal(original[k], v) for k, v in estimates.items()
+        ):
+            return
+        print(b, arm, "refit discrepancies", previous_count, "to", diffs, flush=True)
+        extra["first_refit_differences"] = original.get(
+            "first_refit_differences", original["refitted_case_differences"]
+        )
+        extra["previous_held96"] = original.get("previous_held96", original["held96"])
+    staging = dest.with_suffix(".part.npz")
+    np.savez_compressed(
+        staging,
+        **estimates,
         refitted_case_differences=diffs,
         replay_cases=played.shape[0] * played.shape[1] * played.shape[2],
+        **extra,
     )
+    staging.replace(dest)
 
 
 if __name__ == "__main__":
@@ -102,6 +133,16 @@ if __name__ == "__main__":
     p.add_argument("begin", type=int)
     p.add_argument("end", type=int)
     p.add_argument("--follow", action="store_true")
+    p.add_argument(
+        "--retry-differences",
+        action="store_true",
+        help="Recheck refits against the original archived game records",
+    )
+    p.add_argument(
+        "--rebuild-tables",
+        action="store_true",
+        help="Independently refit, replay and enumerate every move table in the range",
+    )
     args = p.parse_args()
     torch.set_num_threads(1)
     for b in range(args.begin, args.end + 1):
@@ -111,4 +152,4 @@ if __name__ == "__main__":
                 not path.exists() or time.time() - path.stat().st_mtime < 3
             ):
                 time.sleep(4)
-            enumerate_group(b, arm)
+            enumerate_group(b, arm, args.retry_differences, args.rebuild_tables)

@@ -15,7 +15,9 @@ import torch
 from phase_ix_game import NAMES, GROUPS, graph, rewards, rng, solve
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "experiments/phase_ix_extension"
+OUT = Path(
+    os.environ.get("PVI_IX_EXTENSION_OUTPUT", ROOT / "experiments/phase_ix_extension")
+)
 GAMES = ["tictactoe", "connect4", "reversi4"]
 TEACHERS = NAMES + [
     "fork",
