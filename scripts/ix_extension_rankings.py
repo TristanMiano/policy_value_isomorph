@@ -71,6 +71,9 @@ def write_rankings(directory: Path) -> None:
         "Scores show the mean and sample standard deviation (SD) across groups in earned-prize units. The difference is the listed teacher minus ordinary winning on matched jobs, starts and opponents. It shows mean ± SD and the individual paired 95% confidence interval. Rankings order the measured means. A p-value measures how extreme the paired difference is under a zero-mean model. The source table gives numerical p-values and Holm-adjusted values across all examined rank comparisons. [Scores and p-values](rankings.tsv) · [Three-game interpretation](../../../PHASE_IX_EXTENSION.md)",
     ]
     out.append(
+        "The same completed games can receive different prizes from these rules. The guide measures how closely each reward orders wins and losses and how often its trained player wins. [Definitions and measurements for all 32 rewards](../REWARD_GUIDE.md)"
+    )
+    out.append(
         "To measure how much winning's rank varies, we also drew 10,000 resamples of the whole independent groups with replacement, keeping all teachers paired. The central 95% range is the 2.5th through 97.5th percentiles of its rank in those resamples. [Rank distributions for every teacher](rank_uncertainty.tsv)"
     )
     for game, arm, title in [

@@ -10,7 +10,29 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from ix_extension_archive import summarize_cases
 from ix_extension_calibrate import short_planner, tic_tables
 from ix_extension_data import OUT, build, exact_labels, graph, rewards, solve
+from ix_extension_reward_similarity import group_measures
 from policy_value_isomorph.connect_four import ConnectFourState
+
+
+def test_same_game_reward_ordering_and_payment_distance():
+    outcomes = np.array([1, 1, 0, -1, 1, -1, -1, -1])
+    seats = np.repeat([0, 1], 4)
+    games = np.zeros((4, 8, 3))
+    games[:, :, 1] = outcomes
+    games[:, :, 0] = np.stack([outcomes, -outcomes, outcomes == 0, 0.25 * outcomes])
+    own = np.zeros((4, 8, 5))
+    own[0, :6, 1] = 12
+    own[1, :6, 1] = 4
+    m = group_measures(games, seats, own)
+    np.testing.assert_allclose(m["win_loss"], [100, 0, 50, 100])
+    np.testing.assert_allclose(m["all_outcomes"], [100, 0, 45, 100])
+    np.testing.assert_array_equal(m["ties"], [0, 0, 100, 0])
+    np.testing.assert_array_equal(m["pair_counts"], [[2, 5], [3, 3]])
+    np.testing.assert_array_equal(
+        m["win_loss_pair_counts"][:, 2], [[0, 2, 0], [0, 3, 0]]
+    )
+    np.testing.assert_allclose(m["absolute_error"], [0, 1.75, 1, 0.75 * 7 / 8])
+    np.testing.assert_array_equal(m["win_rate_difference"], [0, -50, -75, -75])
 
 
 def test_archived_case_totals_and_primary_repetitions():
