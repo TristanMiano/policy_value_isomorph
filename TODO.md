@@ -661,7 +661,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Start with a reproducible Gymnasium-class task such as Pendulum; avoid MuJoCo as the first dependency.
   - **Done when:** scripted and trained deterministic/stochastic controllers are available.
 
-- [ ] **85. Recover continuous action-energy landscapes.**
+- [x] **85. Recover continuous action-energy landscapes.**
+  - Completed 2026-12-03. Compared four torque scores on fresh states and complete episodes over 16 independent originals. Tested local slope and curvature against known cases and plotted the action and angle slices. [Protocol](experiments/phase_vi/PROTOCOL.md) · [Measurements](experiments/phase_vi/control/summary.json) · [Slices](experiments/phase_vi/control/slices.png)
   - Compare exact distance-to-action encodings, local policy distillation, sampled candidate rankings, and return critics.
   - **Done when:** 1D/2D slices and local geometry metrics are validated.
 

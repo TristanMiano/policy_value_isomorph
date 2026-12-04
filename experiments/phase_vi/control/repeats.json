@@ -1,0 +1,2866 @@
+[
+ {
+  "seed": 1110000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1110100,
+    "init_seed": 1110102,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.029632268627042924,
+      "return40": -41.18028593396227,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999922,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05908450755974106,
+      "return40": -39.68899630920999,
+      "menu_error": 0.045967534268987774,
+      "curvature": -1.9999999999999971,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.08989407936607936,
+      "return40": -42.09806397148435,
+      "menu_error": 0.03861316538864954,
+      "curvature": -1.9999999999999987,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4326015587099075,
+      "return40": -31.838829361365214,
+      "menu_error": 0.17678045583451812,
+      "curvature": -0.12251289419644429,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -40.496184175883705,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1110100,
+    "init_seed": 1110103,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.029632268627042924,
+      "return40": -41.18028593396227,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999922,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05908450755974106,
+      "return40": -39.68899630920999,
+      "menu_error": 0.045967534268987774,
+      "curvature": -1.9999999999999971,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.0941858523720593,
+      "return40": -39.47508760777365,
+      "menu_error": 0.02213661260213763,
+      "curvature": -2.0000000000000018,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4337776678153949,
+      "return40": -32.19571553231805,
+      "menu_error": 0.18294560713125735,
+      "curvature": -0.12359459618044429,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -40.496184175883705,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1110110,
+    "init_seed": 1110112,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.02982693381941872,
+      "return40": -42.50082194662696,
+      "menu_error": 0.0,
+      "curvature": -1.999999999999993,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05817333637339568,
+      "return40": -40.382102034197985,
+      "menu_error": 0.026145258919211684,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.10113590711295176,
+      "return40": -38.53193987281289,
+      "menu_error": 0.011947754972971092,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.4828445867745246,
+      "return40": -31.832595752783828,
+      "menu_error": 0.1740397491367475,
+      "curvature": -0.12378700531724822,
+      "slope_agreement": 0.99375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -41.463422075363106,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1110110,
+    "init_seed": 1110113,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.02982693381941872,
+      "return40": -42.50082194662696,
+      "menu_error": 0.0,
+      "curvature": -1.999999999999993,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05817333637339568,
+      "return40": -40.382102034197985,
+      "menu_error": 0.026145258919211684,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.08590626509234803,
+      "return40": -56.553021603120094,
+      "menu_error": 0.009149774874863945,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.36430796533559195,
+      "return40": -31.830221954491094,
+      "menu_error": 0.09021467269778834,
+      "curvature": -0.12356883680041113,
+      "slope_agreement": 0.99375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -41.463422075363106,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.036458333333333336,
+   "menu": 0.0666232638888889,
+   "return": 0.125
+  }
+ },
+ {
+  "seed": 1111000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1111100,
+    "init_seed": 1111102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028571396959869377,
+      "return40": -47.45860016495457,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999882,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.06056929554125077,
+      "return40": -43.62162441884397,
+      "menu_error": 0.037038819674953725,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.07669541848585817,
+      "return40": -36.03687711668179,
+      "menu_error": 0.02941130020799848,
+      "curvature": -2.0000000000000044,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4018820459334038,
+      "return40": -36.04197288462921,
+      "menu_error": 0.16898978117379054,
+      "curvature": -0.12497182845795352,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -46.0924730123326,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1111100,
+    "init_seed": 1111103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028571396959869377,
+      "return40": -47.45860016495457,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999882,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.06056929554125077,
+      "return40": -43.62162441884397,
+      "menu_error": 0.037038819674953725,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.08310625601885405,
+      "return40": -59.3611697238374,
+      "menu_error": 0.026530955509885545,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.401829816736912,
+      "return40": -39.37606336767678,
+      "menu_error": 0.1830469937598829,
+      "curvature": -0.1248746864382853,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -46.0924730123326,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1111110,
+    "init_seed": 1111112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.027639685126681746,
+      "return40": -46.39672241233155,
+      "menu_error": 0.0,
+      "curvature": -1.999999999999989,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05600969803374624,
+      "return40": -40.91040420164571,
+      "menu_error": 0.021820890726712804,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.08867691942417791,
+      "return40": -43.58675800110428,
+      "menu_error": 0.018303318518413953,
+      "curvature": -1.9999999999999958,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.44353075866672176,
+      "return40": -28.39920766893668,
+      "menu_error": 0.2115624525494308,
+      "curvature": -0.12809937668714694,
+      "slope_agreement": 0.94375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -45.17352883593015,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1111110,
+    "init_seed": 1111113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.027639685126681746,
+      "return40": -46.39672241233155,
+      "menu_error": 0.0,
+      "curvature": -1.999999999999989,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05600969803374624,
+      "return40": -40.91040420164571,
+      "menu_error": 0.021820890726712804,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.0825567120122717,
+      "return40": -45.51140575722516,
+      "menu_error": 0.02609135883927476,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.3828383638475487,
+      "return40": -32.046429585805384,
+      "menu_error": 0.1465114866876706,
+      "curvature": -0.12908461810551378,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -45.17352883593015,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.03211805555555555,
+   "menu": 0.06901041666666667,
+   "return": 0.1547309027777778
+  }
+ },
+ {
+  "seed": 1112000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1112100,
+    "init_seed": 1112102,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.027000523603004044,
+      "return40": -55.25103810669782,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999916,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05617927206179089,
+      "return40": -54.96002924709118,
+      "menu_error": 0.011118256396517635,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.08514992449769979,
+      "return40": -68.52515972373358,
+      "menu_error": 0.027507208221428093,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.383642461378217,
+      "return40": -42.01173775154704,
+      "menu_error": 0.1294299850338124,
+      "curvature": -0.1266346272274765,
+      "slope_agreement": 0.9625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -52.807726851258394,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1112100,
+    "init_seed": 1112103,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.027000523603004044,
+      "return40": -55.25103810669782,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999916,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05617927206179089,
+      "return40": -54.96002924709118,
+      "menu_error": 0.011118256396517635,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.07674351042275414,
+      "return40": -74.06160563977114,
+      "menu_error": 0.020484299636812812,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.3909417236171465,
+      "return40": -42.59651449698747,
+      "menu_error": 0.16232722808579114,
+      "curvature": -0.12777037481719455,
+      "slope_agreement": 0.99375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -52.807726851258394,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1112110,
+    "init_seed": 1112112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02542276374972289,
+      "return40": -45.94609863852844,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999851,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.054159750191166756,
+      "return40": -45.76059281210035,
+      "menu_error": 0.026155897565704266,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.09402225277366008,
+      "return40": -45.95703582985328,
+      "menu_error": 0.01691251770528555,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.38931799338815504,
+      "return40": -34.18678985297597,
+      "menu_error": 0.15747698461275092,
+      "curvature": -0.12792474639685336,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -43.96130721637576,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1112110,
+    "init_seed": 1112113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02542276374972289,
+      "return40": -45.94609863852844,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999851,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.054159750191166756,
+      "return40": -45.76059281210035,
+      "menu_error": 0.026155897565704266,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.0820953878045304,
+      "return40": -47.79561380237447,
+      "menu_error": 0.026696005957684017,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.3959230370869941,
+      "return40": -34.555411616749645,
+      "menu_error": 0.14801499405260957,
+      "curvature": -0.13119448729341415,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -43.96130721637576,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.041666666666666664,
+   "menu": 0.06770833333333333,
+   "return": 0.09049479166666667
+  }
+ },
+ {
+  "seed": 1113000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1113100,
+    "init_seed": 1113102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028402300112970687,
+      "return40": -60.7315394004078,
+      "menu_error": 0.0,
+      "curvature": -1.99999999999999,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.0599373311971408,
+      "return40": -69.7845369749522,
+      "menu_error": 0.04504727547133749,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.07392305749930485,
+      "return40": -81.06972041649598,
+      "menu_error": 0.030039661323319027,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.4069102210238471,
+      "return40": -53.08642988603566,
+      "menu_error": 0.19312314445070827,
+      "curvature": -0.13585304436194265,
+      "slope_agreement": 0.9625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -59.50025414175241,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1113100,
+    "init_seed": 1113103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028402300112970687,
+      "return40": -60.7315394004078,
+      "menu_error": 0.0,
+      "curvature": -1.99999999999999,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.0599373311971408,
+      "return40": -69.7845369749522,
+      "menu_error": 0.04504727547133749,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.06111902941142633,
+      "return40": -81.66020533094647,
+      "menu_error": 0.02108184515209951,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.41141920910569035,
+      "return40": -55.01117558011765,
+      "menu_error": 0.19998636771867723,
+      "curvature": -0.13666678778301883,
+      "slope_agreement": 0.9625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -59.50025414175241,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1113110,
+    "init_seed": 1113112,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.028498873614902043,
+      "return40": -46.6361345312223,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999893,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.061796529412279574,
+      "return40": -48.61715062147896,
+      "menu_error": 0.03842844141256794,
+      "curvature": -1.9999999999999947,
+      "slope_agreement": 0.975
+     },
+     "menu": {
+      "action_error": 0.09125952438562981,
+      "return40": -64.57978764313359,
+      "menu_error": 0.014054646325377914,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 0.975
+     },
+     "return": {
+      "action_error": 0.48043463724163277,
+      "return40": -35.78533270515262,
+      "menu_error": 0.17737523319186135,
+      "curvature": -0.12265096495422874,
+      "slope_agreement": 0.94375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -45.366730520777736,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1113110,
+    "init_seed": 1113113,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.028498873614902043,
+      "return40": -46.6361345312223,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999893,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.061796529412279574,
+      "return40": -48.61715062147896,
+      "menu_error": 0.03842844141256794,
+      "curvature": -1.9999999999999947,
+      "slope_agreement": 0.975
+     },
+     "menu": {
+      "action_error": 0.07872993195963733,
+      "return40": -54.825201659563305,
+      "menu_error": 0.009047841553333926,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4729306663196189,
+      "return40": -42.02861075891049,
+      "menu_error": 0.23399189748505833,
+      "curvature": -0.12155688500558401,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -45.366730520777736,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.05381944444444445,
+   "menu": 0.0646701388888889,
+   "return": 0.12608506944444445
+  }
+ },
+ {
+  "seed": 1114000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1114100,
+    "init_seed": 1114102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.027240691202883194,
+      "return40": -41.2834525255364,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999887,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05311548600390333,
+      "return40": -39.41282345113526,
+      "menu_error": 0.0022173883169557735,
+      "curvature": -1.9999999999999993,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.09765147239907918,
+      "return40": -35.99428209158761,
+      "menu_error": 0.03764797468169449,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4080228136641241,
+      "return40": -30.027507761725403,
+      "menu_error": 0.1653020668741819,
+      "curvature": -0.13002905118410596,
+      "slope_agreement": 1.0
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -39.92388890990291,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1114100,
+    "init_seed": 1114103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.027240691202883194,
+      "return40": -41.2834525255364,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999887,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05311548600390333,
+      "return40": -39.41282345113526,
+      "menu_error": 0.0022173883169557735,
+      "curvature": -1.9999999999999993,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.10218861893965055,
+      "return40": -45.67544162163926,
+      "menu_error": 0.03734133442247992,
+      "curvature": -2.000000000000008,
+      "slope_agreement": 0.975
+     },
+     "return": {
+      "action_error": 0.3882920716475059,
+      "return40": -31.553977812578992,
+      "menu_error": 0.1522644462746067,
+      "curvature": -0.13027638192156282,
+      "slope_agreement": 0.99375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -39.92388890990291,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1114110,
+    "init_seed": 1114112,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.027991431997559834,
+      "return40": -41.63325848220413,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04996558746872685,
+      "return40": -41.53799922913493,
+      "menu_error": 0.02986250714013518,
+      "curvature": -1.9999999999999951,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.0755259712537765,
+      "return40": -46.943708494450995,
+      "menu_error": 0.014452753389722697,
+      "curvature": -2.0,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.37394228297410825,
+      "return40": -37.52232942936575,
+      "menu_error": 0.17116317081002969,
+      "curvature": -0.13393700769769007,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -41.10164675878453,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1114110,
+    "init_seed": 1114113,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.027991431997559834,
+      "return40": -41.63325848220413,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04996558746872685,
+      "return40": -41.53799922913493,
+      "menu_error": 0.02986250714013518,
+      "curvature": -1.9999999999999951,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.10485376320429562,
+      "return40": -31.584589085615807,
+      "menu_error": 0.047229326009689765,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4028212797985291,
+      "return40": -36.17912466195654,
+      "menu_error": 0.19733223597375998,
+      "curvature": -0.13461251782043895,
+      "slope_agreement": 1.0
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -41.10164675878453,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.03819444444444445,
+   "menu": 0.09136284722222222,
+   "return": 0.06380208333333333
+  }
+ },
+ {
+  "seed": 1115000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1115100,
+    "init_seed": 1115102,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025020167783485304,
+      "return40": -54.537062376539616,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04523551539109216,
+      "return40": -50.543861281045054,
+      "menu_error": 0.03097421562478193,
+      "curvature": -1.9999999999999987,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.08465178115010359,
+      "return40": -59.65957676196857,
+      "menu_error": 0.02793368142886533,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.34285797826932984,
+      "return40": -39.806460716620144,
+      "menu_error": 0.11586164310780958,
+      "curvature": -0.13333141499195475,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -53.24503708175297,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1115100,
+    "init_seed": 1115103,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025020167783485304,
+      "return40": -54.537062376539616,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04523551539109216,
+      "return40": -50.543861281045054,
+      "menu_error": 0.03097421562478193,
+      "curvature": -1.9999999999999987,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.08629451776854573,
+      "return40": -56.93747507899074,
+      "menu_error": 0.03725395017946685,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.39933631122958646,
+      "return40": -41.590712057720346,
+      "menu_error": 0.15233491773484234,
+      "curvature": -0.1332190899620848,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -53.24503708175297,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1115110,
+    "init_seed": 1115112,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.025167134879136698,
+      "return40": -39.13808521927489,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999893,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04760726905880658,
+      "return40": -38.07072025086163,
+      "menu_error": 0.011639460810665464,
+      "curvature": -2.0,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.09736796235034532,
+      "return40": -41.88251643079632,
+      "menu_error": 0.016727859771195654,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.4005203375740313,
+      "return40": -33.26954965468167,
+      "menu_error": 0.1584333373981172,
+      "curvature": -0.12860731196590672,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -38.60852431804615,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1115110,
+    "init_seed": 1115113,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.025167134879136698,
+      "return40": -39.13808521927489,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999893,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04760726905880658,
+      "return40": -38.07072025086163,
+      "menu_error": 0.011639460810665464,
+      "curvature": -2.0,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.06123473789132183,
+      "return40": -46.7730576243056,
+      "menu_error": 0.022301691904321186,
+      "curvature": -1.9999999999999993,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.3361809479473388,
+      "return40": -32.36842834948791,
+      "menu_error": 0.1288855471187677,
+      "curvature": -0.13076483101189967,
+      "slope_agreement": 1.0
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -38.60852431804615,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.026909722222222224,
+   "menu": 0.08854166666666667,
+   "return": 0.11219618055555555
+  }
+ },
+ {
+  "seed": 1116000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1116100,
+    "init_seed": 1116102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.024457954694859098,
+      "return40": -63.1282609808273,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999882,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05461100406345123,
+      "return40": -57.52091351508571,
+      "menu_error": 0.010153771016873623,
+      "curvature": -1.9999999999999964,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.07858527763607344,
+      "return40": -65.36862375942854,
+      "menu_error": 0.009785153168850638,
+      "curvature": -1.9999999999999978,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.37870464225976824,
+      "return40": -47.07958149472186,
+      "menu_error": 0.14216230904461696,
+      "curvature": -0.13270533067384496,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -61.36792110086293,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1116100,
+    "init_seed": 1116103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.024457954694859098,
+      "return40": -63.1282609808273,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999882,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05461100406345123,
+      "return40": -57.52091351508571,
+      "menu_error": 0.010153771016873623,
+      "curvature": -1.9999999999999964,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.08614276496662183,
+      "return40": -60.26842016940912,
+      "menu_error": 0.01735737424040938,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.40678757980379815,
+      "return40": -45.59638542617986,
+      "menu_error": 0.1439490646926403,
+      "curvature": -0.13171586298642984,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -61.36792110086293,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1116110,
+    "init_seed": 1116112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02676754521803155,
+      "return40": -47.75242931433471,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999918,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05994536240477695,
+      "return40": -40.57047081273987,
+      "menu_error": 0.0277131549146788,
+      "curvature": -2.0000000000000053,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.06725671875170758,
+      "return40": -42.055670213669,
+      "menu_error": 0.018385776128688445,
+      "curvature": -1.9999999999999971,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.4241544592758778,
+      "return40": -33.90744986780256,
+      "menu_error": 0.17788055690650773,
+      "curvature": -0.13411494998397583,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -46.47901231662875,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1116110,
+    "init_seed": 1116113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02676754521803155,
+      "return40": -47.75242931433471,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999918,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05994536240477695,
+      "return40": -40.57047081273987,
+      "menu_error": 0.0277131549146788,
+      "curvature": -2.0000000000000053,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.06979982089422691,
+      "return40": -45.61241192825963,
+      "menu_error": 0.020828653271015428,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.3553195107554042,
+      "return40": -36.35346722872199,
+      "menu_error": 0.1282789561340756,
+      "curvature": -0.13738953498277073,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -46.47901231662875,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.035590277777777776,
+   "menu": 0.0625,
+   "return": 0.12565104166666666
+  }
+ },
+ {
+  "seed": 1117000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1117100,
+    "init_seed": 1117102,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.0293452726336207,
+      "return40": -56.9935746995317,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05558789614296973,
+      "return40": -58.922736183157646,
+      "menu_error": 0.02160420230929084,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.08303891286039713,
+      "return40": -63.10800647491259,
+      "menu_error": 0.035986998744769,
+      "curvature": -1.9999999999999978,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.42244180370996476,
+      "return40": -50.9504297740952,
+      "menu_error": 0.13667387908884782,
+      "curvature": -0.12993349065824034,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -56.144098913172286,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1117100,
+    "init_seed": 1117103,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.0293452726336207,
+      "return40": -56.9935746995317,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05558789614296973,
+      "return40": -58.922736183157646,
+      "menu_error": 0.02160420230929084,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.07496891754969767,
+      "return40": -59.96927743945283,
+      "menu_error": 0.011012881938810457,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.41025698181293013,
+      "return40": -51.21435791286473,
+      "menu_error": 0.13459272218873913,
+      "curvature": -0.13085557623492647,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -56.144098913172286,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1117110,
+    "init_seed": 1117112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.028953462918411804,
+      "return40": -56.30327428727503,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999851,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.049734339299166715,
+      "return40": -56.48621356271334,
+      "menu_error": 0.011568131787331728,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.06244400620804365,
+      "return40": -50.15393061579815,
+      "menu_error": 0.03507301469259318,
+      "curvature": -1.9999999999999996,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.4183400395582478,
+      "return40": -48.847917638223514,
+      "menu_error": 0.15807277748221302,
+      "curvature": -0.12885292139349236,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -55.653064700097936,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1117110,
+    "init_seed": 1117113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.028953462918411804,
+      "return40": -56.30327428727503,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999851,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.049734339299166715,
+      "return40": -56.48621356271334,
+      "menu_error": 0.011568131787331728,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.06919241352140129,
+      "return40": -58.17398236581696,
+      "menu_error": 0.030159032189698363,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.4093550457679912,
+      "return40": -50.89248464121306,
+      "menu_error": 0.17558514699478753,
+      "curvature": -0.12546783060739197,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -55.653064700097936,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.03211805555555555,
+   "menu": 0.06532118055555555,
+   "return": 0.11263020833333333
+  }
+ },
+ {
+  "seed": 1118000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1118100,
+    "init_seed": 1118102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028081116616375794,
+      "return40": -58.12036228417313,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999907,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.052943515099025326,
+      "return40": -54.99066775856958,
+      "menu_error": 0.0458177542905177,
+      "curvature": -1.9999999999999964,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.07985267825527798,
+      "return40": -61.83567843007294,
+      "menu_error": 0.015030654777064677,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4632970043531454,
+      "return40": -46.4706168439155,
+      "menu_error": 0.19566222714811107,
+      "curvature": -0.12265578205001719,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -56.86705637530605,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1118100,
+    "init_seed": 1118103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028081116616375794,
+      "return40": -58.12036228417313,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999907,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.052943515099025326,
+      "return40": -54.99066775856958,
+      "menu_error": 0.0458177542905177,
+      "curvature": -1.9999999999999964,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.10452658730898441,
+      "return40": -68.25198010002866,
+      "menu_error": 0.05409874236965837,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.46690779212067673,
+      "return40": -46.38156831109742,
+      "menu_error": 0.19737148445814573,
+      "curvature": -0.12279939285911949,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -56.86705637530605,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1118110,
+    "init_seed": 1118112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025120654272636468,
+      "return40": -66.12523650063461,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999933,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.062259438919137045,
+      "return40": -61.49857470220402,
+      "menu_error": 0.030866604531989895,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.05908327977545189,
+      "return40": -63.79290658741301,
+      "menu_error": 0.036115051462431366,
+      "curvature": -2.000000000000007,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4511657846306193,
+      "return40": -49.82839260993345,
+      "menu_error": 0.16794804562003804,
+      "curvature": -0.1233283337494367,
+      "slope_agreement": 0.96875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -64.56191926140363,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1118110,
+    "init_seed": 1118113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025120654272636468,
+      "return40": -66.12523650063461,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999933,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.062259438919137045,
+      "return40": -61.49857470220402,
+      "menu_error": 0.030866604531989895,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.07940029641103365,
+      "return40": -72.75715235032992,
+      "menu_error": 0.03263153316776525,
+      "curvature": -2.0000000000000058,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.4298262157134733,
+      "return40": -48.717205052324715,
+      "menu_error": 0.16360301841417854,
+      "curvature": -0.12515699871179492,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -64.56191926140363,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.03125,
+   "menu": 0.06879340277777778,
+   "return": 0.08441840277777778
+  }
+ },
+ {
+  "seed": 1119000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1119100,
+    "init_seed": 1119102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028868614676659743,
+      "return40": -42.59550904866503,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999911,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.053343273301148034,
+      "return40": -43.147320748619194,
+      "menu_error": 0.024288300908202075,
+      "curvature": -1.9999999999999978,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.07840850239331175,
+      "return40": -49.55774316769356,
+      "menu_error": 0.013462986943945477,
+      "curvature": -2.000000000000005,
+      "slope_agreement": 0.98125
+     },
+     "return": {
+      "action_error": 0.36143080199117045,
+      "return40": -36.55010376267674,
+      "menu_error": 0.13340830532892883,
+      "curvature": -0.13099390699083574,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -41.869824968673775,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1119100,
+    "init_seed": 1119103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028868614676659743,
+      "return40": -42.59550904866503,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999911,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.053343273301148034,
+      "return40": -43.147320748619194,
+      "menu_error": 0.024288300908202075,
+      "curvature": -1.9999999999999978,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.08471110714420257,
+      "return40": -41.81399644303122,
+      "menu_error": 0.03447138549870406,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 0.975
+     },
+     "return": {
+      "action_error": 0.3849769999680288,
+      "return40": -35.513731255734434,
+      "menu_error": 0.17557318849567283,
+      "curvature": -0.13018751556992236,
+      "slope_agreement": 0.975
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -41.869824968673775,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1119110,
+    "init_seed": 1119112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025298706656665414,
+      "return40": -42.80012541677403,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999911,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.056146389545987274,
+      "return40": -41.81368779864559,
+      "menu_error": 0.018192669693886936,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.08611447409478738,
+      "return40": -53.791349321773794,
+      "menu_error": 0.03214387012793597,
+      "curvature": -1.9999999999999987,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.42757942313946007,
+      "return40": -34.01777647161888,
+      "menu_error": 0.15839787740452943,
+      "curvature": -0.13430601950053261,
+      "slope_agreement": 0.9875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -42.017245521384616,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1119110,
+    "init_seed": 1119113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025298706656665414,
+      "return40": -42.80012541677403,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999911,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.056146389545987274,
+      "return40": -41.81368779864559,
+      "menu_error": 0.018192669693886936,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.12242134402613487,
+      "return40": -41.69892760584912,
+      "menu_error": 0.054370855667784414,
+      "curvature": -1.9999999999999987,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.40215548083364067,
+      "return40": -33.83024206625322,
+      "menu_error": 0.16182193684023732,
+      "curvature": -0.13333194661216935,
+      "slope_agreement": 0.94375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -42.017245521384616,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.033854166666666664,
+   "menu": 0.09309895833333333,
+   "return": 0.11263020833333333
+  }
+ },
+ {
+  "seed": 1120000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1120100,
+    "init_seed": 1120102,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02478518270923823,
+      "return40": -60.130974688688475,
+      "menu_error": 0.0,
+      "curvature": -1.999999999999989,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04662127429415358,
+      "return40": -55.66190736978975,
+      "menu_error": 0.00380063322729528,
+      "curvature": -2.0000000000000058,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.09169093816924097,
+      "return40": -53.578673380497435,
+      "menu_error": 0.021596168410306663,
+      "curvature": -2.000000000000003,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.40591993163422185,
+      "return40": -44.925555183104684,
+      "menu_error": 0.12706379975698434,
+      "curvature": -0.12611501225929028,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -58.53860976691421,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1120100,
+    "init_seed": 1120103,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02478518270923823,
+      "return40": -60.130974688688475,
+      "menu_error": 0.0,
+      "curvature": -1.999999999999989,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04662127429415358,
+      "return40": -55.66190736978975,
+      "menu_error": 0.00380063322729528,
+      "curvature": -2.0000000000000058,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.09128657066034188,
+      "return40": -52.33122775081521,
+      "menu_error": 0.01068318866064045,
+      "curvature": -2.0000000000000044,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.3712812333698404,
+      "return40": -41.12837259973018,
+      "menu_error": 0.11921541004810991,
+      "curvature": -0.12511339859261522,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -58.53860976691421,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1120110,
+    "init_seed": 1120112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025623109488045602,
+      "return40": -82.19310599190179,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999918,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05230169122090922,
+      "return40": -73.02493067927816,
+      "menu_error": 0.034129199740280204,
+      "curvature": -2.0000000000000044,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.08331010617350995,
+      "return40": -75.2893468999042,
+      "menu_error": 0.029610966118226147,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.40918162615329035,
+      "return40": -61.464443537003795,
+      "menu_error": 0.20794927949138362,
+      "curvature": -0.12863175533286628,
+      "slope_agreement": 0.9625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -80.98239435295183,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1120110,
+    "init_seed": 1120113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.025623109488045602,
+      "return40": -82.19310599190179,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999918,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05230169122090922,
+      "return40": -73.02493067927816,
+      "menu_error": 0.034129199740280204,
+      "curvature": -2.0000000000000044,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.0751816957426082,
+      "return40": -74.35469806289446,
+      "menu_error": 0.033823347832036874,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.42301435455080644,
+      "return40": -69.84332694215415,
+      "menu_error": 0.1902052901162044,
+      "curvature": -0.12517478528456816,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -80.98239435295183,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.034722222222222224,
+   "menu": 0.07573784722222222,
+   "return": 0.08875868055555555
+  }
+ },
+ {
+  "seed": 1121000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1121100,
+    "init_seed": 1121102,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.030139335639476916,
+      "return40": -52.46539772882486,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999887,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05508018108245784,
+      "return40": -58.01987515611962,
+      "menu_error": 0.018761958360824456,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.0889144396755506,
+      "return40": -61.18566798994507,
+      "menu_error": 0.024461214160794366,
+      "curvature": -2.000000000000006,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.3628322480935469,
+      "return40": -47.884603296347365,
+      "menu_error": 0.14093774821253097,
+      "curvature": -0.1310888772951466,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -51.68902305328888,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1121100,
+    "init_seed": 1121103,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.030139335639476916,
+      "return40": -52.46539772882486,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999887,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05508018108245784,
+      "return40": -58.01987515611962,
+      "menu_error": 0.018761958360824456,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.11936178641626412,
+      "return40": -67.0327017610419,
+      "menu_error": 0.048509524508730126,
+      "curvature": -2.000000000000008,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.37863385844967823,
+      "return40": -47.7460934750022,
+      "menu_error": 0.15292835479228847,
+      "curvature": -0.13264970304094265,
+      "slope_agreement": 0.96875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -51.68902305328888,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1121110,
+    "init_seed": 1121112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.026714102323716637,
+      "return40": -45.55885391388234,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04780582104097882,
+      "return40": -51.80854788401908,
+      "menu_error": 0.03212135400696185,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.13568287470446325,
+      "return40": -58.49344314066863,
+      "menu_error": 0.08679567244220378,
+      "curvature": -2.0000000000000058,
+      "slope_agreement": 0.98125
+     },
+     "return": {
+      "action_error": 0.46990844704985246,
+      "return40": -44.4374312342696,
+      "menu_error": 0.20686796780666133,
+      "curvature": -0.13056242332810403,
+      "slope_agreement": 0.95625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -44.85670789921405,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1121110,
+    "init_seed": 1121113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.026714102323716637,
+      "return40": -45.55885391388234,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04780582104097882,
+      "return40": -51.80854788401908,
+      "menu_error": 0.03212135400696185,
+      "curvature": -2.0000000000000004,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.06977863544763874,
+      "return40": -44.85879150432742,
+      "menu_error": 0.01911263026138015,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.394314450728057,
+      "return40": -43.93750062174354,
+      "menu_error": 0.17359638703953723,
+      "curvature": -0.13110927341938589,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -44.85670789921405,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.034722222222222224,
+   "menu": 0.08702256944444445,
+   "return": 0.1169704861111111
+  }
+ },
+ {
+  "seed": 1122000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1122100,
+    "init_seed": 1122102,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.028411925057174527,
+      "return40": -54.852049400911746,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999865,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.043432348420453085,
+      "return40": -47.384646691237315,
+      "menu_error": 0.028174791303467395,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.06659938573258671,
+      "return40": -60.18034190549802,
+      "menu_error": 0.011291531655918449,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.33961495217795556,
+      "return40": -37.08157056372671,
+      "menu_error": 0.1442589242102779,
+      "curvature": -0.12825009128393888,
+      "slope_agreement": 0.96875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -53.354375194726636,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1122100,
+    "init_seed": 1122103,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.028411925057174527,
+      "return40": -54.852049400911746,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999865,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.043432348420453085,
+      "return40": -47.384646691237315,
+      "menu_error": 0.028174791303467395,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.07441497255210319,
+      "return40": -49.584433507840195,
+      "menu_error": 0.020755094396197153,
+      "curvature": -1.9999999999999947,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.3604051992353129,
+      "return40": -38.549529578878406,
+      "menu_error": 0.12905994836938117,
+      "curvature": -0.13151655167206405,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -53.354375194726636,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1122110,
+    "init_seed": 1122112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02698742606511876,
+      "return40": -61.264756033741754,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04995297089442862,
+      "return40": -51.5694180726288,
+      "menu_error": 0.009884661195274116,
+      "curvature": -2.0,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.07435738237963571,
+      "return40": -66.57200676005387,
+      "menu_error": 0.009017326899156585,
+      "curvature": -2.0000000000000027,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.3498967612874925,
+      "return40": -40.831404175460555,
+      "menu_error": 0.15359792610374784,
+      "curvature": -0.12403616838870242,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -59.673916312938424,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1122110,
+    "init_seed": 1122113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.02698742606511876,
+      "return40": -61.264756033741754,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999871,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.04995297089442862,
+      "return40": -51.5694180726288,
+      "menu_error": 0.009884661195274116,
+      "curvature": -2.0,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.0784246827835153,
+      "return40": -62.76373689764034,
+      "menu_error": 0.00893823745921308,
+      "curvature": -1.9999999999999976,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.38832132299140565,
+      "return40": -42.48931418835465,
+      "menu_error": 0.14750543689308873,
+      "curvature": -0.1242608279042168,
+      "slope_agreement": 0.95625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -59.673916312938424,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.033854166666666664,
+   "menu": 0.05946180555555555,
+   "return": 0.08094618055555555
+  }
+ },
+ {
+  "seed": 1123000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1123100,
+    "init_seed": 1123102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.027590098655603256,
+      "return40": -42.305312557409785,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999916,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05809564388531432,
+      "return40": -42.18451687309534,
+      "menu_error": 0.04666484401601242,
+      "curvature": -1.9999999999999971,
+      "slope_agreement": 0.975
+     },
+     "menu": {
+      "action_error": 0.0760519678305682,
+      "return40": -47.31496719697921,
+      "menu_error": 0.030444585129040736,
+      "curvature": -1.9999999999999993,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.43042482864835796,
+      "return40": -32.31057961611373,
+      "menu_error": 0.149751955936952,
+      "curvature": -0.12100409065202063,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -40.35765436805957,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1123100,
+    "init_seed": 1123103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.027590098655603256,
+      "return40": -42.305312557409785,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999916,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05809564388531432,
+      "return40": -42.18451687309534,
+      "menu_error": 0.04666484401601242,
+      "curvature": -1.9999999999999971,
+      "slope_agreement": 0.975
+     },
+     "menu": {
+      "action_error": 0.10709742156091633,
+      "return40": -46.79996757337026,
+      "menu_error": 0.058192896773067306,
+      "curvature": -1.9999999999999996,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.46001140128732193,
+      "return40": -32.34878892998173,
+      "menu_error": 0.15480606701506683,
+      "curvature": -0.12063502704721359,
+      "slope_agreement": 0.98125
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -40.35765436805957,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1123110,
+    "init_seed": 1123112,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.026909871536958528,
+      "return40": -37.98861572466339,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05388377063292506,
+      "return40": -37.449435711171496,
+      "menu_error": 0.05015024652234357,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.07463725716393771,
+      "return40": -48.42838096211569,
+      "menu_error": 0.02532382030119067,
+      "curvature": -2.000000000000006,
+      "slope_agreement": 0.98125
+     },
+     "return": {
+      "action_error": 0.3604629887652727,
+      "return40": -30.826405333727706,
+      "menu_error": 0.17557692151664744,
+      "curvature": -0.12399245402149886,
+      "slope_agreement": 0.95625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -36.86880856668544,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1123110,
+    "init_seed": 1123113,
+    "neighbors": 16,
+    "metrics": {
+     "query": {
+      "action_error": 0.026909871536958528,
+      "return40": -37.98861572466339,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05388377063292506,
+      "return40": -37.449435711171496,
+      "menu_error": 0.05015024652234357,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.98125
+     },
+     "menu": {
+      "action_error": 0.09850353612357989,
+      "return40": -45.91850254520512,
+      "menu_error": 0.03664630772518963,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 0.9625
+     },
+     "return": {
+      "action_error": 0.4105870564423066,
+      "return40": -30.77206888259735,
+      "menu_error": 0.19135778262647238,
+      "curvature": -0.12470750789391982,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -36.86880856668544,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.042534722222222224,
+   "menu": 0.07769097222222222,
+   "return": 0.08355034722222222
+  }
+ },
+ {
+  "seed": 1124000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1124100,
+    "init_seed": 1124102,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.03035347725951798,
+      "return40": -47.40607440158764,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999851,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.057671659472947945,
+      "return40": -39.654402393443995,
+      "menu_error": 0.019965521677852212,
+      "curvature": -1.9999999999999922,
+      "slope_agreement": 0.975
+     },
+     "menu": {
+      "action_error": 0.08117669012485648,
+      "return40": -48.67980462567925,
+      "menu_error": 0.04617730133432615,
+      "curvature": -2.0000000000000013,
+      "slope_agreement": 0.975
+     },
+     "return": {
+      "action_error": 0.3491790871903325,
+      "return40": -34.08293205110831,
+      "menu_error": 0.14465023861024867,
+      "curvature": -0.1398130072547334,
+      "slope_agreement": 0.95
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -46.6267059638335,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1124100,
+    "init_seed": 1124103,
+    "neighbors": 3,
+    "metrics": {
+     "query": {
+      "action_error": 0.03035347725951798,
+      "return40": -47.40607440158764,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999851,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.057671659472947945,
+      "return40": -39.654402393443995,
+      "menu_error": 0.019965521677852212,
+      "curvature": -1.9999999999999922,
+      "slope_agreement": 0.975
+     },
+     "menu": {
+      "action_error": 0.1020921508025461,
+      "return40": -45.68040782227567,
+      "menu_error": 0.07704212895211981,
+      "curvature": -1.9999999999999947,
+      "slope_agreement": 0.98125
+     },
+     "return": {
+      "action_error": 0.408403194066438,
+      "return40": -32.879269678574964,
+      "menu_error": 0.1569108643963772,
+      "curvature": -0.13782914056477202,
+      "slope_agreement": 0.9375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -46.6267059638335,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1124110,
+    "init_seed": 1124112,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028199842080550853,
+      "return40": -46.47000888637211,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999882,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.055219135213348015,
+      "return40": -41.301849149182836,
+      "menu_error": 0.01409667861935216,
+      "curvature": -1.9999999999999958,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.0718435227027107,
+      "return40": -40.82944517534157,
+      "menu_error": 0.020073313974609614,
+      "curvature": -2.000000000000005,
+      "slope_agreement": 0.9875
+     },
+     "return": {
+      "action_error": 0.4590623180995103,
+      "return40": -33.08057655050096,
+      "menu_error": 0.21314423416500525,
+      "curvature": -0.1325484524787116,
+      "slope_agreement": 0.96875
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -45.72896153819846,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1124110,
+    "init_seed": 1124113,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.028199842080550853,
+      "return40": -46.47000888637211,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999882,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.055219135213348015,
+      "return40": -41.301849149182836,
+      "menu_error": 0.01409667861935216,
+      "curvature": -1.9999999999999958,
+      "slope_agreement": 0.9875
+     },
+     "menu": {
+      "action_error": 0.08790191559367759,
+      "return40": -46.41508249480923,
+      "menu_error": 0.02342058866376804,
+      "curvature": -2.0000000000000036,
+      "slope_agreement": 0.98125
+     },
+     "return": {
+      "action_error": 0.4854294334455421,
+      "return40": -38.41876577249555,
+      "menu_error": 0.27745291567506286,
+      "curvature": -0.1324868688709587,
+      "slope_agreement": 0.94375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -45.72896153819846,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.03732638888888889,
+   "menu": 0.0915798611111111,
+   "return": 0.0842013888888889
+  }
+ },
+ {
+  "seed": 1125000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 1125100,
+    "init_seed": 1125102,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.025154869180347362,
+      "return40": -65.38232389599482,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.062250900702451706,
+      "return40": -57.856236778535454,
+      "menu_error": 0.06220887121825527,
+      "curvature": -1.9999999999999964,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.10401556174684504,
+      "return40": -58.46547369759313,
+      "menu_error": 0.06813294512910655,
+      "curvature": -2.0000000000000044,
+      "slope_agreement": 0.99375
+     },
+     "return": {
+      "action_error": 0.48505776354352026,
+      "return40": -47.25256012376983,
+      "menu_error": 0.2359736425512553,
+      "curvature": -0.1259127238194845,
+      "slope_agreement": 0.9375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -64.55120508293761,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 1125100,
+    "init_seed": 1125103,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.025154869180347362,
+      "return40": -65.38232389599482,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999942,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.062250900702451706,
+      "return40": -57.856236778535454,
+      "menu_error": 0.06220887121825527,
+      "curvature": -1.9999999999999964,
+      "slope_agreement": 0.99375
+     },
+     "menu": {
+      "action_error": 0.08714047516848308,
+      "return40": -64.50690972040505,
+      "menu_error": 0.03461271221771319,
+      "curvature": -2.000000000000005,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.3918210316093488,
+      "return40": -50.08896116495064,
+      "menu_error": 0.19410002713211477,
+      "curvature": -0.1278261500724442,
+      "slope_agreement": 0.99375
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -64.55120508293761,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 1125110,
+    "init_seed": 1125112,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.02694749716723858,
+      "return40": -44.80262748367988,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999911,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05160964801643001,
+      "return40": -41.6861966064331,
+      "menu_error": 0.011906710904972199,
+      "curvature": -1.9999999999999996,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.09461392730886241,
+      "return40": -46.53319483614715,
+      "menu_error": 0.019658815840522106,
+      "curvature": -2.000000000000002,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.3983183034816405,
+      "return40": -34.53279113984604,
+      "menu_error": 0.15371677509407494,
+      "curvature": -0.13429030415977042,
+      "slope_agreement": 0.95625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -43.95268579740261,
+      "menu_error": 0.0
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 1125110,
+    "init_seed": 1125113,
+    "neighbors": 8,
+    "metrics": {
+     "query": {
+      "action_error": 0.02694749716723858,
+      "return40": -44.80262748367988,
+      "menu_error": 0.0,
+      "curvature": -1.9999999999999911,
+      "slope_agreement": 1.0
+     },
+     "local": {
+      "action_error": 0.05160964801643001,
+      "return40": -41.6861966064331,
+      "menu_error": 0.011906710904972199,
+      "curvature": -1.9999999999999996,
+      "slope_agreement": 1.0
+     },
+     "menu": {
+      "action_error": 0.07642284953498324,
+      "return40": -50.78788640224375,
+      "menu_error": 0.013898231611635201,
+      "curvature": -2.000000000000001,
+      "slope_agreement": 1.0
+     },
+     "return": {
+      "action_error": 0.39110492283726916,
+      "return40": -34.386408790017846,
+      "menu_error": 0.15181384915363103,
+      "curvature": -0.1349658743516219,
+      "slope_agreement": 0.9625
+     },
+     "source": {
+      "action_error": 0.0,
+      "return40": -43.95268579740261,
+      "menu_error": 0.0
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "local": 0.029513888888888888,
+   "menu": 0.07530381944444445,
+   "return": 0.13671875
+  }
+ }
+]
