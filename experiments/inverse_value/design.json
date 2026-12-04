@@ -1,0 +1,376 @@
+{
+  "pilot_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "original_target_half_width": 0.08,
+  "target_half_width": 0.04,
+  "confirmation_blocks": {
+    "tictactoe": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "connect4": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "planning": {
+    "tictactoe": [
+      {
+        "method": "inverse",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.027133117493316282,
+        "n": 12,
+        "expected_half_width": 0.017239560377965805
+      },
+      {
+        "method": "inverse",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.017363802455183243,
+        "n": 12,
+        "expected_half_width": 0.011032433736777212
+      },
+      {
+        "method": "inverse",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.03726118582043869,
+        "n": 12,
+        "expected_half_width": 0.023674627984207518
+      },
+      {
+        "method": "inverse",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.0194537707601686,
+        "n": 12,
+        "expected_half_width": 0.012360336245241464
+      },
+      {
+        "method": "hard",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.06672666734785798,
+        "n": 14,
+        "expected_half_width": 0.03852683070287809
+      },
+      {
+        "method": "hard",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.015205379597273397,
+        "n": 12,
+        "expected_half_width": 0.009661037280425142
+      },
+      {
+        "method": "hard",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.06190910376456867,
+        "n": 12,
+        "expected_half_width": 0.03933516790165882
+      },
+      {
+        "method": "hard",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.04565936078361918,
+        "n": 12,
+        "expected_half_width": 0.029010573784690446
+      },
+      {
+        "method": "soft",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.06994543423019692,
+        "n": 16,
+        "expected_half_width": 0.03727129100097568
+      },
+      {
+        "method": "soft",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.014965395668893582,
+        "n": 12,
+        "expected_half_width": 0.009508558766886683
+      },
+      {
+        "method": "soft",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.0643261010033075,
+        "n": 14,
+        "expected_half_width": 0.03714078496099537
+      },
+      {
+        "method": "soft",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.045986214442727255,
+        "n": 12,
+        "expected_half_width": 0.02921824669188
+      },
+      {
+        "method": "terminal",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.03546840583490808,
+        "n": 12,
+        "expected_half_width": 0.022535549925352807
+      },
+      {
+        "method": "terminal",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.031489316136905275,
+        "n": 12,
+        "expected_half_width": 0.02000735694808218
+      },
+      {
+        "method": "terminal",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.023880202219746967,
+        "n": 12,
+        "expected_half_width": 0.015172756617693172
+      },
+      {
+        "method": "terminal",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.022265884202987276,
+        "n": 12,
+        "expected_half_width": 0.014147067884136399
+      },
+      {
+        "method": "path",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.041945871758543855,
+        "n": 12,
+        "expected_half_width": 0.026651135423931892
+      },
+      {
+        "method": "path",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.028605875496047116,
+        "n": 12,
+        "expected_half_width": 0.018175306169670905
+      },
+      {
+        "method": "path",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.014846697076504869,
+        "n": 12,
+        "expected_half_width": 0.009433141279354375
+      },
+      {
+        "method": "path",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.007441515713226265,
+        "n": 12,
+        "expected_half_width": 0.004728113511959946
+      }
+    ],
+    "connect4": [
+      {
+        "method": "inverse",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.006418623720763666,
+        "n": 12,
+        "expected_half_width": 0.00383795656824231
+      },
+      {
+        "method": "inverse",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.0033874192794811466,
+        "n": 12,
+        "expected_half_width": 0.0023809450163718602
+      },
+      {
+        "method": "inverse",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.10704598058608,
+        "n": 16,
+        "expected_half_width": 0.06591966885281955
+      },
+      {
+        "method": "inverse",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.1653003894429774,
+        "n": 12,
+        "expected_half_width": 0.034982546867776416
+      },
+      {
+        "method": "hard",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.010697706201272776,
+        "n": 12,
+        "expected_half_width": 0.00774594409947187
+      },
+      {
+        "method": "hard",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.00606496942833738,
+        "n": 12,
+        "expected_half_width": 0.004354565780706541
+      },
+      {
+        "method": "hard",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.11238646252834644,
+        "n": 16,
+        "expected_half_width": 0.06865738737057969
+      },
+      {
+        "method": "hard",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.16458819547143005,
+        "n": 12,
+        "expected_half_width": 0.036492290333711895
+      },
+      {
+        "method": "soft",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.013014321288248188,
+        "n": 12,
+        "expected_half_width": 0.00946114436132709
+      },
+      {
+        "method": "soft",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.00478203288797417,
+        "n": 12,
+        "expected_half_width": 0.003338387975332972
+      },
+      {
+        "method": "soft",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.11121270515440408,
+        "n": 16,
+        "expected_half_width": 0.06772730891608972
+      },
+      {
+        "method": "soft",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.16463343119386983,
+        "n": 12,
+        "expected_half_width": 0.035982054460116916
+      },
+      {
+        "method": "terminal",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.09988600273144714,
+        "n": 14,
+        "expected_half_width": 0.037402653726734646
+      },
+      {
+        "method": "terminal",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.18194215004649603,
+        "n": 16,
+        "expected_half_width": 0.08784290168897532
+      },
+      {
+        "method": "terminal",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.13712365636685986,
+        "n": 16,
+        "expected_half_width": 0.06400083265790751
+      },
+      {
+        "method": "terminal",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.1197191809680749,
+        "n": 16,
+        "expected_half_width": 0.06673812713562209
+      },
+      {
+        "method": "path",
+        "reference": "frequency",
+        "metric": "win",
+        "pilot_sd": 0.09285598027546027,
+        "n": 16,
+        "expected_half_width": 0.043400120377085086
+      },
+      {
+        "method": "path",
+        "reference": "frequency",
+        "metric": "agreement",
+        "pilot_sd": 0.09947125841166382,
+        "n": 16,
+        "expected_half_width": 0.058250701621314176
+      },
+      {
+        "method": "path",
+        "reference": "vnm_Q",
+        "metric": "win",
+        "pilot_sd": 0.11535018015807344,
+        "n": 16,
+        "expected_half_width": 0.054700402970186884
+      },
+      {
+        "method": "path",
+        "reference": "vnm_Q",
+        "metric": "agreement",
+        "pilot_sd": 0.13858503002444023,
+        "n": 14,
+        "expected_half_width": 0.03666156982201244
+      }
+    ]
+  }
+}

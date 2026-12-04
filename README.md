@@ -28,6 +28,8 @@ The sequence experiments ask what can be learned when a model reveals only its f
 
 Checkpoint H records which questions each original can answer, from board moves and motor commands to text and tool calls. Restricting a text model to four answers can preserve its ordering while excluding most of the probability it assigns to the vocabulary. [Capabilities by domain and full-vocabulary replay](CHECKPOINT_H.md)
 
+A two-game study trained networks to predict a discounted whole-game score directly from a frozen player's observed moves. They can choose a move without simulating future play. An exact tic-tac-toe calculation separates the choice of reward from errors in learning its value. A Connect Four control measures how much playing strength comes from knowing whose move ends the game. [Inverse reinforcement learning detour](experiments/inverse_value/README.md)
+
 A worked tic-tac-toe board shows how two moves can both win yet imply different conclusions about what the player prefers. The evaluation contract specifies how to rank a reconstruction for copying choices, winning games or predicting choices after the available moves change. [Worked example](docs/hand_worked_atlas.md) · [Evaluation contract](docs/evaluation_contract.md) · [Claim ledger](CLAIM_LEDGER.md)
 
 ---
