@@ -1,0 +1,100 @@
+"""Check reward semantics, the planning horizon, and case-to-group accounting."""
+
+from pathlib import Path
+import sys
+
+import numpy as np
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from ix_extension_archive import summarize_cases
+from ix_extension_calibrate import short_planner, tic_tables
+from ix_extension_data import OUT, build, exact_labels, graph, rewards, solve
+from policy_value_isomorph.connect_four import ConnectFourState
+
+
+def test_archived_case_totals_and_primary_repetitions():
+    d = OUT / "connect4" / "b100"
+    with (
+        np.load(d / "collection.npz") as c,
+        np.load(d / "sampled" / "results.npz") as full,
+        np.load(d / "sampled" / "group.npz") as g,
+    ):
+        strata = 2 * c["stage"] + c["seats"]
+        np.testing.assert_equal(summarize_cases(full["own"], strata), g["own"])
+        np.testing.assert_equal(g["direct"][..., 1:4].sum(-1), 16)
+        # Independent labels are re-drawn once per group, and methods share the same case keys.
+        assert (
+            len(set(c["keys"])) == 128 and len({tuple(s) for s in c["roots"]}) == 1216
+        )
+        assert len({tuple(s) for s in c["cases"][:96]}) == 96
+        assert not {tuple(s) for s in c["roots"][:1024]} & {
+            tuple(s) for s in c["cases"][:96]
+        }
+
+
+@pytest.mark.skipif(
+    sys.platform != "linux",
+    reason="The native research simulator uses a Linux OpenMP C++ toolchain",
+)
+def test_tic_reference_and_truncated_horizon():
+    engine = build("tictactoe", 100)
+    g, terminal, flow = tic_tables(engine)
+    _, _, old = rewards(graph(), 3100)
+    ix = list(range(16)) + list(range(32, 44))
+    np.testing.assert_allclose(terminal[ix], old, atol=1e-7)
+    reference, _ = solve(g, old)
+    exact = exact_labels(engine)
+    np.testing.assert_allclose(exact[ix], reference, atol=1e-6)
+    selected = np.flatnonzero((g.ply >= 6) & ~g.end)
+    short = short_planner(g, terminal, flow, selected)
+    mask = g.legal[selected]
+    np.testing.assert_allclose(short[:, mask], exact[:, selected][:, mask], atol=1e-6)
+
+
+@pytest.mark.skipif(
+    sys.platform != "linux",
+    reason="The native research simulator uses a Linux OpenMP C++ toolchain",
+)
+def test_connect_four_threats_and_actual_rules():
+    engine = build("connect4", 100)
+    rng = np.random.default_rng(1723)
+    for _ in range(15):
+        board = ConnectFourState.initial()
+        s = engine.initial()
+        while not board.is_terminal():
+            legal = board.legal_moves()
+            assert sum(1 << a for a in legal) == engine.moves(s)
+            for side in (0, 1):
+                trial = ConnectFourState(board.board, 1 - 2 * side)
+                expected = 0
+                for a in legal:
+                    after = trial.apply_move(a)
+                    if after.winner() == trial.to_move:
+                        for i, (p, q) in enumerate(zip(board.board, after.board)):
+                            if p != q:
+                                expected |= 1 << (7 * a + 5 - i // 7)
+                assert engine.threats(s, side) == expected
+            a = int(rng.choice(legal))
+            board = board.apply_move(a)
+            s = engine.step(s, a)
+        assert engine.moves(s) == 0 and engine.winner(s) == board.terminal_return(1)
+
+
+@pytest.mark.skipif(
+    sys.platform != "linux",
+    reason="The native research simulator uses a Linux OpenMP C++ toolchain",
+)
+def test_reversi_pass_preserves_pieces_and_terminal_rewards():
+    sim = build("reversi4", 100)
+    with np.load(OUT / "reversi4" / "b100" / "collection.npz") as d:
+        passes = [s.tolist() for s in d["roots"] if sim.moves(s) == 1 << 16]
+    assert passes
+    s = passes[0]
+    c = sim.step(s, 16)
+    assert c[:2] == s[:2] and c[2] == 1 - s[2] and sim.moves(c) not in (0, 1 << 16)
+    all_one = [65535, 0, 1]
+    terminal, _ = sim.exact_parts([all_one])
+    np.testing.assert_equal(terminal[0, 0], [1, -1])
+    np.testing.assert_equal(terminal[1, 0], [-1, 1])
+    np.testing.assert_equal(terminal[4, 0], [1, 1])
