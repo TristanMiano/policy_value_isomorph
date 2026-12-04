@@ -5,11 +5,15 @@ from pathlib import Path
 
 from run_phase_vi import block_metrics, design, save, summarize
 from policy_value_isomorph.token_recovery import access_block
+from policy_value_isomorph.sequence_outcomes import trajectory_block
 
 OUT = Path(__file__).resolve().parents[1] / "experiments" / "phase_vii"
 STUDIES = {
     "access": (access_block,4100000,"favorite",[
         ("pairs","favorite","next_choice",.06),("draws","pairs","token_tv",.025)]),
+    "trajectory": (trajectory_block,5100000,"token_product",[
+        ("joint_counts","token_product","joint_tv",.025),
+        ("outcome","token_product","task_points",.10)]),
 }
 
 

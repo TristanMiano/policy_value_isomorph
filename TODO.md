@@ -717,7 +717,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Use constrained candidate sets, prompt/history perturbations, repeated sampling where available, and distillation.
   - **Done when:** the limits and gains of each access mode are experimentally separated.
 
-- [ ] **94. Recover and compare sequence/trajectory values.**
+- [x] **94. Recover and compare sequence/trajectory values.**
+  - Completed 2026-12-03. Compared fitted token products, direct continuation rankings, native sequence probabilities and a declared whole-output reward with explicit continuation. [Observations and uncertainty](experiments/phase_vii/trajectory/summary.json) · [Distinct-choice fixture](tests/test_sequence_outcomes.py)
   - Compare cumulative log score, learned continuation ranking, and declared outcome/return value.
   - **Done when:** token and trajectory semantics are not conflated.
 
