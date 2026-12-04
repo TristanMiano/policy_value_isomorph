@@ -34,6 +34,8 @@ In tic-tac-toe and Connect Four, we examined how the internal units of a network
 
 Checkpoint I compares the final hidden layer of each original player with the value networks on exactly the same continuing boards. The policy layers make the original's next choice easier to read. A network trained to score a finished game makes each player's future winning chances easier to read. Changing individual units reveals which signals actually influence a move. [Review in plain language](CHECKPOINT_I.md) · [Equations, measured effects and uncertainty](experiments/phase_viii/checkpoint_i/results.md)
 
+A follow-up compared all four hidden layers of each original player with networks trained on that player's own moves. In both games, a network that scores a board by how a game might finish already groups boards differently in its first layer. Its largest increase in separation from policy copies came between layers 1 and 2. Predicting normalized move probabilities preserved much more of the policy's internal organization. [Layer-by-layer findings](LAYER_DEPTH.md) · [Every pair of layers in both games](experiments/layer_depth/cross_layer.png)
+
 A worked tic-tac-toe board shows how two moves can both win yet imply different conclusions about what the player prefers. The evaluation contract specifies how to rank a reconstruction for copying choices, winning games or predicting choices after the available moves change. [Worked example](docs/hand_worked_atlas.md) · [Evaluation contract](docs/evaluation_contract.md) · [Claim ledger](CLAIM_LEDGER.md)
 
 ---

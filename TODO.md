@@ -1,10 +1,12 @@
 # Policy–Value Isomorph Research Program — TODO
 
-Last updated 2026-12-03
+Last updated 2026-12-04
 
 ## Resume here
 
 **Checkpoint I is complete. Phase IX starts with Task 110, which has not started.** The two-game review compared the original and value networks on the same boards and measured the moves changed by altering their hidden units. [Checkpoint I decision](CHECKPOINT_I.md) · [Policy and value comparisons](experiments/phase_viii/checkpoint_i/results.md) · [Phase VIII research](PHASE_VIII.md)
+
+A completed follow-up compared every hidden layer of a frozen player with the corresponding layers of value networks trained on its own moves. It includes four-layer experiments in both games, the original two-layer tic-tac-toe players, and the earlier Connect Four value networks that used straight-line patterns. [Findings and limits](LAYER_DEPTH.md) · [Data and reproduction](experiments/layer_depth/README.md)
 
 A completed detour tested learning a discounted whole-game value directly from a frozen original's moves in tic-tac-toe and Connect Four. It includes exact reward comparisons, held-out move agreement, external game outcomes and a control for who moves last. [Findings and reproduction](experiments/inverse_value/README.md)
 
