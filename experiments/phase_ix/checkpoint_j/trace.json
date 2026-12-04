@@ -1,0 +1,33 @@
+{
+  "groups": 32,
+  "distinct_reward_tables": 400,
+  "source_partition_fits": 128,
+  "targets_in_each_group": 28,
+  "fixed_targets_winning_led": 2,
+  "fresh_leaders_tied": 0,
+  "fresh_draws": 384,
+  "largest_primary_discrepancy_points": 3.998930980242399e-07,
+  "ratio_over_random_ancestor": 0.5191503850704712,
+  "primary_precision": [
+    {
+      "contrast": "winning \u2212 losing, 14 fixed rewards",
+      "planned_halfwidth_points": 0.1,
+      "observed_halfwidth_points": 0.04159900276489922
+    },
+    {
+      "contrast": "winning \u2212 cells, fresh",
+      "planned_halfwidth_points": 0.25,
+      "observed_halfwidth_points": 0.09445792163545741
+    },
+    {
+      "contrast": "winning \u2212 equal-budget shared, fresh",
+      "planned_halfwidth_points": 0.1,
+      "observed_halfwidth_points": 0.03879585622609949
+    },
+    {
+      "contrast": "change in winning \u2212 cells, third generation",
+      "planned_halfwidth_points": 0.25,
+      "observed_halfwidth_points": 0.09562196902903708
+    }
+  ]
+}

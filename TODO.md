@@ -4,7 +4,7 @@ Last updated 2026-12-04
 
 ## Resume here
 
-**Next is Checkpoint J. Phase IX Tasks 118–131 are complete.** The phase measured what a new tic-tac-toe player earns using an earlier player’s frozen internal activities and how that changes after an intermediate purpose. The 32 confirmation groups and the phase report are ready for the checkpoint review. Phase X begins with Task 110 after that review. [Phase IX findings](PHASE_IX.md) · [Data and replays](experiments/phase_ix/README.md) · [Checkpoint J](#checkpoint-j--what-makes-a-reward-a-useful-teacher)
+**Next is Phase X, Task 110, reconciling the claim ledger.** Phase IX and Checkpoint J are complete. Ordinary winning ranked first among individual teaching rewards on the equally weighted downstream jobs, including when winning itself was removed. The review records how the ranks change with the job weights, starting boards and controls, and which advantages survived another generation. [Checkpoint J review](CHECKPOINT_J.md) · [Phase IX findings](PHASE_IX.md) · [Task 110](#phase-x--synthesis-release-and-future-branches)
 
 Checkpoint I is complete. Its two-game review compared the original and value networks on the same boards and measured the moves changed by altering their hidden units. [Checkpoint I decision](CHECKPOINT_I.md) · [Policy and value comparisons](experiments/phase_viii/checkpoint_i/results.md) · [Phase VIII research](PHASE_VIII.md)
 
@@ -891,8 +891,10 @@ Which tic-tac-toe scoring rules teach a player distinctions that other players c
 
 ## Checkpoint J — What makes a reward a useful teacher?
 
-- [ ] After 131, independently replay a selection fixed before the review, including a difficult target family, matched controls and a three-generation chain. Trace each headline to individual runs, family weights, denominators and paired uncertainty. Account for every planned comparison and any loss of precision.
-- [ ] Publish the checkpoint decision, the strongest supported interpretation, a counterexample or limiting condition and open obligations. Record which findings enter the final papers. Completion depends on answering the questions and documenting scope, irrespective of which reward ranks first or how closely the ranks cluster. Set the next task to 110 and stop.
+- [x] After 131, independently replay a selection fixed before the review, including a difficult target family, matched controls and a three-generation chain. Trace each headline to individual runs, family weights, denominators and paired uncertainty. Account for every planned comparison and any loss of precision.
+- [x] Publish the checkpoint decision, the strongest supported interpretation, a counterexample or limiting condition and open obligations. Record which findings enter the final papers. Completion depends on answering the questions and documenting scope, irrespective of which reward ranks first or how closely the ranks cluster. Set the next task to 110 and stop.
+
+Completed 4 December 2026. The review replayed 3,556 saved players with a forward game calculation and reconstructed the reported comparisons from all 128 fits. [Checkpoint J decision](CHECKPOINT_J.md) · [Review data and fixed selection](experiments/phase_ix/checkpoint_j/SELECTION.md)
 
 ---
 

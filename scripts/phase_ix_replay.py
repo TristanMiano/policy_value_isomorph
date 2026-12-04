@@ -24,7 +24,7 @@ def scores(x, weights):
     ], hidden
 
 
-def replay():
+def replay(evaluate=None):
     b, k, f = 100, 0, 0
     dst = folder(b, k, f)
     cache = dst / "matrix_confirm"
@@ -35,7 +35,12 @@ def replay():
     def compare(name, score, expected):
         policy = score.masked_fill(~ev.legal, -torch.inf).argmax(2).cpu().numpy()
         assert np.all(g.legal[np.arange(len(g.cells))[~g.end], policy[:, ~g.end]])
-        played = ev.cpu(policy, np.arange(len(policy)))
+        targets = np.arange(len(policy))
+        played = (
+            ev.cpu(policy, targets)
+            if evaluate is None
+            else evaluate(g, part, policy, targets)
+        )
         diff = float(abs(expected - played).max())
         assert diff < 3e-6, (name, diff)
         check.append([name, diff])
