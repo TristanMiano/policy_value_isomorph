@@ -9,8 +9,20 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from ix_extension_data import OUT as HISTORICAL, build
 from ix_random_control import GAMES, map_keys
+from ix_random_records import available, pack, read_group
 
 MASK = 2**64 - 1
+
+
+def test_archived_replication_reads_without_loose_files(tmp_path):
+    for group in range(148, 164):
+        np.savez_compressed(tmp_path / f"b{group:03d}.npz", values=[group])
+    pack(tmp_path, 148)
+    loose = tmp_path / "b163.npz"
+    loose.unlink()
+    assert available(loose)
+    with read_group(loose) as record:
+        np.testing.assert_array_equal(record["values"], [163])
 
 
 def scramble(value):

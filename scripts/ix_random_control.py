@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 import torch
 from ix_extension_data import FIT, GAMES, ROOT, prepare
+from ix_random_records import available
 from ix_extension_train import (
     layer,
     linear_reader,
@@ -48,7 +49,7 @@ def game_means(games):
 
 def run(game, group):
     dest = OUT / "records" / game / f"b{group:03d}.npz"
-    if dest.exists():
+    if available(dest):
         return
     dest.parent.mkdir(parents=True, exist_ok=True)
     engine, data = prepare(game, group)
@@ -207,7 +208,18 @@ def allocate():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=["pilot", "allocate", "confirm", "replicate"])
+    parser.add_argument(
+        "--worker",
+        nargs=2,
+        type=int,
+        default=(0, 1),
+        metavar=("INDEX", "COUNT"),
+        help="fit disjoint group indices across processes",
+    )
     args = parser.parse_args()
+    index, count = args.worker
+    if not 0 <= index < count:
+        parser.error("worker INDEX must be between zero and COUNT minus one")
     torch.set_num_threads(1)
     if args.stage == "allocate":
         allocate()
@@ -222,6 +234,6 @@ if __name__ == "__main__":
         if args.stage == "replicate":
             plan = json.loads((OUT / "replication.json").read_text())
             groups = range(plan["first"], plan["last"] + 1)
-        for group in groups:
+        for group in groups[index::count]:
             for game in GAMES:
                 run(game, group)

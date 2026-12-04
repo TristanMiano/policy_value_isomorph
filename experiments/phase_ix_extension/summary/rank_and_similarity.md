@@ -124,3 +124,5 @@ These descriptive groups use the observed teaching ranks. The comparison average
 | Tic-tac-toe | 74.8 ± 0.9 | 52.1 ± 1.8 | +22.6 ± 1.9 [+22.4, +22.9] | 3.46e-295 |
 | Connect Four | 66.3 ± 1.5 | 52.6 ± 1.8 | +13.8 ± 2.2 [+13.5, +14.0] | 1.82e-218 |
 | 4×4 Reversi | 84.8 ± 1.0 | 52.6 ± 1.8 | +32.1 ± 2.0 [+31.9, +32.4] | 0 |
+
+In Reversi, losing was the only top-eight reward that always paid less for a win than a loss. If the question is how well those rewards can identify the winner in either direction, reversing just the ordinary losing score increases the top-eight mean by exactly 100/8 = 12.5 percentage points, to 97.3 ± 1.0%. The bottom-eight mean remains 52.6 ± 1.8%. This describes how the rewards relate to outcomes. It does not establish what feature of training made their representations reusable.

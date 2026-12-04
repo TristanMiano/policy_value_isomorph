@@ -81,6 +81,10 @@ def write():
                 for r in analyses
             ),
         ]
+    reversi = analyses[-1]
+    doc.append(
+        f"In Reversi, losing was the only top-eight reward that always paid less for a win than a loss. If the question is how well those rewards can identify the winner in either direction, reversing just the ordinary losing score increases the top-eight mean by exactly 100/8 = 12.5 percentage points, to {reversi['top']['mean'] + 12.5:.1f} ± {reversi['top']['sd']:.1f}%. The bottom-eight mean remains {reversi['bottom']['mean']:.1f} ± {reversi['bottom']['sd']:.1f}%. This describes how the rewards relate to outcomes. It does not establish what feature of training made their representations reusable."
+    )
     (OUT / "rank_and_similarity.md").write_text(
         "\n\n".join(doc) + "\n", encoding="utf-8"
     )
