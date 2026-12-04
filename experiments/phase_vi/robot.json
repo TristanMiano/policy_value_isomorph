@@ -1,0 +1,12 @@
+{
+  "initial_states": 9,
+  "motor_pairs": 25,
+  "distinct_net_commands": 9,
+  "equal_net_pairs_per_state": 30,
+  "episodes_per_pair": 2,
+  "steps": 12,
+  "max_motor_command_distance": 2.8284271247461903,
+  "max_state_distance": 0.0,
+  "max_return_difference": 0.0,
+  "max_first_step_squared_motor_effort_difference": 2.0
+}

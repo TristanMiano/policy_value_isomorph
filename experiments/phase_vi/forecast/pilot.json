@@ -1,0 +1,1794 @@
+[
+ {
+  "seed": 3010000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3010100,
+    "init_seed": 3010102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.38841056665334295,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5623549837933162,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8492173018369723,
+      "log_loss": 0.9529965342894378
+     },
+     "copy": {
+      "action_error": 0.0012608333360137382,
+      "mse": 0.38836626274439906,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5623549837933162
+     },
+     "sample_copy": {
+      "action_error": 0.023855113218435777,
+      "mse": 0.3911283140604272,
+      "menu_error": 0.02208488565073004,
+      "restricted_loss": 0.5687511517881056,
+      "menu_mass_error": 0.013461512286856542,
+      "draw_mse": 0.8447345524703478,
+      "log_loss": 0.9548076293464896
+     },
+     "outcome": {
+      "action_error": 0.3077849110466687,
+      "mse": 0.29270133726638997,
+      "menu_error": 0.3177947854081611,
+      "restricted_loss": 0.4282450317926105,
+      "menu_mass_error": 0.20292173194653915,
+      "draw_mse": 0.5746582931096604,
+      "log_loss": 0.8049913338659613
+     },
+     "line_copy": {
+      "action_error": 0.017218879379546345,
+      "mse": 0.38739439445739093,
+      "menu_error": 0.0137465422198095,
+      "restricted_loss": 0.5590621251775777
+     },
+     "known_process": {
+      "mse": 0.28268034458365676,
+      "action_error": 0.2828948253569764,
+      "menu_error": 0.30219905958014154,
+      "restricted_loss": 0.4307160093712702
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3010100,
+    "init_seed": 3010103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.38841056665334295,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5623549837933162,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8492173018369723,
+      "log_loss": 0.9529965342894378
+     },
+     "copy": {
+      "action_error": 0.004542428671049107,
+      "mse": 0.3895416620058312,
+      "menu_error": 0.007816510018309106,
+      "restricted_loss": 0.5611868738479687
+     },
+     "sample_copy": {
+      "action_error": 0.02066288759408418,
+      "mse": 0.39205043452433336,
+      "menu_error": 0.030045264482035247,
+      "restricted_loss": 0.5630475244170372,
+      "menu_mass_error": 0.011847722814178733,
+      "draw_mse": 0.8464368319276456,
+      "log_loss": 0.9559412977291535
+     },
+     "outcome": {
+      "action_error": 0.3022114064920024,
+      "mse": 0.2953484988894339,
+      "menu_error": 0.313283110987317,
+      "restricted_loss": 0.4512984419545621,
+      "menu_mass_error": 0.20242684370612435,
+      "draw_mse": 0.5743169357504682,
+      "log_loss": 0.8099684878184132
+     },
+     "line_copy": {
+      "action_error": 0.017218879379546345,
+      "mse": 0.38739439445739093,
+      "menu_error": 0.0137465422198095,
+      "restricted_loss": 0.5590621251775777
+     },
+     "known_process": {
+      "mse": 0.28268034458365676,
+      "action_error": 0.2828948253569764,
+      "menu_error": 0.30219905958014154,
+      "restricted_loss": 0.4307160093712702
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3010110,
+    "init_seed": 3010112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.39505709934449695,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5431077142266795,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8558638345281263,
+      "log_loss": 0.9602083784137487
+     },
+     "copy": {
+      "action_error": 0.003044880746424843,
+      "mse": 0.39545177338805004,
+      "menu_error": 0.0020007886972022667,
+      "restricted_loss": 0.5441964104884439
+     },
+     "sample_copy": {
+      "action_error": 0.03471099838887801,
+      "mse": 0.38753757920191456,
+      "menu_error": 0.033343604133939324,
+      "restricted_loss": 0.5287450480797686,
+      "menu_mass_error": 0.01843126221082967,
+      "draw_mse": 0.8459523050054447,
+      "log_loss": 0.9516412431838789
+     },
+     "outcome": {
+      "action_error": 0.27051611831942957,
+      "mse": 0.29569825985237086,
+      "menu_error": 0.2374801090039819,
+      "restricted_loss": 0.4893964980787487,
+      "menu_mass_error": 0.16863830520872913,
+      "draw_mse": 0.6110155853511248,
+      "log_loss": 0.8107406165230462
+     },
+     "line_copy": {
+      "action_error": 0.016865526944936243,
+      "mse": 0.39445581236388066,
+      "menu_error": 0.01773110060987625,
+      "restricted_loss": 0.5474397888440732
+     },
+     "known_process": {
+      "mse": 0.2921368910439972,
+      "action_error": 0.26738823776687876,
+      "menu_error": 0.23197723203470755,
+      "restricted_loss": 0.45378796423448725
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3010110,
+    "init_seed": 3010113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.39505709934449695,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5431077142266795,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8558638345281263,
+      "log_loss": 0.9602083784137487
+     },
+     "copy": {
+      "action_error": 0.009886403499528136,
+      "mse": 0.3954863933185471,
+      "menu_error": 0.009745210969277714,
+      "restricted_loss": 0.5388874772822735
+     },
+     "sample_copy": {
+      "action_error": 0.025241105497172844,
+      "mse": 0.38928066628617347,
+      "menu_error": 0.02513451976794344,
+      "restricted_loss": 0.5233881676405532,
+      "menu_mass_error": 0.013340762124527106,
+      "draw_mse": 0.8491766060615773,
+      "log_loss": 0.9537879172185466
+     },
+     "outcome": {
+      "action_error": 0.2728014942887151,
+      "mse": 0.2956278508826669,
+      "menu_error": 0.23759011061382243,
+      "restricted_loss": 0.48358528143846796,
+      "menu_mass_error": 0.1704818279677145,
+      "draw_mse": 0.6115519037089989,
+      "log_loss": 0.8106898527379873
+     },
+     "line_copy": {
+      "action_error": 0.016865526944936243,
+      "mse": 0.39445581236388066,
+      "menu_error": 0.01773110060987625,
+      "restricted_loss": 0.5474397888440732
+     },
+     "known_process": {
+      "mse": 0.2921368910439972,
+      "action_error": 0.26738823776687876,
+      "menu_error": 0.23197723203470755,
+      "restricted_loss": 0.45378796423448725
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.00728589595610154,
+   "sample_copy": 0.03453556397128196,
+   "outcome": 0.06284184697061705,
+   "line_copy": 0.001856569359592142
+  }
+ },
+ {
+  "seed": 3011000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3011100,
+    "init_seed": 3011102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.3889724897491592,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5838064041417074,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8337590557507017,
+      "log_loss": 0.9511156255459566
+     },
+     "copy": {
+      "action_error": 0.013792100116517976,
+      "mse": 0.38845487838471987,
+      "menu_error": 0.006272348953877769,
+      "restricted_loss": 0.5864159113766868
+     },
+     "sample_copy": {
+      "action_error": 0.019859458703050056,
+      "mse": 0.3835949558679101,
+      "menu_error": 0.011460294201321778,
+      "restricted_loss": 0.5903275329534992,
+      "menu_mass_error": 0.010387103276709527,
+      "draw_mse": 0.8306303958783499,
+      "log_loss": 0.9454229470478179
+     },
+     "outcome": {
+      "action_error": 0.2863542024025984,
+      "mse": 0.2722353723926042,
+      "menu_error": 0.30287505634845074,
+      "restricted_loss": 0.4556141274910404,
+      "menu_mass_error": 0.18295377531015103,
+      "draw_mse": 0.5580613472152105,
+      "log_loss": 0.7689782060918653
+     },
+     "line_copy": {
+      "action_error": 0.03492718111469902,
+      "mse": 0.384498186107728,
+      "menu_error": 0.029675969784049818,
+      "restricted_loss": 0.5743271079328685
+     },
+     "known_process": {
+      "mse": 0.26888316190680694,
+      "action_error": 0.28025243818000806,
+      "menu_error": 0.2929829558043639,
+      "restricted_loss": 0.4495439987527149
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3011100,
+    "init_seed": 3011103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.3889724897491592,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5838064041417074,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8337590557507017,
+      "log_loss": 0.9511156255459566
+     },
+     "copy": {
+      "action_error": 0.00991430137620557,
+      "mse": 0.3892689106797544,
+      "menu_error": 0.00398942865135001,
+      "restricted_loss": 0.5861576016877287
+     },
+     "sample_copy": {
+      "action_error": 0.028048813444014574,
+      "mse": 0.38738226746430365,
+      "menu_error": 0.03554601826048387,
+      "restricted_loss": 0.5736806467053825,
+      "menu_mass_error": 0.015018610254708183,
+      "draw_mse": 0.8325535319541524,
+      "log_loss": 0.9493839526230003
+     },
+     "outcome": {
+      "action_error": 0.28498909199190037,
+      "mse": 0.26983023119763405,
+      "menu_error": 0.307759181656793,
+      "restricted_loss": 0.4508795543302901,
+      "menu_mass_error": 0.18238249144386126,
+      "draw_mse": 0.5544441620636327,
+      "log_loss": 0.764656213469769
+     },
+     "line_copy": {
+      "action_error": 0.03492718111469902,
+      "mse": 0.384498186107728,
+      "menu_error": 0.029675969784049818,
+      "restricted_loss": 0.5743271079328685
+     },
+     "known_process": {
+      "mse": 0.26888316190680694,
+      "action_error": 0.28025243818000806,
+      "menu_error": 0.2929829558043639,
+      "restricted_loss": 0.4495439987527149
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3011110,
+    "init_seed": 3011112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.3948543480320268,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5923577665179807,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8396409140335692,
+      "log_loss": 0.9577276263711425
+     },
+     "copy": {
+      "action_error": 0.024586316740027727,
+      "mse": 0.3966302907983888,
+      "menu_error": 0.022792184135550293,
+      "restricted_loss": 0.5903772245433001
+     },
+     "sample_copy": {
+      "action_error": 0.0296836108386424,
+      "mse": 0.38828712204239935,
+      "menu_error": 0.03204076807729421,
+      "restricted_loss": 0.583225310347208,
+      "menu_mass_error": 0.016272216643456926,
+      "draw_mse": 0.8434445604596734,
+      "log_loss": 0.9519241363466382
+     },
+     "outcome": {
+      "action_error": 0.2991491452338305,
+      "mse": 0.2961040097096817,
+      "menu_error": 0.3059891778658988,
+      "restricted_loss": 0.4921412564851254,
+      "menu_mass_error": 0.1979081242300976,
+      "draw_mse": 0.5621322027050564,
+      "log_loss": 0.8133895384365852
+     },
+     "line_copy": {
+      "action_error": 0.03434880965067455,
+      "mse": 0.39369494267242794,
+      "menu_error": 0.027608686616082522,
+      "restricted_loss": 0.5843797440533108
+     },
+     "known_process": {
+      "mse": 0.29306450425934283,
+      "action_error": 0.273897831227478,
+      "menu_error": 0.2685260872450518,
+      "restricted_loss": 0.48657983417981665
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3011110,
+    "init_seed": 3011113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.3948543480320268,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5923577665179807,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8396409140335692,
+      "log_loss": 0.9577276263711425
+     },
+     "copy": {
+      "action_error": 0.013112961653053166,
+      "mse": 0.39732394780606,
+      "menu_error": 0.023140524367592685,
+      "restricted_loss": 0.5870771642685142
+     },
+     "sample_copy": {
+      "action_error": 0.02482811787162688,
+      "mse": 0.3879157571597547,
+      "menu_error": 0.02381113648289029,
+      "restricted_loss": 0.5828494084457853,
+      "menu_mass_error": 0.013807674812835019,
+      "draw_mse": 0.8430465232777935,
+      "log_loss": 0.9515118562500355
+     },
+     "outcome": {
+      "action_error": 0.3031125771169247,
+      "mse": 0.29491718459196586,
+      "menu_error": 0.3030003882287422,
+      "restricted_loss": 0.48451152065459496,
+      "menu_mass_error": 0.1993529313535119,
+      "draw_mse": 0.5623815316192314,
+      "log_loss": 0.8108745865573583
+     },
+     "line_copy": {
+      "action_error": 0.03434880965067455,
+      "mse": 0.39369494267242794,
+      "menu_error": 0.027608686616082522,
+      "restricted_loss": 0.5843797440533108
+     },
+     "known_process": {
+      "mse": 0.29306450425934283,
+      "action_error": 0.273897831227478,
+      "menu_error": 0.2685260872450518,
+      "restricted_loss": 0.48657983417981665
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.0157884270480608,
+   "sample_copy": 0.030088030747374886,
+   "outcome": 0.05145755926169472,
+   "line_copy": 0.005115683946934346
+  }
+ },
+ {
+  "seed": 3012000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3012100,
+    "init_seed": 3012102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.41538622015114607,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6029261314110054,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8275214765988048,
+      "log_loss": 0.9796807371237148
+     },
+     "copy": {
+      "action_error": 0.011207299111512437,
+      "mse": 0.4115569752395869,
+      "menu_error": 0.003223189050146071,
+      "restricted_loss": 0.5991957210463318
+     },
+     "sample_copy": {
+      "action_error": 0.027670327499971732,
+      "mse": 0.4183512319820108,
+      "menu_error": 0.016822353839971473,
+      "restricted_loss": 0.6111225057163615,
+      "menu_mass_error": 0.014424834407019043,
+      "draw_mse": 0.8300096561139538,
+      "log_loss": 0.983286941814953
+     },
+     "outcome": {
+      "action_error": 0.28394030064610193,
+      "mse": 0.31219709147803404,
+      "menu_error": 0.2328719982691759,
+      "restricted_loss": 0.5108664386704755,
+      "menu_mass_error": 0.17341856388308255,
+      "draw_mse": 0.6111391312020189,
+      "log_loss": 0.8373556834370547
+     },
+     "line_copy": {
+      "action_error": 0.02045595339207783,
+      "mse": 0.41361520538223684,
+      "menu_error": 0.014971068085639982,
+      "restricted_loss": 0.6001074011175805
+     },
+     "known_process": {
+      "mse": 0.30612215202826515,
+      "action_error": 0.2858850705261571,
+      "menu_error": 0.2410891364198489,
+      "restricted_loss": 0.5219683514630515
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3012100,
+    "init_seed": 3012103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.41538622015114607,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6029261314110054,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8275214765988048,
+      "log_loss": 0.9796807371237148
+     },
+     "copy": {
+      "action_error": 0.006899851036001373,
+      "mse": 0.4144500768184754,
+      "menu_error": 0.002780484917350957,
+      "restricted_loss": 0.6015110991141709
+     },
+     "sample_copy": {
+      "action_error": 0.021431896899898085,
+      "mse": 0.4135485554452136,
+      "menu_error": 0.020820696766320368,
+      "restricted_loss": 0.5986566368340674,
+      "menu_mass_error": 0.011400525165598944,
+      "draw_mse": 0.825389817347914,
+      "log_loss": 0.9774526447335854
+     },
+     "outcome": {
+      "action_error": 0.2855190052232823,
+      "mse": 0.3135612120467575,
+      "menu_error": 0.24290155693406792,
+      "restricted_loss": 0.513551360971366,
+      "menu_mass_error": 0.17479160718308526,
+      "draw_mse": 0.6125495402389634,
+      "log_loss": 0.839633484272453
+     },
+     "line_copy": {
+      "action_error": 0.02045595339207783,
+      "mse": 0.41361520538223684,
+      "menu_error": 0.014971068085639982,
+      "restricted_loss": 0.6001074011175805
+     },
+     "known_process": {
+      "mse": 0.30612215202826515,
+      "action_error": 0.2858850705261571,
+      "menu_error": 0.2410891364198489,
+      "restricted_loss": 0.5219683514630515
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3012110,
+    "init_seed": 3012112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.42575394577930203,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6234982848472242,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8378892022269608,
+      "log_loss": 0.9922587991384999
+     },
+     "copy": {
+      "action_error": 0.00552720216240137,
+      "mse": 0.4260496066393839,
+      "menu_error": 0.0026554445222308387,
+      "restricted_loss": 0.6212912746768694
+     },
+     "sample_copy": {
+      "action_error": 0.020508605048657726,
+      "mse": 0.4223715818614778,
+      "menu_error": 0.021866170100443668,
+      "restricted_loss": 0.6528097897462651,
+      "menu_mass_error": 0.012176545826452171,
+      "draw_mse": 0.8267767127970889,
+      "log_loss": 0.9884829121106495
+     },
+     "outcome": {
+      "action_error": 0.294708503313671,
+      "mse": 0.31134363181421354,
+      "menu_error": 0.2761134740570146,
+      "restricted_loss": 0.48159343277501765,
+      "menu_mass_error": 0.18454631470091165,
+      "draw_mse": 0.5963426521276929,
+      "log_loss": 0.8375225406415304
+     },
+     "line_copy": {
+      "action_error": 0.018309536535867747,
+      "mse": 0.4257564301860604,
+      "menu_error": 0.01243858235881368,
+      "restricted_loss": 0.6309379234758594
+     },
+     "known_process": {
+      "mse": 0.3131714953944647,
+      "action_error": 0.28908270308353345,
+      "menu_error": 0.26273868342173945,
+      "restricted_loss": 0.4895741198349445
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3012110,
+    "init_seed": 3012113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.42575394577930203,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6234982848472242,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8378892022269608,
+      "log_loss": 0.9922587991384999
+     },
+     "copy": {
+      "action_error": 0.009499551260863496,
+      "mse": 0.42446710881656347,
+      "menu_error": 0.011285804942168439,
+      "restricted_loss": 0.6137213673823695
+     },
+     "sample_copy": {
+      "action_error": 0.021130949142217845,
+      "mse": 0.42183289029189613,
+      "menu_error": 0.020091734966850874,
+      "restricted_loss": 0.6422575267682425,
+      "menu_mass_error": 0.012372939639244518,
+      "draw_mse": 0.8266418416787731,
+      "log_loss": 0.9877956366787635
+     },
+     "outcome": {
+      "action_error": 0.2969340096047824,
+      "mse": 0.31576388853249376,
+      "menu_error": 0.2921926034846206,
+      "restricted_loss": 0.48846255368466107,
+      "menu_mass_error": 0.1858254448929357,
+      "draw_mse": 0.5997277094162343,
+      "log_loss": 0.8454774807422523
+     },
+     "line_copy": {
+      "action_error": 0.018309536535867747,
+      "mse": 0.4257564301860604,
+      "menu_error": 0.01243858235881368,
+      "restricted_loss": 0.6309379234758594
+     },
+     "known_process": {
+      "mse": 0.3131714953944647,
+      "action_error": 0.28908270308353345,
+      "menu_error": 0.26273868342173945,
+      "restricted_loss": 0.4895741198349445
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.008195452713138658,
+   "sample_copy": 0.020662993282665843,
+   "outcome": 0.03953231771964984,
+   "line_copy": 0.0006576683744806128
+  }
+ },
+ {
+  "seed": 3013000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3013100,
+    "init_seed": 3013102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4290904942614746,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6124377936261955,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8256721328290813,
+      "log_loss": 0.9974881875507724
+     },
+     "copy": {
+      "action_error": 0.00862906905887991,
+      "mse": 0.43023168207450824,
+      "menu_error": 0.004865958951515314,
+      "restricted_loss": 0.6133548569505891
+     },
+     "sample_copy": {
+      "action_error": 0.014020186553714538,
+      "mse": 0.4283930270794951,
+      "menu_error": 0.0157120708413107,
+      "restricted_loss": 0.6186096369969263,
+      "menu_mass_error": 0.009586825830162866,
+      "draw_mse": 0.8134686004489318,
+      "log_loss": 0.9980260911892636
+     },
+     "outcome": {
+      "action_error": 0.2769919287493458,
+      "mse": 0.33432760437430564,
+      "menu_error": 0.24746163923432044,
+      "restricted_loss": 0.5369657420464915,
+      "menu_mass_error": 0.16487588669746414,
+      "draw_mse": 0.6505626628263037,
+      "log_loss": 0.8719099573900763
+     },
+     "line_copy": {
+      "action_error": 0.0169536330540224,
+      "mse": 0.42785275496160163,
+      "menu_error": 0.012039329760615421,
+      "restricted_loss": 0.6147309627584419
+     },
+     "known_process": {
+      "mse": 0.3251559924438174,
+      "action_error": 0.28953120957793543,
+      "menu_error": 0.259914624871455,
+      "restricted_loss": 0.5382690235249484
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3013100,
+    "init_seed": 3013103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4290904942614746,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6124377936261955,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8256721328290813,
+      "log_loss": 0.9974881875507724
+     },
+     "copy": {
+      "action_error": 0.0066994871510014965,
+      "mse": 0.43041526427877685,
+      "menu_error": 0.0022735336189614614,
+      "restricted_loss": 0.6179910646341981
+     },
+     "sample_copy": {
+      "action_error": 0.016768990879644674,
+      "mse": 0.4282718831757306,
+      "menu_error": 0.012612578837505982,
+      "restricted_loss": 0.6225547401909012,
+      "menu_mass_error": 0.011175560263379495,
+      "draw_mse": 0.8132636312431463,
+      "log_loss": 0.9978810163846368
+     },
+     "outcome": {
+      "action_error": 0.26905309953787854,
+      "mse": 0.33680581285397565,
+      "menu_error": 0.24010057341063668,
+      "restricted_loss": 0.5365292510763017,
+      "menu_mass_error": 0.16078891187884015,
+      "draw_mse": 0.648614406209654,
+      "log_loss": 0.876339889695964
+     },
+     "line_copy": {
+      "action_error": 0.0169536330540224,
+      "mse": 0.42785275496160163,
+      "menu_error": 0.012039329760615421,
+      "restricted_loss": 0.6147309627584419
+     },
+     "known_process": {
+      "mse": 0.3251559924438174,
+      "action_error": 0.28953120957793543,
+      "menu_error": 0.259914624871455,
+      "restricted_loss": 0.5382690235249484
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3013110,
+    "init_seed": 3013112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.46697984663797015,
+      "menu_error": 0.0,
+      "restricted_loss": 0.7239226044097795,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8635614852055767,
+      "log_loss": 1.0452581152173006
+     },
+     "copy": {
+      "action_error": 0.01181483404165371,
+      "mse": 0.46620807210748033,
+      "menu_error": 0.01733556652842234,
+      "restricted_loss": 0.7072777346030037
+     },
+     "sample_copy": {
+      "action_error": 0.03545522584467457,
+      "mse": 0.47337555666882186,
+      "menu_error": 0.019404172907475595,
+      "restricted_loss": 0.7276180646959334,
+      "menu_mass_error": 0.018652328327679973,
+      "draw_mse": 0.8739333399316517,
+      "log_loss": 1.0523853775015208
+     },
+     "outcome": {
+      "action_error": 0.2749187241672594,
+      "mse": 0.35790467819537874,
+      "menu_error": 0.26217561009715706,
+      "restricted_loss": 0.5962750028141516,
+      "menu_mass_error": 0.16295607483564323,
+      "draw_mse": 0.6629120657067946,
+      "log_loss": 0.9119436621701156
+     },
+     "line_copy": {
+      "action_error": 0.019597305154250545,
+      "mse": 0.46197497721994246,
+      "menu_error": 0.013377404539523368,
+      "restricted_loss": 0.722114513927884
+     },
+     "known_process": {
+      "mse": 0.3053897889085689,
+      "action_error": 0.2988825391514282,
+      "menu_error": 0.30275177324522223,
+      "restricted_loss": 0.5772378552663107
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3013110,
+    "init_seed": 3013113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.46697984663797015,
+      "menu_error": 0.0,
+      "restricted_loss": 0.7239226044097795,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8635614852055767,
+      "log_loss": 1.0452581152173006
+     },
+     "copy": {
+      "action_error": 0.01166072092068386,
+      "mse": 0.47018026511154215,
+      "menu_error": 0.008039176811503297,
+      "restricted_loss": 0.7168738089643919
+     },
+     "sample_copy": {
+      "action_error": 0.03700872991286035,
+      "mse": 0.4693949270816545,
+      "menu_error": 0.04240067749059436,
+      "restricted_loss": 0.7170059208173138,
+      "menu_mass_error": 0.020071085637291024,
+      "draw_mse": 0.8695820967445305,
+      "log_loss": 1.0474963103542272
+     },
+     "outcome": {
+      "action_error": 0.2794197643444401,
+      "mse": 0.3601389188299459,
+      "menu_error": 0.2721573201117202,
+      "restricted_loss": 0.5964753716994793,
+      "menu_mass_error": 0.1632269399995961,
+      "draw_mse": 0.666233695463409,
+      "log_loss": 0.9152883636082705
+     },
+     "line_copy": {
+      "action_error": 0.019597305154250545,
+      "mse": 0.46197497721994246,
+      "menu_error": 0.013377404539523368,
+      "restricted_loss": 0.722114513927884
+     },
+     "known_process": {
+      "mse": 0.3053897889085689,
+      "action_error": 0.2988825391514282,
+      "menu_error": 0.30275177324522223,
+      "restricted_loss": 0.5772378552663107
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.009433025986514314,
+   "sample_copy": 0.02489945489442572,
+   "outcome": 0.06940284457109915,
+   "line_copy": 0.0027908646103237673
+  }
+ },
+ {
+  "seed": 3014000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3014100,
+    "init_seed": 3014102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.41844475628896216,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5589905053253159,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8896707689010066,
+      "log_loss": 0.9867256279650394
+     },
+     "copy": {
+      "action_error": 0.008168105213720016,
+      "mse": 0.4176393533336716,
+      "menu_error": 0.007838400302779448,
+      "restricted_loss": 0.567522364079885
+     },
+     "sample_copy": {
+      "action_error": 0.019012045008059177,
+      "mse": 0.41669806756267663,
+      "menu_error": 0.02014022373599388,
+      "restricted_loss": 0.5677919538630593,
+      "menu_mass_error": 0.010665549091636658,
+      "draw_mse": 0.879111848477252,
+      "log_loss": 0.983859345843006
+     },
+     "outcome": {
+      "action_error": 0.289300974649408,
+      "mse": 0.28002359686497397,
+      "menu_error": 0.2252049109376841,
+      "restricted_loss": 0.478305741507964,
+      "menu_mass_error": 0.17939063407922842,
+      "draw_mse": 0.5926491959044877,
+      "log_loss": 0.7854217997638067
+     },
+     "line_copy": {
+      "action_error": 0.020614271792404663,
+      "mse": 0.41716269588155147,
+      "menu_error": 0.024059433899555397,
+      "restricted_loss": 0.5749537381741161
+     },
+     "known_process": {
+      "mse": 0.2806107320922083,
+      "action_error": 0.28941253429349584,
+      "menu_error": 0.22917744547142022,
+      "restricted_loss": 0.4830856354673273
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3014100,
+    "init_seed": 3014103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.41844475628896216,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5589905053253159,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8896707689010066,
+      "log_loss": 0.9867256279650394
+     },
+     "copy": {
+      "action_error": 0.011401762927997645,
+      "mse": 0.4170898400399507,
+      "menu_error": 0.014204288998709728,
+      "restricted_loss": 0.5659922673240014
+     },
+     "sample_copy": {
+      "action_error": 0.02195890587653558,
+      "mse": 0.4149195033129633,
+      "menu_error": 0.02122691157435274,
+      "restricted_loss": 0.5710870725456938,
+      "menu_mass_error": 0.011988755017998242,
+      "draw_mse": 0.8775979086497817,
+      "log_loss": 0.9819656688260743
+     },
+     "outcome": {
+      "action_error": 0.28684217757932917,
+      "mse": 0.286975118257522,
+      "menu_error": 0.21430486680915523,
+      "restricted_loss": 0.49282971773804607,
+      "menu_mass_error": 0.17722751287858432,
+      "draw_mse": 0.5988580958171741,
+      "log_loss": 0.7964434981344909
+     },
+     "line_copy": {
+      "action_error": 0.020614271792404663,
+      "mse": 0.41716269588155147,
+      "menu_error": 0.024059433899555397,
+      "restricted_loss": 0.5749537381741161
+     },
+     "known_process": {
+      "mse": 0.2806107320922083,
+      "action_error": 0.28941253429349584,
+      "menu_error": 0.22917744547142022,
+      "restricted_loss": 0.4830856354673273
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3014110,
+    "init_seed": 3014112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4517305660226209,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6443455466236075,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.9229565786346654,
+      "log_loss": 1.0220439347252634
+     },
+     "copy": {
+      "action_error": 0.016841909339402866,
+      "mse": 0.4540194608855694,
+      "menu_error": 0.017342203772450958,
+      "restricted_loss": 0.6510244182477192
+     },
+     "sample_copy": {
+      "action_error": 0.03262415249551095,
+      "mse": 0.4698573026298549,
+      "menu_error": 0.030016481937477243,
+      "restricted_loss": 0.6792065083858153,
+      "menu_mass_error": 0.016895256213907955,
+      "draw_mse": 0.9435641525207229,
+      "log_loss": 1.0412920120260534
+     },
+     "outcome": {
+      "action_error": 0.3291240436746225,
+      "mse": 0.3197891929051732,
+      "menu_error": 0.29943621023190337,
+      "restricted_loss": 0.5064083541904857,
+      "menu_mass_error": 0.19902542634380005,
+      "draw_mse": 0.6325250270307645,
+      "log_loss": 0.849017184338539
+     },
+     "line_copy": {
+      "action_error": 0.02135266118309164,
+      "mse": 0.45330175672340933,
+      "menu_error": 0.019640689760318113,
+      "restricted_loss": 0.6539607360021029
+     },
+     "known_process": {
+      "mse": 0.3080415945912193,
+      "action_error": 0.3064495909435332,
+      "menu_error": 0.2676254912426178,
+      "restricted_loss": 0.5175179800407259
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3014110,
+    "init_seed": 3014113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4517305660226209,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6443455466236075,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.9229565786346654,
+      "log_loss": 1.0220439347252634
+     },
+     "copy": {
+      "action_error": 0.010881231371836334,
+      "mse": 0.4526436261935141,
+      "menu_error": 0.006535982516826152,
+      "restricted_loss": 0.6444496291909828
+     },
+     "sample_copy": {
+      "action_error": 0.03131291895461738,
+      "mse": 0.4671487369387438,
+      "menu_error": 0.021659031381533043,
+      "restricted_loss": 0.6543317702537583,
+      "menu_mass_error": 0.01621617153998833,
+      "draw_mse": 0.9404969019940969,
+      "log_loss": 1.0384280052656225
+     },
+     "outcome": {
+      "action_error": 0.3339291857532795,
+      "mse": 0.3182132436841568,
+      "menu_error": 0.30269531888748974,
+      "restricted_loss": 0.5013432280373217,
+      "menu_mass_error": 0.20173164315369518,
+      "draw_mse": 0.6342894926134315,
+      "log_loss": 0.846433138112499
+     },
+     "line_copy": {
+      "action_error": 0.02135266118309164,
+      "mse": 0.45330175672340933,
+      "menu_error": 0.019640689760318113,
+      "restricted_loss": 0.6539607360021029
+     },
+     "known_process": {
+      "mse": 0.3080415945912193,
+      "action_error": 0.3064495909435332,
+      "menu_error": 0.2676254912426178,
+      "restricted_loss": 0.5175179800407259
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.01005636114857777,
+   "sample_copy": 0.02728742048916829,
+   "outcome": 0.08338400141727556,
+   "line_copy": 0.0036447158316225492
+  }
+ },
+ {
+  "seed": 3015000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3015100,
+    "init_seed": 3015102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4332443866350607,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6374548873972514,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.9158273604961125,
+      "log_loss": 1.0035180511284056
+     },
+     "copy": {
+      "action_error": 0.009206748653127973,
+      "mse": 0.43323193839438007,
+      "menu_error": 0.00837781618221561,
+      "restricted_loss": 0.6371434842544994
+     },
+     "sample_copy": {
+      "action_error": 0.030323248763099768,
+      "mse": 0.42934612709535797,
+      "menu_error": 0.012766262428194652,
+      "restricted_loss": 0.629280389784104,
+      "menu_mass_error": 0.016467190511293747,
+      "draw_mse": 0.9023326623145194,
+      "log_loss": 0.9984615314764897
+     },
+     "outcome": {
+      "action_error": 0.2917957079664231,
+      "mse": 0.31546572791550415,
+      "menu_error": 0.2568541143012897,
+      "restricted_loss": 0.49343036240467986,
+      "menu_mass_error": 0.19410837066072345,
+      "draw_mse": 0.5936155266308267,
+      "log_loss": 0.8462196356742641
+     },
+     "line_copy": {
+      "action_error": 0.017220166998635652,
+      "mse": 0.4322414065773614,
+      "menu_error": 0.012883652164507486,
+      "restricted_loss": 0.6319275102952383
+     },
+     "known_process": {
+      "mse": 0.3101733639025931,
+      "action_error": 0.2946920266149983,
+      "menu_error": 0.2711837189517642,
+      "restricted_loss": 0.49177155793281174
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3015100,
+    "init_seed": 3015103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4332443866350607,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6374548873972514,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.9158273604961125,
+      "log_loss": 1.0035180511284056
+     },
+     "copy": {
+      "action_error": 0.00479964747267751,
+      "mse": 0.43385871991497554,
+      "menu_error": 0.005157678182609928,
+      "restricted_loss": 0.6396309421023315
+     },
+     "sample_copy": {
+      "action_error": 0.03716398819772094,
+      "mse": 0.4340559159537169,
+      "menu_error": 0.03073804412608407,
+      "restricted_loss": 0.6362263364722653,
+      "menu_mass_error": 0.01984846927085882,
+      "draw_mse": 0.9063051329554151,
+      "log_loss": 1.0033766637152541
+     },
+     "outcome": {
+      "action_error": 0.2948550287320867,
+      "mse": 0.3152335521062739,
+      "menu_error": 0.25898796778135164,
+      "restricted_loss": 0.4994389887842228,
+      "menu_mass_error": 0.19566674135396583,
+      "draw_mse": 0.593478846289481,
+      "log_loss": 0.8457794290061593
+     },
+     "line_copy": {
+      "action_error": 0.017220166998635652,
+      "mse": 0.4322414065773614,
+      "menu_error": 0.012883652164507486,
+      "restricted_loss": 0.6319275102952383
+     },
+     "known_process": {
+      "mse": 0.3101733639025931,
+      "action_error": 0.2946920266149983,
+      "menu_error": 0.2711837189517642,
+      "restricted_loss": 0.49177155793281174
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3015110,
+    "init_seed": 3015112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.3982866001977134,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5823658113762895,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8808695740587651,
+      "log_loss": 0.9672985942361981
+     },
+     "copy": {
+      "action_error": 0.00938418668046412,
+      "mse": 0.39903397141762464,
+      "menu_error": 0.00946678749357932,
+      "restricted_loss": 0.5916835169372017
+     },
+     "sample_copy": {
+      "action_error": 0.020765837553184317,
+      "mse": 0.3978408903678656,
+      "menu_error": 0.014724628699889702,
+      "restricted_loss": 0.5874480401139162,
+      "menu_mass_error": 0.011861736159124826,
+      "draw_mse": 0.8909755529838757,
+      "log_loss": 0.9688316007157451
+     },
+     "outcome": {
+      "action_error": 0.28318247729717283,
+      "mse": 0.28873213641508294,
+      "menu_error": 0.2699569497896672,
+      "restricted_loss": 0.4753449106953551,
+      "menu_mass_error": 0.1757617724032797,
+      "draw_mse": 0.6131457871662085,
+      "log_loss": 0.8010767397028009
+     },
+     "line_copy": {
+      "action_error": 0.017698471197964756,
+      "mse": 0.39837599671923,
+      "menu_error": 0.016559124474651472,
+      "restricted_loss": 0.5896643542925235
+     },
+     "known_process": {
+      "mse": 0.2847252640293147,
+      "action_error": 0.278020389587108,
+      "menu_error": 0.2679656483729499,
+      "restricted_loss": 0.482786764357092
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3015110,
+    "init_seed": 3015113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.3982866001977134,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5823658113762895,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8808695740587651,
+      "log_loss": 0.9672985942361981
+     },
+     "copy": {
+      "action_error": 0.012672015813482611,
+      "mse": 0.39965258540602683,
+      "menu_error": 0.008048319496064181,
+      "restricted_loss": 0.5926025017724125
+     },
+     "sample_copy": {
+      "action_error": 0.024096971539147204,
+      "mse": 0.3980584805176548,
+      "menu_error": 0.026981609568570215,
+      "restricted_loss": 0.5959772767957964,
+      "menu_mass_error": 0.013314435929048888,
+      "draw_mse": 0.8910767433367488,
+      "log_loss": 0.9690294744101486
+     },
+     "outcome": {
+      "action_error": 0.27619690925001233,
+      "mse": 0.28748707436841675,
+      "menu_error": 0.2735663693536493,
+      "restricted_loss": 0.4764308225143986,
+      "menu_mass_error": 0.17078813387760536,
+      "draw_mse": 0.6150286407923122,
+      "log_loss": 0.7997242415825006
+     },
+     "line_copy": {
+      "action_error": 0.017698471197964756,
+      "mse": 0.39837599671923,
+      "menu_error": 0.016559124474651472,
+      "restricted_loss": 0.5896643542925235
+     },
+     "known_process": {
+      "mse": 0.2847252640293147,
+      "action_error": 0.278020389587108,
+      "menu_error": 0.2679656483729499,
+      "restricted_loss": 0.482786764357092
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.009278116329939246,
+   "sample_copy": 0.028686948974286443,
+   "outcome": 0.04203010552885943,
+   "line_copy": 0.0010642480876724388
+  }
+ },
+ {
+  "seed": 3016000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3016100,
+    "init_seed": 3016102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4492420667799697,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5856846600639467,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8696954390985632,
+      "log_loss": 1.0199629869514877
+     },
+     "copy": {
+      "action_error": 0.0020282734794344836,
+      "mse": 0.44920364527435763,
+      "menu_error": 0.000265404046976909,
+      "restricted_loss": 0.5856993822917639
+     },
+     "sample_copy": {
+      "action_error": 0.024804289479086496,
+      "mse": 0.44630962260705914,
+      "menu_error": 0.020174156623054433,
+      "restricted_loss": 0.5920415706338852,
+      "menu_mass_error": 0.014162481262874204,
+      "draw_mse": 0.8752495760764626,
+      "log_loss": 1.0159665675750638
+     },
+     "outcome": {
+      "action_error": 0.3229714779929083,
+      "mse": 0.3159480493207625,
+      "menu_error": 0.30242198614855276,
+      "restricted_loss": 0.4607488574202986,
+      "menu_mass_error": 0.188502246914836,
+      "draw_mse": 0.6446750368367506,
+      "log_loss": 0.8432376762240252
+     },
+     "line_copy": {
+      "action_error": 0.02560973935162137,
+      "mse": 0.4481910926580239,
+      "menu_error": 0.016300695585491905,
+      "restricted_loss": 0.6074586714077522
+     },
+     "known_process": {
+      "mse": 0.3076859109857509,
+      "action_error": 0.2996756801159907,
+      "menu_error": 0.2642469833961065,
+      "restricted_loss": 0.457526305501279
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3016100,
+    "init_seed": 3016103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4492420667799697,
+      "menu_error": 0.0,
+      "restricted_loss": 0.5856846600639467,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8696954390985632,
+      "log_loss": 1.0199629869514877
+     },
+     "copy": {
+      "action_error": 0.0027133103639465426,
+      "mse": 0.4489475983119336,
+      "menu_error": 0.002480084934580414,
+      "restricted_loss": 0.5885694658154588
+     },
+     "sample_copy": {
+      "action_error": 0.022932018224137606,
+      "mse": 0.44561461626298626,
+      "menu_error": 0.024886756672111474,
+      "restricted_loss": 0.585511690138604,
+      "menu_mass_error": 0.013213748912636544,
+      "draw_mse": 0.8743432751343418,
+      "log_loss": 1.0151660635379847
+     },
+     "outcome": {
+      "action_error": 0.3209007975770896,
+      "mse": 0.31789516018046027,
+      "menu_error": 0.2865219154386513,
+      "restricted_loss": 0.46848699813261047,
+      "menu_mass_error": 0.18783808790405415,
+      "draw_mse": 0.6463435237675236,
+      "log_loss": 0.8461854725222142
+     },
+     "line_copy": {
+      "action_error": 0.02560973935162137,
+      "mse": 0.4481910926580239,
+      "menu_error": 0.016300695585491905,
+      "restricted_loss": 0.6074586714077522
+     },
+     "known_process": {
+      "mse": 0.3076859109857509,
+      "action_error": 0.2996756801159907,
+      "menu_error": 0.2642469833961065,
+      "restricted_loss": 0.457526305501279
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3016110,
+    "init_seed": 3016112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4855755761846746,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6808537755773025,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.9060289485032681,
+      "log_loss": 1.0631705240968594
+     },
+     "copy": {
+      "action_error": 0.0021166755691649423,
+      "mse": 0.48577059765406205,
+      "menu_error": 0.005461947817050968,
+      "restricted_loss": 0.6840515130083412
+     },
+     "sample_copy": {
+      "action_error": 0.026826211783737345,
+      "mse": 0.47935595218620125,
+      "menu_error": 0.03251029146838894,
+      "restricted_loss": 0.6632440423996161,
+      "menu_mass_error": 0.015045216973940633,
+      "draw_mse": 0.8928358307351063,
+      "log_loss": 1.0570258752121775
+     },
+     "outcome": {
+      "action_error": 0.3101063355177389,
+      "mse": 0.31868937064050123,
+      "menu_error": 0.29666504683376627,
+      "restricted_loss": 0.4884746917354985,
+      "menu_mass_error": 0.18517194569214515,
+      "draw_mse": 0.6275292251300454,
+      "log_loss": 0.847418322591476
+     },
+     "line_copy": {
+      "action_error": 0.023309794452773244,
+      "mse": 0.48414496810740826,
+      "menu_error": 0.02486618250224638,
+      "restricted_loss": 0.6920484014372535
+     },
+     "known_process": {
+      "mse": 0.31553431573711327,
+      "action_error": 0.3062780542954208,
+      "menu_error": 0.29876536053579744,
+      "restricted_loss": 0.4790789441583659
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3016110,
+    "init_seed": 3016113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4855755761846746,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6808537755773025,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.9060289485032681,
+      "log_loss": 1.0631705240968594
+     },
+     "copy": {
+      "action_error": 0.0029284527996384442,
+      "mse": 0.4853740855141081,
+      "menu_error": 0.004658318610233906,
+      "restricted_loss": 0.6785855906507874
+     },
+     "sample_copy": {
+      "action_error": 0.02426356013797275,
+      "mse": 0.4791597418735259,
+      "menu_error": 0.03470507449322145,
+      "restricted_loss": 0.6782338553956498,
+      "menu_mass_error": 0.01373030418915127,
+      "draw_mse": 0.892771550177989,
+      "log_loss": 1.0567632999444323
+     },
+     "outcome": {
+      "action_error": 0.3078888281770664,
+      "mse": 0.3179056775646017,
+      "menu_error": 0.29093280638437596,
+      "restricted_loss": 0.4888102535729357,
+      "menu_mass_error": 0.18429236253743783,
+      "draw_mse": 0.6271126489185941,
+      "log_loss": 0.8461324798932087
+     },
+     "line_copy": {
+      "action_error": 0.023309794452773244,
+      "mse": 0.48414496810740826,
+      "menu_error": 0.02486618250224638,
+      "restricted_loss": 0.6920484014372535
+     },
+     "known_process": {
+      "mse": 0.31553431573711327,
+      "action_error": 0.3062780542954208,
+      "menu_error": 0.29876536053579744,
+      "restricted_loss": 0.4790789441583659
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.0036370503565937187,
+   "sample_copy": 0.031023914626183022,
+   "outcome": 0.053960553474034396,
+   "line_copy": 0.002779677127706345
+  }
+ },
+ {
+  "seed": 3017000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 3017100,
+    "init_seed": 3017102,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4185460765591817,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6815157619517213,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8110375308469957,
+      "log_loss": 0.9845096002269481
+     },
+     "copy": {
+      "action_error": 0.011903319235771759,
+      "mse": 0.4171706957111773,
+      "menu_error": 0.01435305843990297,
+      "restricted_loss": 0.6698496508946404
+     },
+     "sample_copy": {
+      "action_error": 0.024539372886763184,
+      "mse": 0.42570445124159517,
+      "menu_error": 0.017517597351900293,
+      "restricted_loss": 0.6761336507035829,
+      "menu_mass_error": 0.015850365590958912,
+      "draw_mse": 0.8357165087593847,
+      "log_loss": 0.9922906803760212
+     },
+     "outcome": {
+      "action_error": 0.28079517737310244,
+      "mse": 0.2922534599888369,
+      "menu_error": 0.28035091947706914,
+      "restricted_loss": 0.5268980985845083,
+      "menu_mass_error": 0.1806632491581275,
+      "draw_mse": 0.5556941761037298,
+      "log_loss": 0.806660513661994
+     },
+     "line_copy": {
+      "action_error": 0.012832276424810716,
+      "mse": 0.4176795778810283,
+      "menu_error": 0.01297113582245383,
+      "restricted_loss": 0.671914932086807
+     },
+     "known_process": {
+      "mse": 0.29109478603305855,
+      "action_error": 0.28995383158131555,
+      "menu_error": 0.2924468141325983,
+      "restricted_loss": 0.536506448938628
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 3017100,
+    "init_seed": 3017103,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4185460765591817,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6815157619517213,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8110375308469957,
+      "log_loss": 0.9845096002269481
+     },
+     "copy": {
+      "action_error": 0.012027894288228093,
+      "mse": 0.41775651868680697,
+      "menu_error": 0.012954367367230667,
+      "restricted_loss": 0.6719048378268156
+     },
+     "sample_copy": {
+      "action_error": 0.02823253530781452,
+      "mse": 0.4270683673351319,
+      "menu_error": 0.013973564113250115,
+      "restricted_loss": 0.6888662384772201,
+      "menu_mass_error": 0.017653274738718878,
+      "draw_mse": 0.8369980040517431,
+      "log_loss": 0.9939581358946675
+     },
+     "outcome": {
+      "action_error": 0.2813197241491215,
+      "mse": 0.29059976757743,
+      "menu_error": 0.27659067332676934,
+      "restricted_loss": 0.5335159037401593,
+      "menu_mass_error": 0.18057168922628705,
+      "draw_mse": 0.5546013323294008,
+      "log_loss": 0.8034134943848001
+     },
+     "line_copy": {
+      "action_error": 0.012832276424810716,
+      "mse": 0.4176795778810283,
+      "menu_error": 0.01297113582245383,
+      "restricted_loss": 0.671914932086807
+     },
+     "known_process": {
+      "mse": 0.29109478603305855,
+      "action_error": 0.28995383158131555,
+      "menu_error": 0.2924468141325983,
+      "restricted_loss": 0.536506448938628
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 3017110,
+    "init_seed": 3017112,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4408927931641148,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6415100103289249,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8333842474519289,
+      "log_loss": 1.0129773749527466
+     },
+     "copy": {
+      "action_error": 0.01061560869551567,
+      "mse": 0.44325092352448514,
+      "menu_error": 0.007722403013699056,
+      "restricted_loss": 0.6428685866666282
+     },
+     "sample_copy": {
+      "action_error": 0.026123090281711767,
+      "mse": 0.44527688927125575,
+      "menu_error": 0.030727480555030263,
+      "restricted_loss": 0.6393940349472687,
+      "menu_mass_error": 0.016199795946771157,
+      "draw_mse": 0.8507207383990789,
+      "log_loss": 1.0166748470814855
+     },
+     "outcome": {
+      "action_error": 0.31062177650355294,
+      "mse": 0.3072729242386546,
+      "menu_error": 0.3173379953191952,
+      "restricted_loss": 0.4954387155872542,
+      "menu_mass_error": 0.18728235536899007,
+      "draw_mse": 0.617236222849104,
+      "log_loss": 0.8289480158572817
+     },
+     "line_copy": {
+      "action_error": 0.013476041128660342,
+      "mse": 0.4425818382445692,
+      "menu_error": 0.014766857613950765,
+      "restricted_loss": 0.6416421973913373
+     },
+     "known_process": {
+      "mse": 0.30037039808908633,
+      "action_error": 0.2866750685605756,
+      "menu_error": 0.291906471932538,
+      "restricted_loss": 0.5059556417030836
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 3017110,
+    "init_seed": 3017113,
+    "metrics": {
+     "query": {
+      "action_error": 0.0,
+      "mse": 0.4408927931641148,
+      "menu_error": 0.0,
+      "restricted_loss": 0.6415100103289249,
+      "menu_mass_error": 0.0,
+      "draw_mse": 0.8333842474519289,
+      "log_loss": 1.0129773749527466
+     },
+     "copy": {
+      "action_error": 0.011147011238762357,
+      "mse": 0.44329164675242905,
+      "menu_error": 0.004314880867879555,
+      "restricted_loss": 0.6389475287556473
+     },
+     "sample_copy": {
+      "action_error": 0.03042296686712166,
+      "mse": 0.4511478446686921,
+      "menu_error": 0.026706136575036923,
+      "restricted_loss": 0.6367182059929303,
+      "menu_mass_error": 0.018746768593321743,
+      "draw_mse": 0.8563276429709472,
+      "log_loss": 1.023951842669318
+     },
+     "outcome": {
+      "action_error": 0.31358114514848057,
+      "mse": 0.3118786726946948,
+      "menu_error": 0.3101019621529202,
+      "restricted_loss": 0.49675129529389345,
+      "menu_mass_error": 0.18828015690198505,
+      "draw_mse": 0.6197674514414584,
+      "log_loss": 0.8364096389526141
+     },
+     "line_copy": {
+      "action_error": 0.013476041128660342,
+      "mse": 0.4425818382445692,
+      "menu_error": 0.014766857613950765,
+      "restricted_loss": 0.6416421973913373
+     },
+     "known_process": {
+      "mse": 0.30037039808908633,
+      "action_error": 0.2866750685605756,
+      "menu_error": 0.291906471932538,
+      "restricted_loss": 0.5059556417030836
+     }
+    }
+   }
+  ],
+  "stability": {
+   "query": 0.0,
+   "copy": 0.006007483409773907,
+   "sample_copy": 0.03098502091056876,
+   "outcome": 0.06268109485514961,
+   "line_copy": 0.0010266766930168382
+  }
+ }
+]

@@ -1,10 +1,10 @@
 # Policy–Value Isomorph Research Program — TODO
 
-Last updated 2026-11-23
+Last updated 2026-12-03
 
 ## Resume here
 
-**Checkpoint F is complete. Task 83, the first task of Phase VI, is next and has not started.** Release the first empirical report and reproducible benchmark for tic-tac-toe, Connect Four and 4×4 Reversi before extending the study to other domains. The review measures games won, moves copied and choices predicted when the favorite is removed. [Checkpoint F review](CHECKPOINT_F.md) · [Three-game research report](PHASE_V.md) · [Diagnosis and perfect-fit controls](AGREEMENT_DIAGNOSIS.md)
+**Checkpoint G is complete. Task 91, the first task in Phase VII, is next and has not started.** The review records which choices and consequences can be checked in games, motor control and forecasting, and how to ask a controller for a choice from a limited set of commands. [Checkpoint G review](CHECKPOINT_G.md) · [Phase VI findings](PHASE_VI.md) · [Data and reproduction](experiments/phase_vi/README.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -651,42 +651,51 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 # Phase VI — Continuous controllers and time-series policies
 
-- [ ] **83. Generalize adapters to history-based and continuous-action policies.**
+- [x] **83. Generalize adapters to history-based and continuous-action policies.**
+  - Completed 2026-12-03. A bounded action adapter keeps the full observation and action history and samples finite menus on demand. The round-trip fixture reconstructs a history-dependent decision and checks distances and bounds. [Adapter](src/policy_value_isomorph/continuous_adapter.py) · [Fixture](tests/test_continuous_adapter.py)
   - Add metric actions, candidate samplers, action bounds, and trajectory histories without forcing finite enumeration.
   - **Done when:** discrete adapters remain unchanged and a continuous toy fixture round-trips.
 
-- [ ] **84. Add a lightweight continuous-control environment.**
+- [x] **84. Add a lightweight continuous-control environment.**
+  - Completed 2026-12-03. Implemented a bounded-torque pendulum and four controllers. A scripted feedback rule and an independently fitted neural copy can each issue a fixed command or sample a bounded random command. [Dynamics and training](src/policy_value_isomorph/pendulum.py) · [Physics and interface checks](tests/test_phase_vi_pendulum.py)
   - Start with a reproducible Gymnasium-class task such as Pendulum; avoid MuJoCo as the first dependency.
   - **Done when:** scripted and trained deterministic/stochastic controllers are available.
 
-- [ ] **85. Recover continuous action-energy landscapes.**
+- [x] **85. Recover continuous action-energy landscapes.**
+  - Completed 2026-12-03. Compared four torque scores on fresh states and complete episodes over 16 independent originals. Tested local slope and curvature against known cases and plotted the action and angle slices. [Protocol](experiments/phase_vi/PROTOCOL.md) · [Measurements](experiments/phase_vi/control/summary.json) · [Slices](experiments/phase_vi/control/slices.png)
   - Compare exact distance-to-action encodings, local policy distillation, sampled candidate rankings, and return critics.
   - **Done when:** 1D/2D slices and local geometry metrics are validated.
 
-- [ ] **86. Measure continuous-domain stability and stochastic completion.**
+- [x] **86. Measure continuous-domain stability and stochastic completion.**
+  - Completed 2026-12-03. Sixteen fresh original controllers supplied repeated fits and paired physical episodes. Measured probability and behavior changes with sampling temperature, physical units, cell spacing, and independent fits. Two sampling widths with the same deterministic favorite produced different action distributions. [Design and scope](experiments/phase_vi/PROTOCOL.md) · [Measured effects](experiments/phase_vi/sampling/summary.json)
   - Account for base measures, action scaling, candidate density, and temperature.
   - **Done when:** induced densities and controller behavior are compared across independent recoveries.
 
-- [ ] **87. Gate a simulated robot-controller case study.**
+- [x] **87. Gate a simulated robot-controller case study.**
+  - Completed 2026-12-03. Completed the two-motor joint case. It adds an observable distinction between copying motor commands and controlling motion using the existing simulator. All 270 fixed comparisons with the same net torque had identical joint motion and 12-step reward. Separately charging each motor for its own effort distinguishes some allocations. [Exact population](experiments/phase_vi/robot.json) · [Simulator and enumeration](src/policy_value_isomorph/redundant_joint.py)
   - Select a simple simulator only if Tasks 84–86 show stable value recovery and the added dependency buys a genuinely new test.
   - **Done when:** either complete the scoped case study or document a justified rejection/defer decision.
 
-- [ ] **88. Define a time-series model as a policy over predictions or interventions.**
+- [x] **88. Define a time-series model as a policy over predictions or interventions.**
+  - Completed 2026-12-03. Defined two-history forecasting with fixed and random sources, explicit restricted-menu replies, a passive transition and a loss for every candidate on the same realized future. The exact expected loss also follows from the known synthetic process. [Forecast contract](experiments/phase_vi/PROTOCOL.md) · [Tape and original](src/policy_value_isomorph/forecast_policy.py) · [Counterfactual fixture](tests/test_forecast_policy.py)
   - Make context/history, output candidates, transition/evaluation semantics, and task loss explicit.
   - **Done when:** the mapping is not merely metaphorical and supports counterfactual candidate scoring.
 
-- [ ] **89. Implement a forecasting-policy pilot.**
+- [x] **89. Implement a forecasting-policy pilot.**
+  - Completed 2026-12-03. Completed the planned 16 independent forecasters with whole series withheld and four reconstructions per original. Measured copying error, distributions over alternative forecasts, and realized prediction loss. [Measured effects](experiments/phase_vi/forecast/summary.json) · [Alternative forecasts and predictive uncertainty](experiments/phase_vi/forecast/alternatives.png)
   - Use a small deterministic and probabilistic forecaster; recover decoder score and negative-loss/return-like value over candidate forecasts.
   - **Done when:** nearby forecast alternatives and uncertainty can be visualized.
 
-- [ ] **90. Test cross-domain invariants.**
+- [x] **90. Test cross-domain invariants.**
+  - Completed 2026-12-03. Published the domain-by-domain capability matrix, uncertainty for all three aims, and finite checks of common score transformations. The control and forecasting comparisons vary original training, withheld data and fitting. [Interpretations and limits of H6](PHASE_VI.md) · [Paired rankings and exact fixtures](experiments/phase_vi/portability.json) · [Design verification](tests/test_phase_vi_results.py)
   - Compare which stability and interpretability metrics survive games, control, and forecasting.
   - Apply the three selection criteria using the domain's actual return or forecasting loss for task performance. State which counterfactuals can be checked for each source.
   - **Done when:** PV-H6 has a capability matrix rather than a universal claim by assertion.
 
 ## Checkpoint G — Non-sequence portability
 
-- [ ] Report coverage across discrete games, control, and forecasting. Give the tasks and measurements supported in each domain, errors under the shared assumptions, and the changes required for uncovered cases. Use those results to decide any changes to the interface.
+- [x] Report coverage across discrete games, control, and forecasting. Give the tasks and measurements supported in each domain, errors under the shared assumptions, and the changes required for uncovered cases. Use those results to decide any changes to the interface.
+  - Completed 2026-12-03. Kept the shared decision interface and added a restricted-choice query for continuous controllers that supply their own rule. On each of 5,120 frozen pendulum states the query reproduced the benchmark's choices from both the 33-torque grid and five offered torques. The review identifies what additional observations are needed for changed rewards, forecasts that affect their subjects, and separate motor commands. [Decision, paired errors and coverage](CHECKPOINT_G.md) · [Replay command and implementation](scripts/review_checkpoint_g.py)
 
 ---
 
@@ -754,6 +763,20 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Use activation patching, steering, ablation, or controlled latent edits and predict their effect on action values and choices.
   - **Done when:** predicted direction and size are recorded before intervention and observed changes are compared numerically with matched controls.
 
+- [ ] **103a. Module 1 — What do individual units and their contributing subnetworks value?**
+  - Start with tic-tac-toe. A *hidden unit* produces one internal number for each board. The *readout* combines the last hidden layer into the board score used to choose a move. Train and freeze the original player first. Fit board-scoring networks to its observed move counts divided by visits to the board where the move was available. Keep game results out of this fitting target.
+  - Test the proposed X and O interpretation against explicit alternatives. On each legal board, calculate X's and O's separate chances of winning under two rules for finishing the game. Under one, both seats use the frozen original player. Under the other, both choose uniformly among legal moves. Retain draws so that a lower chance of X winning can mean a higher chance of a draw or an O win. Compare how accurately individual units and groups predict each chance, the original player's move frequencies, and simpler features such as occupancy of a particular cell. Examine boards where these explanations predict different rankings. Record meanings suggested by inspecting training boards and test them on withheld boards.
+  - Measure how the network *uses* each candidate. Replace its unit or group activity with activity from another legal board while holding the rest fixed. Predict and measure the resulting changes in the output score, the ordering of legal moves and the chosen move. Compare with changes of matched magnitude to randomly chosen units in the same layer. Measure the contribution of the proposed X and O signals separately for moves made by each seat. A final weighted sum has fixed weights, so trace any turn-dependent combination back to where it is computed.
+  - Try final hidden layers of 1, 2, 8 and 32 units, and vary the number of hidden layers separately. Include networks trained through all layers and a control that keeps randomly initialized hidden weights fixed and fits only the readout. Keep inputs, counts and board splits paired. Report training loss, move agreement and the distribution of prediction errors and intervention effects across **all** units, by layer, architecture and independent fit.
+  - For the recursive question, define a *subnetwork* by its inputs, included units and connections, and designated output. Begin with all paths feeding one candidate unit. Work backward layer by layer, repeating the prediction and replacement tests on its contributors. Include equally sized subnetworks chosen without looking at results and retain examples where contributors encode board features or cancel one another. Report the number examined out of each defined population, which meanings recur, and how the effects change with depth. A claim covering every subnetwork requires an argument over a specified class.
+
+- [ ] **103b. Module 2 — Where do the original player and its board-scoring network compute alike or differently?**
+  - Use the paired networks and candidate meanings from 103a, including those with small measured effects. A layer's *representation* is the list of its unit activities for each input board. Compare every pair of layers on **identical legal boards**, allowing different depths and widths. For the separate move comparison, give the original player the board before the move, score each legal successor with the board network, and choose the highest score using the recorded tie rule.
+  - For each layer, measure the distance between the two activity lists for each pair of boards. Correlate those distances across networks to measure how similarly the layers group boards. Also fit a linear map from one layer's activities to the other's on training boards and measure its prediction error on withheld boards. Include controls using the board cells alone, untrained networks, and independently trained copies solving the same task. Check how the measures respond to reordering units while preserving the network's output.
+  - Locate where the computations separate. At each depth measure how accurately the activities predict the seat-specific quantities from 103a and the original player's legal move ordering. Substitute the mapped activities from one network into the other, let the remaining layers run, and measure the change in score and move agreement relative to the unaltered recipient and matched control substitutions. Compare evidence for a shared computation up to the readout, an earlier change, or differences spread over several layers. Report the full layer-by-layer effects.
+  - Explain cases of similar play with different internal activity. On the same boards, distinguish a change of internal coordinates recovered by the fitted map, different features that favor the same move, and different moves with the same best guaranteed game result. Use the interventions from 103a to test those explanations. Give board examples and denominators, the fraction of moves copied, and paired win, draw and loss rates against the same named opponents with seats equally weighted.
+  - For both modules, reserve whole groups of rotated or reflected boards for evaluation before selecting units or fitting maps. Use pilot variation to plan fresh repetitions of original-player training, game collection, board splits and network initialization. Publish individual repetitions, their mean and spread, paired differences with 95% confidence intervals and numerical p-values adjusted across the planned comparisons. Separate exact results on a fixed set of boards from variation across trained networks. [Replication and statistical evidence](docs/evaluation_contract.md#replication-and-statistical-evidence)
+
 - [ ] **104. Test backpropagated marginal-value semantics.**
   - Compare `-dL/dh` or objective gradients with recovered local value differences and policy sensitivity.
   - **Done when:** the result distinguishes training-objective marginal value from deployment return or latent preference.
@@ -781,6 +804,7 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 ## Checkpoint I — Interpretability adjudication
 
 - [ ] Quantify how accurately recovered values predict behavior under changed conditions and how much altering the proposed internal mechanism changes decisions. Report both effects, their uncertainty and the tested conditions before updating the project title or subtitle.
+- [ ] Review Tasks 103a and 103b together. Identify which unit or group interpretations recur across architectures, how far they can be traced through contributing subnetworks, and at which layers the two networks share or change the computation that produces their moves. Include alternative explanations that still fit the measured effects.
 
 ---
 
