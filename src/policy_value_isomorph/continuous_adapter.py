@@ -1,4 +1,5 @@
 """Bounded real actions over an ordered history of observations and decisions."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -38,7 +39,9 @@ class ContinuousAdapter:
     draw: Callable[[History, Random], Vector] | None = None
 
     def __post_init__(self) -> None:
-        if not self.bounds or any(not (isfinite(a) and isfinite(b) and a < b) for a, b in self.bounds):
+        if not self.bounds or any(
+            not (isfinite(a) and isfinite(b) and a < b) for a, b in self.bounds
+        ):
             raise ValueError("each action coordinate needs finite bounds with positive width")
 
     def checked(self, action: Vector) -> Vector:
@@ -47,6 +50,23 @@ class ContinuousAdapter:
         ):
             raise ValueError("action outside the physical bounds")
         return action
+
+    @property
+    def capabilities(self) -> frozenset[str]:
+        return frozenset({"action", "sample", "transition", "sample_candidates", "distance"})
+
+    def encode(self, history: History) -> Vector:
+        """Keep temporal order, vector dimensions and the distinction between action and state."""
+        encoded = [
+            float(len(history.observations)),
+            float(len(history.observations[0])),
+            float(len(self.bounds)),
+        ]
+        encoded.extend(history.observations[0])
+        for action, observation in zip(history.actions, history.observations[1:], strict=True):
+            encoded.extend(self.checked(action))
+            encoded.extend(observation)
+        return tuple(encoded)
 
     def candidates(self, history: History, *, draws: int, seed: int) -> Candidates[Vector]:
         return sample_continuous(self.bounds, draws=draws, seed=seed)

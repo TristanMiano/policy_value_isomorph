@@ -828,7 +828,8 @@
     "holm_p": null,
     "positive": 0,
     "equal": 16,
-    "negative": 0
+    "negative": 0,
+    "identity": "same mathematical quantity, numerical rounding only"
    }
   },
   {
@@ -850,11 +851,12 @@
      5.110070618095436e-18
     ],
     "n": 16,
-    "p": 0.6692274972949901,
-    "holm_p": 1.0,
+    "p": null,
+    "holm_p": null,
     "positive": 7,
     "equal": 5,
-    "negative": 4
+    "negative": 4,
+    "identity": "same mathematical quantity, numerical rounding only"
    }
   },
   {
@@ -880,7 +882,8 @@
     "holm_p": null,
     "positive": 0,
     "equal": 16,
-    "negative": 0
+    "negative": 0,
+    "identity": "same mathematical quantity, numerical rounding only"
    }
   },
   {
@@ -906,7 +909,8 @@
     "holm_p": null,
     "positive": 0,
     "equal": 16,
-    "negative": 0
+    "negative": 0,
+    "identity": "same mathematical quantity, numerical rounding only"
    }
   }
  ]

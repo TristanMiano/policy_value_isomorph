@@ -1,4 +1,5 @@
 """A batch of independent, single-joint pendulums. Higher return means less physical cost."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -42,10 +43,12 @@ def teacher(state: Array) -> Array:
 
 def quantile(center: Array, sigma: float, u: Array) -> Array:
     """Quantile of a normal law restricted to the physical interval."""
-    if sigma <= 0 or not np.all((u >= 0) & (u <= 1)):
+    if not np.isfinite(sigma) or sigma <= 0 or not np.all((u >= 0) & (u <= 1)):
         raise ValueError("expected a positive width and probabilities")
     lo, hi = ndtr((-LIMIT - center) / sigma), ndtr((LIMIT - center) / sigma)
-    return np.clip(center + sigma * ndtri(np.clip(lo + u * (hi - lo), 1e-15, 1-1e-15)), -LIMIT, LIMIT)
+    probability = np.clip(lo + u * (hi - lo), np.nextafter(0.0, 1.0), np.nextafter(1.0, 0.0))
+    interior = np.clip(center + sigma * ndtri(probability), -LIMIT, LIMIT)
+    return np.where(u == 0, -LIMIT, np.where(u == 1, LIMIT, interior))
 
 
 def features(state: Array) -> Array:
@@ -64,8 +67,9 @@ class Basis:
 
     def design(self, state: Array) -> Array:
         x = features(state)
-        return np.concatenate((np.ones_like(x[..., :1]), x,
-                               np.tanh(x @ self.weights + self.bias)), axis=-1)
+        return np.concatenate(
+            (np.ones_like(x[..., :1]), x, np.tanh(x @ self.weights + self.bias)), axis=-1
+        )
 
 
 def ridge(x: Array, y: Array, penalty: float) -> Array:
@@ -97,11 +101,13 @@ def train_source(rng: np.random.Generator, stochastic: bool) -> Controller:
     basis = Basis.random(rng, 32)
     design = basis.design(state)
     weights = ridge(design, target, 0.02)
-    sigma = float(np.sqrt(np.mean((target - design @ weights)**2))) if stochastic else 0.0
+    sigma = float(np.sqrt(np.mean((target - design @ weights) ** 2))) if stochastic else 0.0
     return Controller(basis, weights, sigma)
 
 
-def controller_adapter(controller: Controller | None = None, *, scripted_sigma: float = 0) -> ContinuousAdapter:
+def controller_adapter(
+    controller: Controller | None = None, *, scripted_sigma: float = 0
+) -> ContinuousAdapter:
     """Use the same physical dynamics and source through the single-history interface."""
     center = teacher if controller is None else controller.center
     sigma = scripted_sigma if controller is None else controller.sigma

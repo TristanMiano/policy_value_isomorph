@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Phase VI is in progress.** Checkpoint F released the first empirical report and reproducible benchmark for tic-tac-toe, Connect Four and 4×4 Reversi. [Checkpoint F review](CHECKPOINT_F.md) · [Three-game research report](PHASE_V.md) · [Diagnosis and perfect-fit controls](AGREEMENT_DIAGNOSIS.md)
+**Phase VI Tasks 83–90 are complete. Checkpoint G is next and has not started.** The control and forecasting report compares copying a decision, performing the task and predicting the original's response when choices change. [Phase VI findings and capability matrix](PHASE_VI.md) · [Data and reproduction](experiments/phase_vi/README.md) · [Earlier three-game review](CHECKPOINT_F.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -686,7 +686,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Use a small deterministic and probabilistic forecaster; recover decoder score and negative-loss/return-like value over candidate forecasts.
   - **Done when:** nearby forecast alternatives and uncertainty can be visualized.
 
-- [ ] **90. Test cross-domain invariants.**
+- [x] **90. Test cross-domain invariants.**
+  - Completed 2026-12-03. Published the domain-by-domain capability matrix, uncertainty for all three aims, and finite checks of common score transformations. The control and forecasting comparisons vary original training, withheld data and fitting. [Interpretations and limits of H6](PHASE_VI.md) · [Paired rankings and exact fixtures](experiments/phase_vi/portability.json) · [Design verification](tests/test_phase_vi_results.py)
   - Compare which stability and interpretability metrics survive games, control, and forecasting.
   - Apply the three selection criteria using the domain's actual return or forecasting loss for task performance. State which counterfactuals can be checked for each source.
   - **Done when:** PV-H6 has a capability matrix rather than a universal claim by assertion.

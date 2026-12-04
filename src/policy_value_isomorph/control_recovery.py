@@ -1,4 +1,5 @@
 """Recover bounded torque scores from commands, restricted choices, or physical returns."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -13,20 +14,23 @@ GRID = np.linspace(-2, 2, 33)
 
 def menu_choice(scores: Array, actions: Array) -> Array:
     """Menus are ordered from low torque to high. First maximum resolves ties."""
-    return np.take_along_axis(np.broadcast_to(actions, scores.shape),
-                              scores.argmax(axis=-1)[..., None], axis=-1)[..., 0]
+    return np.take_along_axis(
+        np.broadcast_to(actions, scores.shape), scores.argmax(axis=-1)[..., None], axis=-1
+    )[..., 0]
 
 
 def distance_scores(center: Array, actions: Array) -> Array:
-    return -(actions - center[..., None])**2
+    return -((actions - center[..., None]) ** 2)
 
 
 def menu_bounds(menus: Array, centers: Array) -> tuple[Array, Array]:
     """Each observed nearest-menu choice bounds the ideal command at the bisectors."""
     favorite = menu_choice(distance_scores(centers[:, None], menus), menus)[..., None]
     mid = (menus + favorite) / 2
-    return (np.where(menus < favorite, mid, -2).max(axis=(1, 2)),
-            np.where(menus > favorite, mid, 2).min(axis=(1, 2)))
+    return (
+        np.where(menus < favorite, mid, -2).max(axis=(1, 2)),
+        np.where(menus > favorite, mid, 2).min(axis=(1, 2)),
+    )
 
 
 def physical_scores(source: Controller, state: Array, actions: Array) -> Array:
@@ -52,7 +56,7 @@ class Scores:
             return distance_scores(self.source.center(state), actions)
         if name == "local":
             distance, idx = self.tree.query(features(state), k=self.neighbors)
-            w = 1 / np.maximum(distance, 1e-8)**2
+            w = 1 / np.maximum(distance, 1e-8) ** 2
             center = (w * self.labels[idx]).sum(axis=-1) / w.sum(axis=-1)
             return distance_scores(center, actions)
         x = self.basis.design(state)
@@ -78,8 +82,9 @@ def fit(source: Controller, data_seed: int, init_seed: int) -> Scores:
     actions = np.linspace(-2, 2, 9)
     polynomial = np.column_stack((actions, actions**2))
     returns = physical_scores(source, state, actions)
-    slopes = np.linalg.lstsq(polynomial - polynomial.mean(0),
-                             (returns - returns.mean(1, keepdims=True)).T, rcond=None)[0].T
+    slopes = np.linalg.lstsq(
+        polynomial - polynomial.mean(0), (returns - returns.mean(1, keepdims=True)).T, rcond=None
+    )[0].T
     model = Scores(source, tree, labels, 3, basis, rank_weights, ridge(design, slopes, 0.05))
     errors = []
     for k in (3, 8, 16):
@@ -110,26 +115,41 @@ def control_block(seed: int) -> dict:
             scores = fit(source, data_seed, init_seed)
             metrics = {}
             for name in ("query", "local", "menu", "return"):
+
                 def choose(s, method=name):
                     return menu_choice(scores.score(method, s, GRID), GRID)
 
                 action = choose(test)
                 restricted_action = menu_choice(scores.score(name, test, restricted), restricted)
-                neighborhood = np.array([-.1, 0, .1]) + np.zeros((len(test), 1))
+                neighborhood = np.array([-0.1, 0, 0.1]) + np.zeros((len(test), 1))
                 near = scores.score(name, test, neighborhood)
-                curv = (near[:, 0] - 2 * near[:, 1] + near[:, 2]) / .1**2
+                curv = (near[:, 0] - 2 * near[:, 1] + near[:, 2]) / 0.1**2
                 # Compare local slope signs to the exact copy score at neutral torque.
-                slope = (near[:, 2] - near[:, 0]) / .2
-                metrics[name] = dict(action_error=float(np.mean(abs(action-target))),
-                                     return40=float(play(openings, choose, 40).mean()),
-                                     menu_error=float(np.mean(abs(restricted_action-restricted_target))),
-                                     curvature=float(curv.mean()),
-                                     slope_agreement=float(np.mean(np.sign(slope) == np.sign(target))))
+                slope = (near[:, 2] - near[:, 0]) / 0.2
+                metrics[name] = dict(
+                    action_error=float(np.mean(abs(action - target))),
+                    return40=float(play(openings, choose, 40).mean()),
+                    menu_error=float(np.mean(abs(restricted_action - restricted_target))),
+                    curvature=float(curv.mean()),
+                    slope_agreement=float(np.mean(np.sign(slope) == np.sign(target))),
+                )
                 curves.setdefault(name, []).append(choose(anchors))
-            metrics["source"] = dict(action_error=0., return40=float(original_return), menu_error=0.)
-            rows.append(dict(split=split, init=init, data_seed=data_seed, init_seed=init_seed,
-                             neighbors=scores.neighbors, metrics=metrics))
+            metrics["source"] = dict(
+                action_error=0.0, return40=float(original_return), menu_error=0.0
+            )
+            rows.append(
+                dict(
+                    split=split,
+                    init=init,
+                    data_seed=data_seed,
+                    init_seed=init_seed,
+                    neighbors=scores.neighbors,
+                    metrics=metrics,
+                )
+            )
     # Six within-source pairs of fitted rules on the very same independent states.
-    stability = {name:float(np.mean([np.abs(x[i]-x[j]) for i in range(4) for j in range(i)]))
-                 for name, x in curves.items()}
+    stability = {
+        name: float(np.mean([np.abs(x[i] - x[j]) for i in range(4) for j in range(i)]))
+        for name, x in curves.items()
+    }
     return dict(seed=seed, rows=rows, stability=stability)
