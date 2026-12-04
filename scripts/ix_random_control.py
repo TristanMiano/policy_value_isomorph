@@ -206,7 +206,7 @@ def allocate():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=["pilot", "allocate", "confirm"])
+    parser.add_argument("stage", choices=["pilot", "allocate", "confirm", "replicate"])
     args = parser.parse_args()
     torch.set_num_threads(1)
     if args.stage == "allocate":
@@ -219,6 +219,9 @@ if __name__ == "__main__":
                 100, 100 + json.loads((OUT / "allocation.json").read_text())["n"]
             )
         )
+        if args.stage == "replicate":
+            plan = json.loads((OUT / "replication.json").read_text())
+            groups = range(plan["first"], plan["last"] + 1)
         for group in groups:
             for game in GAMES:
                 run(game, group)
