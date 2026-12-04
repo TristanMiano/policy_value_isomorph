@@ -712,7 +712,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Train or define a small inspectable model where logits and exact sequence probabilities are available.
   - **Done when:** token-level value-form round trips are exact.
 
-- [ ] **93. Recover value from black-box deterministic decoding.**
+- [x] **93. Recover value from black-box deterministic decoding.**
+  - Completed 2026-12-03. Compared favorite-only observation on one or two wordings, all token pairs, repeated draws and native probability targets on withheld requests. Sixteen fresh original rules supplied the planned paired comparison. [Observation channels](experiments/phase_vii/PROTOCOL.md) · [Measurements](experiments/phase_vii/access/summary.json)
   - Use constrained candidate sets, prompt/history perturbations, repeated sampling where available, and distillation.
   - **Done when:** the limits and gains of each access mode are experimentally separated.
 
