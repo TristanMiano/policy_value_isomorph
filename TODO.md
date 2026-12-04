@@ -671,7 +671,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Account for base measures, action scaling, candidate density, and temperature.
   - **Done when:** induced densities and controller behavior are compared across independent recoveries.
 
-- [ ] **87. Gate a simulated robot-controller case study.**
+- [x] **87. Gate a simulated robot-controller case study.**
+  - Completed 2026-12-03. Completed the two-motor joint case. It adds an observable distinction between copying motor commands and controlling motion using the existing simulator. All 270 fixed comparisons with the same net torque had identical joint motion and 12-step reward. Separately charging each motor for its own effort distinguishes some allocations. [Exact population](experiments/phase_vi/robot.json) · [Simulator and enumeration](src/policy_value_isomorph/redundant_joint.py)
   - Select a simple simulator only if Tasks 84–86 show stable value recovery and the added dependency buys a genuinely new test.
   - **Done when:** either complete the scoped case study or document a justified rejection/defer decision.
 
