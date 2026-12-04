@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Checkpoint G is complete. Task 91, the first task in Phase VII, is next and has not started.** The review records which choices and consequences can be checked in games, motor control and forecasting, and how to ask a controller for a choice from a limited set of commands. [Checkpoint G review](CHECKPOINT_G.md) · [Phase VI findings](PHASE_VI.md) · [Data and reproduction](experiments/phase_vi/README.md)
+**Phase VII is in progress.** The sequence studies distinguish predicting an original's next choice, predicting a whole output and evaluating what the output accomplishes. [Sequence definitions](formalism/sequence_policies.md) · [Checkpoint G review](CHECKPOINT_G.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -701,7 +701,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 # Phase VII — Autoregressive models, LLMs, and agents
 
-- [ ] **91. Formalize autoregressive generation as a policy over histories.**
+- [x] **91. Formalize autoregressive generation as a policy over histories.**
+  - Completed 2026-12-03. Defined next-token scores, complete-output probabilities, outcome values, and tool returns, with explicit stopping, censoring, restriction and omitted mass. [Definitions and counterexample](formalism/sequence_policies.md)
   - Treat tokens, structured outputs, or tool calls as actions and continuations as reachable states.
   - Distinguish token score, sequence score, outcome value, and agent return.
   - **Done when:** the notation handles finite candidate sets and open-ended generation.
