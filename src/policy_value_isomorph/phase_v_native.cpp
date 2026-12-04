@@ -333,6 +333,26 @@ struct Engine : Rules {
         return sample(law(s, {double(opponent), 0, 0, -1}, steps, calls), legal(s),
                       noise(seed + ply * 397));
     }
+    // Evaluation labels only: first-seat win, draw, second-seat win, once for
+    // deterministic original copies and once for uniform random continuations.
+    py::array_t<double> ending_chances(const std::vector<State> &roots, U seed, int paths) {
+        if (paths < 1) throw std::invalid_argument("positive number of paths required");
+        py::array_t<double> result({int(roots.size()), 6});
+        auto z = result.mutable_unchecked<2>();
+        for (int i = 0; i < int(roots.size()); ++i) {
+            for (int j = 0; j < 6; ++j) z(i, j) = 0;
+            for (int j = -1; j < paths; ++j) {
+                State s = roots[i];
+                U key = scramble(seed + j + 1);
+                while (unsigned mask = legal(s)) {
+                    int a = j < 0 ? best(s, 0).move : nth(mask, noise(key ^ Hash{}(s)));
+                    s = next(s, a);
+                }
+                z(i, (j < 0 ? 0 : 3) + 1 - outcome(s)) += j < 0 ? 1.0 : 1.0 / paths;
+            }
+        }
+        return result;
+    }
     // Uniform continuations use the same state/replicate stream as VisitPlanner.
     // Mode 0 queries the original for auditing only, 1 reads training demonstrations,
     // 2 reproduces the archived two-stage Q teacher, and 3 holds terminal frequency at 1/2.
@@ -600,6 +620,7 @@ PYBIND11_MODULE(_phase_v_native, m) {
         .def("fitted_paths", &Engine::fitted_paths)
         .def("match", &Engine::match)
         .def("panel_reply", &Engine::panel_reply)
+        .def("ending_chances", &Engine::ending_chances)
         .def("terminal_returns", &Engine::terminal_returns)
         .def("trajectory", &Engine::trajectory)
         .def_readwrite("draw_value", &Engine::draw_value);

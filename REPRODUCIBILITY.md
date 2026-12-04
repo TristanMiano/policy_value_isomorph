@@ -22,6 +22,8 @@ An **extra** installs dependencies for an additional feature with `python -m pip
 
 The first eight rows are installable extras. Record the code revision, Python and PyTorch versions, device, numerical precision and seed alongside an experiment. The cross-platform workflow was exercised on Windows with Python 3.13 and PyTorch 2.8.0 (CPU), and on Ubuntu with Python 3.12 and PyTorch 2.11.0 (CPU and NVIDIA GPU). For deterministic NVIDIA training set the CUDA matrix-library workspace before starting Python, e.g. `$env:CUBLAS_WORKSPACE_CONFIG = ":4096:8"` in PowerShell or `export CUBLAS_WORKSPACE_CONFIG=:4096:8` in a POSIX shell.
 
+The hidden-unit study uses the existing Phase V environment. It includes the frozen players, move counts, fitted weights, scripts for replaying every selection and instructions for reproducing the pilot and confirmation. [Phase VIII reproduction guide](experiments/phase_viii/README.md) · [Checkpoint I policy-layer experiments and replay](experiments/phase_viii/checkpoint_i/README.md)
+
 ## Determinism and seeds
 
 A **seed** is an integer used to repeat the same sequence of random choices. Use `seed` in `generate_off_policy_dataset` to reproduce positions from games in which both players draw uniformly among legal moves at every turn. For networks trained to copy moves or predict payoffs, use it in `train_policy_mlp`, `train_value_mlp` or `train_q_mlp`. The command-line programs accept `--seed` for data generation, training and evaluation. The training and evaluation recipes use seed 13. The short end-to-end check uses seed 28.
