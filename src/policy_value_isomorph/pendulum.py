@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from random import Random
 from typing import Callable
 
 import numpy as np
@@ -122,4 +123,16 @@ def controller_adapter(
     def sample(h, rng):
         return (float(quantile(decide(h)[0], sigma, np.asarray(rng.random()))),)
 
-    return ContinuousAdapter(((-LIMIT, LIMIT),), decide, step, sample if sigma else None)
+    def restricted(
+        h: History, menu: tuple[tuple[float, ...], ...], rng: Random
+    ) -> tuple[float, ...]:
+        command = decide(h)[0]
+        return min(menu, key=lambda a: (abs(a[0] - command), a[0]))
+
+    return ContinuousAdapter(
+        ((-LIMIT, LIMIT),),
+        decide,
+        step,
+        sample if sigma else None,
+        choose_menu=restricted if sigma == 0 else None,
+    )

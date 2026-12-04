@@ -32,9 +32,12 @@ def test_physics_and_trained_and_scripted_history_interfaces():
             controller_adapter(source),
             controller_adapter(scripted_sigma=0.35 * stochastic),
         ):
+            assert ("constrained" in adapter.capabilities) == (not stochastic)
             a = adapter.sample(h, Random(13))
             assert (a != adapter.action(h)) == stochastic
             assert -2 <= a[0] <= 2
             assert len(adapter.transition(h, a).observations) == 2
     with pytest.raises(ValueError):
         advance(state, np.array([2.1]))
+    scripted = controller_adapter()
+    assert scripted.constrained(History(((0.0, 0.0),)), ((1.0,), (-1.0,)), Random(2)) == (-1.0,)

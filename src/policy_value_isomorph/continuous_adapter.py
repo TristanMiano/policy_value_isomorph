@@ -5,7 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from math import dist, isfinite
 from random import Random
-from typing import Callable
+from typing import Callable, Sequence
 
 from .candidate_sets import Candidates, sample_continuous
 
@@ -37,6 +37,7 @@ class ContinuousAdapter:
     decide: Callable[[History], Vector]
     step: Callable[[History, Vector], Vector]
     draw: Callable[[History, Random], Vector] | None = None
+    choose_menu: Callable[[History, tuple[Vector, ...], Random], Vector] | None = None
 
     def __post_init__(self) -> None:
         if not self.bounds or any(
@@ -53,7 +54,10 @@ class ContinuousAdapter:
 
     @property
     def capabilities(self) -> frozenset[str]:
-        return frozenset({"action", "sample", "transition", "sample_candidates", "distance"})
+        queries = {"action", "sample", "transition", "sample_candidates", "distance"}
+        if self.choose_menu is not None:
+            queries.add("constrained")
+        return frozenset(queries)
 
     def encode(self, history: History) -> Vector:
         """Keep temporal order, vector dimensions and the distinction between action and state."""
@@ -79,6 +83,18 @@ class ContinuousAdapter:
 
     def sample(self, history: History, rng: Random) -> Vector:
         return self.checked(self.draw(history, rng)) if self.draw else self.action(history)
+
+    def constrained(self, history: History, menu: Sequence[Vector], rng: Random) -> Vector:
+        """Ask the configured source to choose within the offered physical bounds."""
+        if self.choose_menu is None:
+            raise NotImplementedError("no restricted-choice rule supplied for this source")
+        offered = tuple(self.checked(action) for action in menu)
+        if not offered or len(set(offered)) != len(offered):
+            raise ValueError("offer one or more distinct actions")
+        chosen = self.choose_menu(history, offered, rng)
+        if chosen not in offered:
+            raise ValueError("source selected an action outside the offered menu")
+        return chosen
 
     def transition(self, history: History, action: Vector) -> History:
         return history.advance(self.checked(action), self.step(history, action))

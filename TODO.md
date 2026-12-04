@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Phase VI Tasks 83–90 are complete. Checkpoint G is next and has not started.** The control and forecasting report compares copying a decision, performing the task and predicting the original's response when choices change. [Phase VI findings and capability matrix](PHASE_VI.md) · [Data and reproduction](experiments/phase_vi/README.md) · [Earlier three-game review](CHECKPOINT_F.md)
+**Checkpoint G is complete. Task 91, the first task in Phase VII, is next and has not started.** The review records which choices and consequences can be checked in games, motor control and forecasting, and how to ask a controller for a choice from a limited set of commands. [Checkpoint G review](CHECKPOINT_G.md) · [Phase VI findings](PHASE_VI.md) · [Data and reproduction](experiments/phase_vi/README.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -694,7 +694,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 ## Checkpoint G — Non-sequence portability
 
-- [ ] Report coverage across discrete games, control, and forecasting. Give the tasks and measurements supported in each domain, errors under the shared assumptions, and the changes required for uncovered cases. Use those results to decide any changes to the interface.
+- [x] Report coverage across discrete games, control, and forecasting. Give the tasks and measurements supported in each domain, errors under the shared assumptions, and the changes required for uncovered cases. Use those results to decide any changes to the interface.
+  - Completed 2026-12-03. Kept the shared decision interface and added a restricted-choice query for continuous controllers that supply their own rule. On each of 5,120 frozen pendulum states the query reproduced the benchmark's choices from both the 33-torque grid and five offered torques. The review identifies what additional observations are needed for changed rewards, forecasts that affect their subjects, and separate motor commands. [Decision, paired errors and coverage](CHECKPOINT_G.md) · [Replay command and implementation](scripts/review_checkpoint_g.py)
 
 ---
 

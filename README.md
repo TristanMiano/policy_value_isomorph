@@ -22,6 +22,8 @@ The research protocols keep quantitative questions numerical, require definition
 
 The continuous-control and forecasting experiments compare scores learned from original decisions with scores learned from their consequences. They measure how closely a reconstruction copies motor commands or forecasts, how well it performs the task, and which choice it predicts when options change. [Phase VI findings](PHASE_VI.md) · [Reproduction and independent measurements](experiments/phase_vi/README.md)
 
+The portability review traces which questions can be asked of each original model. Its replay checks the fixed controller's response when only certain motor commands are available. [Checkpoint G findings and interface decision](CHECKPOINT_G.md)
+
 A worked tic-tac-toe board shows how two moves can both win yet imply different conclusions about what the player prefers. The evaluation contract specifies how to rank a reconstruction for copying choices, winning games or predicting choices after the available moves change. [Worked example](docs/hand_worked_atlas.md) · [Evaluation contract](docs/evaluation_contract.md) · [Claim ledger](CLAIM_LEDGER.md)
 
 ---
