@@ -31,6 +31,17 @@ For scale, shuffling which value board is paired with each policy board gave fin
 
 Even a new policy trained to do the same job can develop different activities. For a fairer baseline we fitted two copies of each objective. We measured the average similarity of independent policy–policy and value–value fits, then subtracted the average similarity of policy–value fits with independent starts. A positive **gap** gives the additional separation associated with changing objectives. It also accounts for how reproducibly each objective trains.
 
+For the board-scoring VNM network, the individual controls below show what that average contains. Each game contributed 20 policy–policy pairs and 20 value–value pairs across ten original players and two board partitions per player. Each policy–value entry averages the two pairings with different initial weights. Each cell gives the mean ± sample standard deviation across the ten originals, after averaging each original's two partitions. This estimates variation across players. Each fixed player and partition contributed two training starts per objective. [Per-layer control measurements](experiments/layer_depth/summary.json.gz)
+
+| Game | Networks compared | Layer 1 | Layer 2 | Layer 3 | Layer 4 |
+|---|---|---:|---:|---:|---:|
+| Tic-tac-toe | Policy–policy | .903 ± .011 | .799 ± .031 | .701 ± .067 | .712 ± .090 |
+| | Value–value | .868 ± .012 | .817 ± .026 | .834 ± .032 | .846 ± .027 |
+| | Policy–value | .813 ± .015 | .361 ± .029 | .070 ± .023 | .026 ± .009 |
+| Connect Four | Policy–policy | .798 ± .042 | .764 ± .147 | .696 ± .217 | .693 ± .219 |
+| | Value–value | .751 ± .038 | .666 ± .092 | .539 ± .127 | .327 ± .129 |
+| | Policy–value | .591 ± .060 | .248 ± .138 | .091 ± .040 | .058 ± .031 |
+
 For VNM V the gap across layers 1 through 4 was **.072, .447, .697, .753** in tic-tac-toe and **.184, .467, .526, .452** in Connect Four. The first-to-second increase was .374 ± .026 in tic-tac-toe, with a 95% confidence interval of [.356, .393], and .283 ± .156 in Connect Four [.250, .317]. The corresponding adjusted p-values were 1.56 × 10⁻¹⁰ and 5.42 × 10⁻⁵. A p-value measures how often the zero-mean difference model would give a result at least this extreme. The adjustment accounts for examining several depth changes. In Connect Four the final gap narrowed as fits doing the same job also became less alike. The measured similarity to the original continued to decline. [Individual player effects and uncertainty](experiments/layer_depth/contrasts.json)
 
 Two controls help explain the early separation. First, we retrained all objectives on **identical batches of continuing boards**, including the board-only networks that ordinarily see the result of a move. The layer-1 and layer-2 gaps for VNM V were .086 ± .012 and .486 ± .040 in tic-tac-toe, and .157 ± .078 and .447 ± .238 in Connect Four. Second, we subtracted the activity predictable from whose turn it was and how many pieces were on the board. The layer-2 gap fell from .447 to .123 in tic-tac-toe and .467 to .326 in Connect Four. By layer 4 the remaining gaps were .628 and .438. How the two objectives use game stage explains part of the measured difference. [Board controls, variation and fitted losses](experiments/layer_depth/results.md)
