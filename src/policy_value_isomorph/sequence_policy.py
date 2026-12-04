@@ -1,4 +1,5 @@
 """A two-token, four-symbol generator with exact conditional and complete-output laws."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -20,9 +21,15 @@ class Prefix:
     emitted: tuple[int, ...] = ()
 
     def __post_init__(self) -> None:
-        if (len(self.requested) != 2 or self.wording not in (0, 1) or len(self.emitted) > 2
-                or any(t not in VOCAB for t in (*self.requested, *self.emitted))):
-            raise ValueError("expected two requested colors, valid wording and at most two output tokens")
+        if (
+            len(self.requested) != 2
+            or self.wording not in (0, 1)
+            or len(self.emitted) > 2
+            or any(t not in VOCAB for t in (*self.requested, *self.emitted))
+        ):
+            raise ValueError(
+                "expected two requested colors, valid wording and at most two output tokens"
+            )
 
     def append(self, token: int) -> Prefix:
         return Prefix(self.requested, self.wording, (*self.emitted, token))
@@ -30,6 +37,7 @@ class Prefix:
 
 class ColorSource:
     """A frozen source defined by integer preferences. Equal weights favor the lower token ID."""
+
     def __init__(self, seed: int):
         rng = np.random.default_rng(seed)
         self.prior = rng.integers(1, 8, 4)
@@ -59,7 +67,7 @@ class ColorSource:
         return {t: Fraction(w[t], sum(w)) for t in VOCAB}
 
     def logits(self, h: Prefix) -> dict[int, float]:
-        return {t:log(w) for t,w in enumerate(self.weights(h))}
+        return {t: log(w) for t, w in enumerate(self.weights(h))}
 
     def constrained(self, h: Prefix, menu: tuple[int, ...], rng: Random | None = None) -> int:
         if not menu or len(set(menu)) != len(menu) or any(t not in VOCAB for t in menu):
@@ -73,13 +81,24 @@ class ColorSource:
     def sample(self, h: Prefix, rng: Random) -> int:
         return rng.choices(VOCAB, weights=self.weights(h))[0]
 
-    def sequences(self, h: Prefix) -> dict[tuple[int,int],Fraction]:
+    def sequences(self, h: Prefix) -> dict[tuple[int, int], Fraction]:
         if h.emitted:
             raise ValueError("complete-output law requires an empty output prefix")
-        return {(a,b):p*q for a,p in self.probabilities(h).items()
-                for b,q in self.probabilities(h.append(a)).items()}
+        return {
+            (a, b): p * q
+            for a, p in self.probabilities(h).items()
+            for b, q in self.probabilities(h.append(a)).items()
+        }
 
     def table(self) -> np.ndarray:
         """Dimensions are request, wording, prefix (root then four children), and next token."""
-        return np.asarray([[[self.weights(Prefix(pair,w,e)) for e in ((),(0,),(1,),(2,),(3,))]
-                            for w in (0,1)] for pair in product(VOCAB,repeat=2)],dtype=float)
+        return np.asarray(
+            [
+                [
+                    [self.weights(Prefix(pair, w, e)) for e in ((), (0,), (1,), (2,), (3,))]
+                    for w in (0, 1)
+                ]
+                for pair in product(VOCAB, repeat=2)
+            ],
+            dtype=float,
+        )

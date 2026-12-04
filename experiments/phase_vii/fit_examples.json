@@ -1,0 +1,73 @@
+{
+ "source": 4200000,
+ "collection": 4200100,
+ "initialization": 4200102,
+ "optimized_target": "centered log of normalized observed counts with 0.5 added per token",
+ "training_mse": 0.0801668286250938,
+ "token_order": [
+  "amber",
+  "blue",
+  "jade",
+  "rose"
+ ],
+ "examples": [
+  {
+   "population": "fitted",
+   "request": [
+    "jade",
+    "amber"
+   ],
+   "wording": 0,
+   "prior_output": "blue",
+   "observed_counts": [
+    7,
+    10,
+    6,
+    9
+   ],
+   "native_expected": [
+    9.6,
+    7.314285714285714,
+    5.942857142857143,
+    9.142857142857142
+   ],
+   "fitted_expected": [
+    8.981199896759748,
+    6.709665372792761,
+    6.298917621737325,
+    10.010217108710163
+   ],
+   "native_favorite": "amber",
+   "fitted_favorite": "rose"
+  },
+  {
+   "population": "withheld",
+   "request": [
+    "rose",
+    "amber"
+   ],
+   "wording": 0,
+   "prior_output": null,
+   "observed_counts": [
+    3,
+    7,
+    11,
+    11
+   ],
+   "native_expected": [
+    4.76595744680851,
+    7.48936170212766,
+    8.851063829787234,
+    10.893617021276595
+   ],
+   "fitted_expected": [
+    5.347339477060034,
+    6.551064574279226,
+    10.514976466334215,
+    9.586619482326524
+   ],
+   "native_favorite": "rose",
+   "fitted_favorite": "jade"
+  }
+ ]
+}

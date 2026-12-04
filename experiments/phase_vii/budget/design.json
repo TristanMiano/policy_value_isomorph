@@ -1,0 +1,62 @@
+{
+ "pilot_blocks": 8,
+ "confirmation_blocks": 16,
+ "contrasts": [
+  {
+   "method": "draws6",
+   "reference": "pairs",
+   "endpoint": "next_choice",
+   "target_half_width": 0.06,
+   "pilot_sd": 0.08141723859890747,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.04338418405308407,
+   "power": [
+    {
+     "effect": 0.06,
+     "probability": 0.6760564377175753
+    },
+    {
+     "effect": 0.12,
+     "probability": 0.9991075679768529
+    }
+   ]
+  },
+  {
+   "method": "draws6",
+   "reference": "pairs",
+   "endpoint": "token_tv",
+   "target_half_width": 0.03,
+   "pilot_sd": 0.01738671722617969,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.009264727632627288,
+   "power": [
+    {
+     "effect": 0.03,
+     "probability": 0.9999719630978754
+    },
+    {
+     "effect": 0.06,
+     "probability": 1.0
+    }
+   ]
+  }
+ ],
+ "confirmation_seeds": [
+  8200000,
+  8201000,
+  8202000,
+  8203000,
+  8204000,
+  8205000,
+  8206000,
+  8207000,
+  8208000,
+  8209000,
+  8210000,
+  8211000,
+  8212000,
+  8213000,
+  8214000,
+  8215000
+ ]
+}

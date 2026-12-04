@@ -15,12 +15,6 @@
  "transformers": "4.55.3",
  "vocabulary": 49152,
  "parameters": 134515008,
- "letter_ids": [
-  330,
-  389,
-  340,
-  422
- ],
  "elapsed_inference_seconds": 2.317655300023034,
  "rows": [
   {
@@ -951,5 +945,11 @@
    ],
    "removed_reply": 3
   }
+ ],
+ "token_ids": [
+  330,
+  389,
+  340,
+  422
  ]
 }

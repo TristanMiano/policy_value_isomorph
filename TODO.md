@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Phase VII is in progress.** The sequence studies distinguish predicting an original's next choice, predicting a whole output and evaluating what the output accomplishes. [Sequence definitions](formalism/sequence_policies.md) · [Checkpoint G review](CHECKPOINT_G.md)
+**Phase VII Tasks 91–99 are complete. Checkpoint H is next and has not started.** The sequence experiments measure how well recovered scores copy choices, predict replacements, reproduce whole outputs and earn task points. [Phase VII findings](PHASE_VII.md) · [Measurements and reproduction](experiments/phase_vii/README.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -742,7 +742,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Compare temperature families, alternative ranking, action removal, prompt perturbation, and downstream outcome effects.
   - **Done when:** value-based stochastic completion is tested outside board games.
 
-- [ ] **99. Produce the sequence/agent portability report.**
+- [x] **99. Produce the sequence/agent portability report.**
+  - Completed 2026-12-03. Published the sequence and tool-agent report, including the cost of access, an equal-query experiment, held-out choice predictions, examples of fit errors, and a construction with identical deterministic choices and different random outputs. [Plain-language report](PHASE_VII.md) · [Measurements and reproduction](experiments/phase_vii/README.md)
   - Include access requirements, compute costs, failure modes, and a direct comparison with native logits when available.
   - Report distributional fidelity, downstream task score, and held-out interpretive predictions separately. Identify where the game-based choice of formulation transfers.
   - **Done when:** the report gives the measured error, cost and coverage in each policy class and states the resulting scope of PV-H6.

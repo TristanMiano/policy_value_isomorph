@@ -15,6 +15,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.028212852609182475,
       "sequence_tv": 0.30322177202170214,
       "task_points": 0.2656654129167597,
       "removal_task_points": 0.020948449873443225,
@@ -22,6 +23,7 @@
       "wording_points_change": -0.018728718125127407
      },
      "pairs_1": {
+      "training_mse": 0.028212852609182475,
       "sequence_tv": 0.12267057151658443,
       "task_points": 0.158332640669667,
       "removal_task_points": 0.01828104294162928,
@@ -29,6 +31,7 @@
       "wording_points_change": -0.00575925433188967
      },
      "pairs_2": {
+      "training_mse": 0.028212852609182475,
       "sequence_tv": 0.11916686359928098,
       "task_points": 0.10577791680581548,
       "removal_task_points": 0.01486045145921742,
@@ -36,6 +39,7 @@
       "wording_points_change": -0.0017204850798664302
      },
      "draws_0.5": {
+      "training_mse": 0.0914495702312061,
       "sequence_tv": 0.2372327004674564,
       "task_points": 0.21564298310432037,
       "removal_task_points": 0.0240668380738555,
@@ -43,6 +47,7 @@
       "wording_points_change": 0.039313670050769634
      },
      "draws_1": {
+      "training_mse": 0.0914495702312061,
       "sequence_tv": 0.10707728802148664,
       "task_points": 0.13358209018367825,
       "removal_task_points": 0.0198884255132232,
@@ -50,6 +55,7 @@
       "wording_points_change": 0.01922425127058081
      },
      "draws_2": {
+      "training_mse": 0.0914495702312061,
       "sequence_tv": 0.1319822860344651,
       "task_points": 0.09533304766529845,
       "removal_task_points": 0.01566803892793493,
@@ -71,6 +77,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03564379687808162,
       "sequence_tv": 0.267419968998427,
       "task_points": 0.23856113318717131,
       "removal_task_points": 0.017622024149292845,
@@ -78,6 +85,7 @@
       "wording_points_change": -0.005189974676441719
      },
      "pairs_1": {
+      "training_mse": 0.03564379687808162,
       "sequence_tv": 0.09828336409960617,
       "task_points": 0.14584748036232667,
       "removal_task_points": 0.016776239288832488,
@@ -85,6 +93,7 @@
       "wording_points_change": 0.0019143118519687197
      },
      "pairs_2": {
+      "training_mse": 0.03564379687808162,
       "sequence_tv": 0.11288230419371806,
       "task_points": 0.10115129255499135,
       "removal_task_points": 0.01416490807226762,
@@ -92,6 +101,7 @@
       "wording_points_change": 0.0020483330317490334
      },
      "draws_0.5": {
+      "training_mse": 0.0921379659197642,
       "sequence_tv": 0.24210552668387125,
       "task_points": 0.25014241006833765,
       "removal_task_points": 0.03515417593087435,
@@ -99,6 +109,7 @@
       "wording_points_change": 0.011306405765574686
      },
      "draws_1": {
+      "training_mse": 0.0921379659197642,
       "sequence_tv": 0.0901679068721363,
       "task_points": 0.1475582336738331,
       "removal_task_points": 0.024164349268449632,
@@ -106,6 +117,7 @@
       "wording_points_change": 0.009299545862678376
      },
      "draws_2": {
+      "training_mse": 0.0921379659197642,
       "sequence_tv": 0.1241692377004771,
       "task_points": 0.10106548079507544,
       "removal_task_points": 0.017235394241079883,
@@ -127,6 +139,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.021884157474715314,
       "sequence_tv": 0.2462366858783107,
       "task_points": 0.18642531075676086,
       "removal_task_points": 0.0464142245491153,
@@ -134,6 +147,7 @@
       "wording_points_change": -0.0891019330491199
      },
      "pairs_1": {
+      "training_mse": 0.021884157474715314,
       "sequence_tv": 0.11172814837903897,
       "task_points": 0.1219740171342717,
       "removal_task_points": 0.04136885273621869,
@@ -141,6 +155,7 @@
       "wording_points_change": -0.032215428958117034
      },
      "pairs_2": {
+      "training_mse": 0.021884157474715314,
       "sequence_tv": 0.11275933409142416,
       "task_points": 0.08982739844797422,
       "removal_task_points": 0.03683153806403182,
@@ -148,6 +163,7 @@
       "wording_points_change": -0.01229137407720927
      },
      "draws_0.5": {
+      "training_mse": 0.13290929938856288,
       "sequence_tv": 0.27753870355267296,
       "task_points": 0.0993378254985271,
       "removal_task_points": 0.015906654462102484,
@@ -155,6 +171,7 @@
       "wording_points_change": -0.016159512299199326
      },
      "draws_1": {
+      "training_mse": 0.13290929938856288,
       "sequence_tv": 0.139216979193378,
       "task_points": 0.08609589028667881,
       "removal_task_points": 0.02851894180727533,
@@ -162,6 +179,7 @@
       "wording_points_change": -0.01575321229689329
      },
      "draws_2": {
+      "training_mse": 0.13290929938856288,
       "sequence_tv": 0.12002692809934909,
       "task_points": 0.07636011535576126,
       "removal_task_points": 0.03255103987151716,
@@ -183,6 +201,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.016061943323973874,
       "sequence_tv": 0.34093805226510243,
       "task_points": 0.22554566913182517,
       "removal_task_points": 0.06396297101659255,
@@ -190,6 +209,7 @@
       "wording_points_change": -0.10204715470026973
      },
      "pairs_1": {
+      "training_mse": 0.016061943323973874,
       "sequence_tv": 0.19163457710814605,
       "task_points": 0.1410514431106758,
       "removal_task_points": 0.05109215981086399,
@@ -197,6 +217,7 @@
       "wording_points_change": -0.036716806679181355
      },
      "pairs_2": {
+      "training_mse": 0.016061943323973874,
       "sequence_tv": 0.13985229381373146,
       "task_points": 0.09914247723514642,
       "removal_task_points": 0.041781384014090435,
@@ -204,6 +225,7 @@
       "wording_points_change": -0.0134817238181495
      },
      "draws_0.5": {
+      "training_mse": 0.12309292831830171,
       "sequence_tv": 0.2593775854774822,
       "task_points": 0.08750292837458051,
       "removal_task_points": 0.0210149755268345,
@@ -211,6 +233,7 @@
       "wording_points_change": -0.014795307651941545
      },
      "draws_1": {
+      "training_mse": 0.12309292831830171,
       "sequence_tv": 0.15391193712867773,
       "task_points": 0.07722261427340002,
       "removal_task_points": 0.028462740144750417,
@@ -218,6 +241,7 @@
       "wording_points_change": -0.00872071157462698
      },
      "draws_2": {
+      "training_mse": 0.12309292831830171,
       "sequence_tv": 0.14498074289334684,
       "task_points": 0.07122914470288849,
       "removal_task_points": 0.03123418486958776,
@@ -244,6 +268,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.0342475096608471,
       "sequence_tv": 0.2930618416165312,
       "task_points": 0.20918929146592188,
       "removal_task_points": 0.0,
@@ -251,6 +276,7 @@
       "wording_points_change": -0.013206250283250662
      },
      "pairs_1": {
+      "training_mse": 0.0342475096608471,
       "sequence_tv": 0.1176966250331358,
       "task_points": 0.13300990323255268,
       "removal_task_points": 0.0,
@@ -258,6 +284,7 @@
       "wording_points_change": -0.004644398434787433
      },
      "pairs_2": {
+      "training_mse": 0.0342475096608471,
       "sequence_tv": 0.07171986248723154,
       "task_points": 0.09532129709664713,
       "removal_task_points": 0.0,
@@ -265,6 +292,7 @@
       "wording_points_change": -0.001250285099220292
      },
      "draws_0.5": {
+      "training_mse": 0.08924191548412246,
       "sequence_tv": 0.19049339723499467,
       "task_points": 0.17747593686804974,
       "removal_task_points": 0.0,
@@ -272,6 +300,7 @@
       "wording_points_change": -0.04533026366059883
      },
      "draws_1": {
+      "training_mse": 0.08924191548412246,
       "sequence_tv": 0.08641595307979995,
       "task_points": 0.11342623713353055,
       "removal_task_points": 0.0,
@@ -279,6 +308,7 @@
       "wording_points_change": -0.01150700676623857
      },
      "draws_2": {
+      "training_mse": 0.08924191548412246,
       "sequence_tv": 0.08916968361684965,
       "task_points": 0.08578559300130698,
       "removal_task_points": 0.0,
@@ -300,6 +330,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03144358614127352,
       "sequence_tv": 0.2814965781207229,
       "task_points": 0.20134874129786928,
       "removal_task_points": 0.0,
@@ -307,6 +338,7 @@
       "wording_points_change": -0.008989991145747514
      },
      "pairs_1": {
+      "training_mse": 0.03144358614127352,
       "sequence_tv": 0.10695086097807449,
       "task_points": 0.12716915583725985,
       "removal_task_points": 0.0,
@@ -314,6 +346,7 @@
       "wording_points_change": -0.0019228180535134677
      },
      "pairs_2": {
+      "training_mse": 0.03144358614127352,
       "sequence_tv": 0.06582526710278797,
       "task_points": 0.09242320798461127,
       "removal_task_points": 0.0,
@@ -321,6 +354,7 @@
       "wording_points_change": -5.0638338121484355e-05
      },
      "draws_0.5": {
+      "training_mse": 0.08703062933922884,
       "sequence_tv": 0.20504392190995147,
       "task_points": 0.17168656462999757,
       "removal_task_points": 0.0,
@@ -328,6 +362,7 @@
       "wording_points_change": -0.06849024736594207
      },
      "draws_1": {
+      "training_mse": 0.08703062933922884,
       "sequence_tv": 0.10248294733409857,
       "task_points": 0.11101066870262,
       "removal_task_points": 0.0,
@@ -335,6 +370,7 @@
       "wording_points_change": -0.020117501761197767
      },
      "draws_2": {
+      "training_mse": 0.08703062933922884,
       "sequence_tv": 0.09399729021304402,
       "task_points": 0.08469930673348533,
       "removal_task_points": 0.0,
@@ -356,6 +392,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03214351886892532,
       "sequence_tv": 0.29159246417355467,
       "task_points": 0.04950423371326843,
       "removal_task_points": 0.0053737562754226165,
@@ -363,6 +400,7 @@
       "wording_points_change": -0.012735558292845693
      },
      "pairs_1": {
+      "training_mse": 0.03214351886892532,
       "sequence_tv": 0.12119226456553031,
       "task_points": 0.05901974596641013,
       "removal_task_points": 0.008249137397859752,
@@ -370,6 +408,7 @@
       "wording_points_change": -0.007236795070680922
      },
      "pairs_2": {
+      "training_mse": 0.03214351886892532,
       "sequence_tv": 0.06532876372118866,
       "task_points": 0.06202818749009696,
       "removal_task_points": 0.009501433322438165,
@@ -377,6 +416,7 @@
       "wording_points_change": -0.00326854778757185
      },
      "draws_0.5": {
+      "training_mse": 0.06586467703991424,
       "sequence_tv": 0.22783502546266865,
       "task_points": 0.1071596614681401,
       "removal_task_points": 0.0054276552552022465,
@@ -384,6 +424,7 @@
       "wording_points_change": -0.003980115073205852
      },
      "draws_1": {
+      "training_mse": 0.06586467703991424,
       "sequence_tv": 0.09741186770494409,
       "task_points": 0.08373338320679538,
       "removal_task_points": 0.007825396999782394,
@@ -391,6 +432,7 @@
       "wording_points_change": -0.0037030004299935127
      },
      "draws_2": {
+      "training_mse": 0.06586467703991424,
       "sequence_tv": 0.07981194127749924,
       "task_points": 0.07269319138039546,
       "removal_task_points": 0.009123851692444304,
@@ -412,6 +454,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.02270603285212015,
       "sequence_tv": 0.31769067996949796,
       "task_points": 0.03194168787398676,
       "removal_task_points": 0.002882432510582004,
@@ -419,6 +462,7 @@
       "wording_points_change": -0.0020920349888905758
      },
      "pairs_1": {
+      "training_mse": 0.02270603285212015,
       "sequence_tv": 0.13757216677002382,
       "task_points": 0.050338629658149434,
       "removal_task_points": 0.005883500515219013,
@@ -426,6 +470,7 @@
       "wording_points_change": -0.0014787471586988309
      },
      "pairs_2": {
+      "training_mse": 0.02270603285212015,
       "sequence_tv": 0.0710006308760108,
       "task_points": 0.05804565025125027,
       "removal_task_points": 0.007987202601230014,
@@ -433,6 +478,7 @@
       "wording_points_change": -0.0009701571753993193
      },
      "draws_0.5": {
+      "training_mse": 0.06530281641714333,
       "sequence_tv": 0.1962111456216825,
       "task_points": 0.08140162391193381,
       "removal_task_points": 0.004311411106036188,
@@ -440,6 +486,7 @@
       "wording_points_change": -0.02001489040769083
      },
      "draws_1": {
+      "training_mse": 0.06530281641714333,
       "sequence_tv": 0.08264938332761429,
       "task_points": 0.07387058825883712,
       "removal_task_points": 0.006941389233868091,
@@ -447,6 +494,7 @@
       "wording_points_change": -0.010264071408022981
      },
      "draws_2": {
+      "training_mse": 0.06530281641714333,
       "sequence_tv": 0.0837581925003339,
       "task_points": 0.06842615427617042,
       "removal_task_points": 0.008577863426119504,
@@ -473,6 +521,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.01544418365236226,
       "sequence_tv": 0.26348942032184364,
       "task_points": 0.148003039745159,
       "removal_task_points": 0.035666676862486174,
@@ -480,6 +529,7 @@
       "wording_points_change": -0.029558173540325063
      },
      "pairs_1": {
+      "training_mse": 0.01544418365236226,
       "sequence_tv": 0.15307029169495714,
       "task_points": 0.11076654537541669,
       "removal_task_points": 0.03037824869297883,
@@ -487,6 +537,7 @@
       "wording_points_change": -0.01363680168919169
      },
      "pairs_2": {
+      "training_mse": 0.01544418365236226,
       "sequence_tv": 0.15461742649312216,
       "task_points": 0.08705416817235942,
       "removal_task_points": 0.026091494732164502,
@@ -494,6 +545,7 @@
       "wording_points_change": -0.006046351019661264
      },
      "draws_0.5": {
+      "training_mse": 0.09641364640813861,
       "sequence_tv": 0.24307797773907364,
       "task_points": 0.14445907052250978,
       "removal_task_points": 0.04216947002748479,
@@ -501,6 +553,7 @@
       "wording_points_change": -0.04420513989032577
      },
      "draws_1": {
+      "training_mse": 0.09641364640813861,
       "sequence_tv": 0.11964458082163432,
       "task_points": 0.10679053949473002,
       "removal_task_points": 0.03159728848324471,
@@ -508,6 +561,7 @@
       "wording_points_change": -0.01671891662170696
      },
      "draws_2": {
+      "training_mse": 0.09641364640813861,
       "sequence_tv": 0.1500424758033509,
       "task_points": 0.08427571792172867,
       "removal_task_points": 0.02613261616533236,
@@ -529,6 +583,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.014239823235509222,
       "sequence_tv": 0.2988062412191751,
       "task_points": 0.21183018481203963,
       "removal_task_points": 0.06883962651950558,
@@ -536,6 +591,7 @@
       "wording_points_change": -0.05543264740607359
      },
      "pairs_1": {
+      "training_mse": 0.014239823235509222,
       "sequence_tv": 0.1545757740423009,
       "task_points": 0.13990304288298325,
       "removal_task_points": 0.043263876313882725,
@@ -543,6 +599,7 @@
       "wording_points_change": -0.018293974305068173
      },
      "pairs_2": {
+      "training_mse": 0.014239823235509222,
       "sequence_tv": 0.14123293300897594,
       "task_points": 0.09961573295606313,
       "removal_task_points": 0.031278005557202615,
@@ -550,6 +607,7 @@
       "wording_points_change": -0.0062648087603279085
      },
      "draws_0.5": {
+      "training_mse": 0.1002135154688436,
       "sequence_tv": 0.22065659878244054,
       "task_points": 0.1568525461973112,
       "removal_task_points": 0.04999197322350819,
@@ -557,6 +615,7 @@
       "wording_points_change": -0.02586761208729205
      },
      "draws_1": {
+      "training_mse": 0.1002135154688436,
       "sequence_tv": 0.11896400022756026,
       "task_points": 0.11209269701539448,
       "removal_task_points": 0.035239185621963875,
@@ -564,6 +623,7 @@
       "wording_points_change": -0.010903952932702597
      },
      "draws_2": {
+      "training_mse": 0.1002135154688436,
       "sequence_tv": 0.15203208839028287,
       "task_points": 0.08698404355594117,
       "removal_task_points": 0.027852486081764095,
@@ -585,6 +645,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.021932510213384968,
       "sequence_tv": 0.2810274482283913,
       "task_points": 0.09820406410998966,
       "removal_task_points": 0.028065494884085804,
@@ -592,6 +653,7 @@
       "wording_points_change": -0.00435591768679423
      },
      "pairs_1": {
+      "training_mse": 0.021932510213384968,
       "sequence_tv": 0.137192509673081,
       "task_points": 0.08606440368836692,
       "removal_task_points": 0.027083257086063267,
@@ -599,6 +661,7 @@
       "wording_points_change": -0.0034678588688355737
      },
      "pairs_2": {
+      "training_mse": 0.021932510213384968,
       "sequence_tv": 0.12580382101980092,
       "task_points": 0.0755049934901178,
       "removal_task_points": 0.02451762057693703,
@@ -606,6 +669,7 @@
       "wording_points_change": -0.0018849101200262078
      },
      "draws_0.5": {
+      "training_mse": 0.08785369543327341,
       "sequence_tv": 0.29996368067828016,
       "task_points": 0.08135770036653919,
       "removal_task_points": 0.04430290131447527,
@@ -613,6 +677,7 @@
       "wording_points_change": -0.07245559189897358
      },
      "draws_1": {
+      "training_mse": 0.08785369543327341,
       "sequence_tv": 0.14575267016602625,
       "task_points": 0.07281058152386971,
       "removal_task_points": 0.03317028253393675,
@@ -620,6 +685,7 @@
       "wording_points_change": -0.029943444666096285
      },
      "draws_2": {
+      "training_mse": 0.08785369543327341,
       "sequence_tv": 0.13789488317193807,
       "task_points": 0.06786212684833971,
       "removal_task_points": 0.026967213581557386,
@@ -641,6 +707,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.01664188660062709,
       "sequence_tv": 0.2990279061595087,
       "task_points": 0.15238910309439896,
       "removal_task_points": 0.06974201145760858,
@@ -648,6 +715,7 @@
       "wording_points_change": 0.01544412109747094
      },
      "pairs_1": {
+      "training_mse": 0.01664188660062709,
       "sequence_tv": 0.1189704678799033,
       "task_points": 0.11287891038985268,
       "removal_task_points": 0.04455232961325699,
@@ -655,6 +723,7 @@
       "wording_points_change": 0.003286232028460692
      },
      "pairs_2": {
+      "training_mse": 0.01664188660062709,
       "sequence_tv": 0.1001276804143901,
       "task_points": 0.08780233432195199,
       "removal_task_points": 0.03183052154479809,
@@ -662,6 +731,7 @@
       "wording_points_change": 0.00048346048490982563
      },
      "draws_0.5": {
+      "training_mse": 0.08398916374681033,
       "sequence_tv": 0.3228734375933574,
       "task_points": 0.05388148843469914,
       "removal_task_points": 0.017827875777500914,
@@ -669,6 +739,7 @@
       "wording_points_change": -0.03207811300190464
      },
      "draws_1": {
+      "training_mse": 0.08398916374681033,
       "sequence_tv": 0.15151261934102953,
       "task_points": 0.06264358518878589,
       "removal_task_points": 0.021363871603196593,
@@ -676,6 +747,7 @@
       "wording_points_change": -0.017084550544170296
      },
      "draws_2": {
+      "training_mse": 0.08398916374681033,
       "sequence_tv": 0.1361171110500578,
       "task_points": 0.06413610880112522,
       "removal_task_points": 0.021704930032989025,
@@ -702,6 +774,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.023484965138805918,
       "sequence_tv": 0.26424249466864447,
       "task_points": 0.16436609372167038,
       "removal_task_points": 0.0,
@@ -709,6 +782,7 @@
       "wording_points_change": 5.6369688680803914e-05
      },
      "pairs_1": {
+      "training_mse": 0.023484965138805918,
       "sequence_tv": 0.13660875659037605,
       "task_points": 0.11270838687293334,
       "removal_task_points": 0.0,
@@ -716,6 +790,7 @@
       "wording_points_change": -0.0007412501859441548
      },
      "pairs_2": {
+      "training_mse": 0.023484965138805918,
       "sequence_tv": 0.1337431173571279,
       "task_points": 0.08665456546103936,
       "removal_task_points": 0.0,
@@ -723,6 +798,7 @@
       "wording_points_change": -0.0004728989670763385
      },
      "draws_0.5": {
+      "training_mse": 0.06435882990144334,
       "sequence_tv": 0.19040025098854108,
       "task_points": 0.12490254133198149,
       "removal_task_points": 0.0,
@@ -730,6 +806,7 @@
       "wording_points_change": -0.0016168125566532673
      },
      "draws_1": {
+      "training_mse": 0.06435882990144334,
       "sequence_tv": 0.11102111133690039,
       "task_points": 0.09266941013992239,
       "removal_task_points": 0.0,
@@ -737,6 +814,7 @@
       "wording_points_change": -0.0018606165953099878
      },
      "draws_2": {
+      "training_mse": 0.06435882990144334,
       "sequence_tv": 0.14454072091334957,
       "task_points": 0.07702675159410546,
       "removal_task_points": 0.0,
@@ -758,6 +836,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.026168028487763683,
       "sequence_tv": 0.28041329475127713,
       "task_points": 0.18219417633299725,
       "removal_task_points": 0.0,
@@ -765,6 +844,7 @@
       "wording_points_change": 0.02214922341966572
      },
      "pairs_1": {
+      "training_mse": 0.026168028487763683,
       "sequence_tv": 0.12962909084606472,
       "task_points": 0.12134295759843759,
       "removal_task_points": 0.0,
@@ -772,6 +852,7 @@
       "wording_points_change": 0.006188173844207515
      },
      "pairs_2": {
+      "training_mse": 0.026168028487763683,
       "sequence_tv": 0.11756804138315169,
       "task_points": 0.09067842178307461,
       "removal_task_points": 0.0,
@@ -779,6 +860,7 @@
       "wording_points_change": 0.0019848566243167026
      },
      "draws_0.5": {
+      "training_mse": 0.0642699036636383,
       "sequence_tv": 0.2191896141136186,
       "task_points": 0.1490488644322356,
       "removal_task_points": 0.0,
@@ -786,6 +868,7 @@
       "wording_points_change": 0.023594283881968974
      },
      "draws_1": {
+      "training_mse": 0.0642699036636383,
       "sequence_tv": 0.10870789147776694,
       "task_points": 0.10176548376866312,
       "removal_task_points": 0.0,
@@ -793,6 +876,7 @@
       "wording_points_change": 0.006399837856319224
      },
      "draws_2": {
+      "training_mse": 0.0642699036636383,
       "sequence_tv": 0.13396756045699076,
       "task_points": 0.08059201816182689,
       "removal_task_points": 0.0,
@@ -814,6 +898,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.01906072633967324,
       "sequence_tv": 0.30592441016284294,
       "task_points": 0.15611430957510553,
       "removal_task_points": 0.0,
@@ -821,6 +906,7 @@
       "wording_points_change": 0.009004957644717187
      },
      "pairs_1": {
+      "training_mse": 0.01906072633967324,
       "sequence_tv": 0.14389861543738047,
       "task_points": 0.11212912245375767,
       "removal_task_points": 0.0,
@@ -828,6 +914,7 @@
       "wording_points_change": 0.0045095556571895165
      },
      "pairs_2": {
+      "training_mse": 0.01906072633967324,
       "sequence_tv": 0.11322151552775839,
       "task_points": 0.08703296189500273,
       "removal_task_points": 0.0,
@@ -835,6 +922,7 @@
       "wording_points_change": 0.0018932863033634742
      },
      "draws_0.5": {
+      "training_mse": 0.08765931185180226,
       "sequence_tv": 0.22051184020680947,
       "task_points": 0.16098595593154946,
       "removal_task_points": 0.0,
@@ -842,6 +930,7 @@
       "wording_points_change": 0.0007233932394342772
      },
      "draws_1": {
+      "training_mse": 0.08765931185180226,
       "sequence_tv": 0.10326554496069004,
       "task_points": 0.11050298909055892,
       "removal_task_points": 0.0,
@@ -849,6 +938,7 @@
       "wording_points_change": -0.004096894144807316
      },
      "draws_2": {
+      "training_mse": 0.08765931185180226,
       "sequence_tv": 0.12053521638922914,
       "task_points": 0.08510682357794644,
       "removal_task_points": 0.0,
@@ -870,6 +960,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.014872836667447764,
       "sequence_tv": 0.33102634932149577,
       "task_points": 0.2259991414238867,
       "removal_task_points": 0.0,
@@ -877,6 +968,7 @@
       "wording_points_change": 0.010923672131583436
      },
      "pairs_1": {
+      "training_mse": 0.014872836667447764,
       "sequence_tv": 0.1348711449169837,
       "task_points": 0.13787756424374212,
       "removal_task_points": 0.0,
@@ -884,6 +976,7 @@
       "wording_points_change": 0.0020461188706523137
      },
      "pairs_2": {
+      "training_mse": 0.014872836667447764,
       "sequence_tv": 0.091863183733214,
       "task_points": 0.09693238245519725,
       "removal_task_points": 0.0,
@@ -891,6 +984,7 @@
       "wording_points_change": 0.00026506801820751213
      },
      "draws_0.5": {
+      "training_mse": 0.09223591801923968,
       "sequence_tv": 0.19725332027162967,
       "task_points": 0.17665704037218236,
       "removal_task_points": 0.0,
@@ -898,6 +992,7 @@
       "wording_points_change": 0.013739642334988509
      },
      "draws_1": {
+      "training_mse": 0.09223591801923968,
       "sequence_tv": 0.0891418640538964,
       "task_points": 0.11472824014718212,
       "removal_task_points": 0.0,
@@ -905,6 +1000,7 @@
       "wording_points_change": 0.002041427285436742
      },
      "draws_2": {
+      "training_mse": 0.09223591801923968,
       "sequence_tv": 0.12140735079342414,
       "task_points": 0.08651147276278162,
       "removal_task_points": 0.0,
@@ -931,6 +1027,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.02260253493640617,
       "sequence_tv": 0.2354440094912539,
       "task_points": 0.28260500053826243,
       "removal_task_points": 0.0,
@@ -938,6 +1035,7 @@
       "wording_points_change": 0.02252782754541187
      },
      "pairs_1": {
+      "training_mse": 0.02260253493640617,
       "sequence_tv": 0.13017212763137687,
       "task_points": 0.1586079598405787,
       "removal_task_points": 0.0,
@@ -945,6 +1043,7 @@
       "wording_points_change": 0.01316888482758798
      },
      "pairs_2": {
+      "training_mse": 0.02260253493640617,
       "sequence_tv": 0.16856294269336777,
       "task_points": 0.10495438119724598,
       "removal_task_points": 0.0,
@@ -952,6 +1051,7 @@
       "wording_points_change": 0.005915715246662255
      },
      "draws_0.5": {
+      "training_mse": 0.08875445004333202,
       "sequence_tv": 0.30231894463206416,
       "task_points": 0.3910103631707911,
       "removal_task_points": 0.0,
@@ -959,6 +1059,7 @@
       "wording_points_change": -0.07329086861900458
      },
      "draws_1": {
+      "training_mse": 0.08875445004333202,
       "sequence_tv": 0.10441496837679315,
       "task_points": 0.2027321636504158,
       "removal_task_points": 0.0,
@@ -966,6 +1067,7 @@
       "wording_points_change": -0.024038409116123066
      },
      "draws_2": {
+      "training_mse": 0.08875445004333202,
       "sequence_tv": 0.1338750018452692,
       "task_points": 0.12142594358219658,
       "removal_task_points": 0.0,
@@ -987,6 +1089,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03139994342847657,
       "sequence_tv": 0.23199034199119856,
       "task_points": 0.3228175271733844,
       "removal_task_points": 0.0,
@@ -994,6 +1097,7 @@
       "wording_points_change": 0.013383942174438834
      },
      "pairs_1": {
+      "training_mse": 0.03139994342847657,
       "sequence_tv": 0.10924300271515613,
       "task_points": 0.17161985285056303,
       "removal_task_points": 0.0,
@@ -1001,6 +1105,7 @@
       "wording_points_change": 0.007527015581418613
      },
      "pairs_2": {
+      "training_mse": 0.03139994342847657,
       "sequence_tv": 0.16020634955721166,
       "task_points": 0.1093140231755719,
       "removal_task_points": 0.0,
@@ -1008,6 +1113,7 @@
       "wording_points_change": 0.003345783684828768
      },
      "draws_0.5": {
+      "training_mse": 0.09779455081450124,
       "sequence_tv": 0.3055761116936595,
       "task_points": 0.3914280821439349,
       "removal_task_points": 0.0,
@@ -1015,6 +1121,7 @@
       "wording_points_change": 0.07767399435281218
      },
      "draws_1": {
+      "training_mse": 0.09779455081450124,
       "sequence_tv": 0.10049669628184638,
       "task_points": 0.20062814794516767,
       "removal_task_points": 0.0,
@@ -1022,6 +1129,7 @@
       "wording_points_change": 0.029834784300237414
      },
      "draws_2": {
+      "training_mse": 0.09779455081450124,
       "sequence_tv": 0.13720571037358564,
       "task_points": 0.12022961948208727,
       "removal_task_points": 0.0,
@@ -1043,6 +1151,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.026533020363691796,
       "sequence_tv": 0.25704495300167174,
       "task_points": 0.24870697997708213,
       "removal_task_points": 0.013271231399571036,
@@ -1050,6 +1159,7 @@
       "wording_points_change": 0.002510048015308547
      },
      "pairs_1": {
+      "training_mse": 0.026533020363691796,
       "sequence_tv": 0.11880226455010037,
       "task_points": 0.14445775246804463,
       "removal_task_points": 0.012704855211481644,
@@ -1057,6 +1167,7 @@
       "wording_points_change": -0.0010885014645579394
      },
      "pairs_2": {
+      "training_mse": 0.026533020363691796,
       "sequence_tv": 0.1554683670661764,
       "task_points": 0.09877308618973121,
       "removal_task_points": 0.011786879731685695,
@@ -1064,6 +1175,7 @@
       "wording_points_change": -0.001076501512024191
      },
      "draws_0.5": {
+      "training_mse": 0.12490482355632046,
       "sequence_tv": 0.23511026303593485,
       "task_points": 0.3200182474917177,
       "removal_task_points": 0.026846587464295336,
@@ -1071,6 +1183,7 @@
       "wording_points_change": -0.024242058507091158
      },
      "draws_1": {
+      "training_mse": 0.12490482355632046,
       "sequence_tv": 0.09826697500501513,
       "task_points": 0.1710929093899914,
       "removal_task_points": 0.018594229482851513,
@@ -1078,6 +1191,7 @@
       "wording_points_change": -0.007900681641613283
      },
      "draws_2": {
+      "training_mse": 0.12490482355632046,
       "sequence_tv": 0.15029210666780168,
       "task_points": 0.10898558063908238,
       "removal_task_points": 0.014476154087764271,
@@ -1099,6 +1213,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.0316367072054618,
       "sequence_tv": 0.23044396967493402,
       "task_points": 0.2275308677220735,
       "removal_task_points": 0.014910493971644009,
@@ -1106,6 +1221,7 @@
       "wording_points_change": -0.024256312215857223
      },
      "pairs_1": {
+      "training_mse": 0.0316367072054618,
       "sequence_tv": 0.12215855616539818,
       "task_points": 0.13719119257272133,
       "removal_task_points": 0.013693975243984026,
@@ -1113,6 +1229,7 @@
       "wording_points_change": -0.0066997602929039675
      },
      "pairs_2": {
+      "training_mse": 0.0316367072054618,
       "sequence_tv": 0.15413880717643674,
       "task_points": 0.09613396377448585,
       "removal_task_points": 0.012323528147097253,
@@ -1120,6 +1237,7 @@
       "wording_points_change": -0.0027381424368236873
      },
      "draws_0.5": {
+      "training_mse": 0.12216991685551641,
       "sequence_tv": 0.21743514198797648,
       "task_points": 0.292848760498816,
       "removal_task_points": 0.029872917367419167,
@@ -1127,6 +1245,7 @@
       "wording_points_change": -0.06786383682723199
      },
      "draws_1": {
+      "training_mse": 0.12216991685551641,
       "sequence_tv": 0.09905713177406805,
       "task_points": 0.1589884181072188,
       "removal_task_points": 0.019764566954522833,
@@ -1134,6 +1253,7 @@
       "wording_points_change": -0.01557835151459145
      },
      "draws_2": {
+      "training_mse": 0.12216991685551641,
       "sequence_tv": 0.14505828057082304,
       "task_points": 0.10435741148276514,
       "removal_task_points": 0.01499047183545466,
@@ -1160,6 +1280,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03842522798191836,
       "sequence_tv": 0.22605899329953305,
       "task_points": 0.27117232285437126,
       "removal_task_points": 0.04342648024889046,
@@ -1167,6 +1288,7 @@
       "wording_points_change": 0.06848614540585654
      },
      "pairs_1": {
+      "training_mse": 0.03842522798191836,
       "sequence_tv": 0.10833114164632315,
       "task_points": 0.15481211633291297,
       "removal_task_points": 0.026265966977671067,
@@ -1174,6 +1296,7 @@
       "wording_points_change": 0.016453842767203346
      },
      "pairs_2": {
+      "training_mse": 0.03842522798191836,
       "sequence_tv": 0.15124850473609255,
       "task_points": 0.10337149029722711,
       "removal_task_points": 0.01763688720290524,
@@ -1181,6 +1304,7 @@
       "wording_points_change": 0.004291635596013581
      },
      "draws_0.5": {
+      "training_mse": 0.07536227418170276,
       "sequence_tv": 0.23801817832986788,
       "task_points": 0.12445821887338145,
       "removal_task_points": 0.015188964939504909,
@@ -1188,6 +1312,7 @@
       "wording_points_change": 0.038156722546352176
      },
      "draws_1": {
+      "training_mse": 0.07536227418170276,
       "sequence_tv": 0.13759344464753295,
       "task_points": 0.09973145195877123,
       "removal_task_points": 0.014325669842450036,
@@ -1195,6 +1320,7 @@
       "wording_points_change": 0.004283885912037662
      },
      "draws_2": {
+      "training_mse": 0.07536227418170276,
       "sequence_tv": 0.17017610548764595,
       "task_points": 0.08202535693643367,
       "removal_task_points": 0.012751498712016357,
@@ -1216,6 +1342,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.036817267373268486,
       "sequence_tv": 0.23261900245893596,
       "task_points": 0.23840840614489722,
       "removal_task_points": 0.04402466222057578,
@@ -1223,6 +1350,7 @@
       "wording_points_change": 0.061617709850654484
      },
      "pairs_1": {
+      "training_mse": 0.036817267373268486,
       "sequence_tv": 0.12390158729426731,
       "task_points": 0.14311824097480189,
       "removal_task_points": 0.025189330244603098,
@@ -1230,6 +1358,7 @@
       "wording_points_change": 0.012938244319150808
      },
      "pairs_2": {
+      "training_mse": 0.036817267373268486,
       "sequence_tv": 0.15764760610861206,
       "task_points": 0.099033108851835,
       "removal_task_points": 0.01697706561260583,
@@ -1237,6 +1366,7 @@
       "wording_points_change": 0.0025228526049811476
      },
      "draws_0.5": {
+      "training_mse": 0.08104748757525515,
       "sequence_tv": 0.22609807837300205,
       "task_points": 0.14278904330447723,
       "removal_task_points": 0.011970321454702473,
@@ -1244,6 +1374,7 @@
       "wording_points_change": 0.029075644050134342
      },
      "draws_1": {
+      "training_mse": 0.08104748757525515,
       "sequence_tv": 0.14168608136722582,
       "task_points": 0.10515056495211336,
       "removal_task_points": 0.012941402241356486,
@@ -1251,6 +1382,7 @@
       "wording_points_change": 0.0024727419215745203
      },
      "draws_2": {
+      "training_mse": 0.08104748757525515,
       "sequence_tv": 0.17070921831366437,
       "task_points": 0.08392485598156671,
       "removal_task_points": 0.012196481260066417,
@@ -1272,6 +1404,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03747122663153865,
       "sequence_tv": 0.24230311525198828,
       "task_points": 0.19104442155213314,
       "removal_task_points": 0.07390099405732789,
@@ -1279,6 +1412,7 @@
       "wording_points_change": 0.025551896941152737
      },
      "pairs_1": {
+      "training_mse": 0.03747122663153865,
       "sequence_tv": 0.11192663366186976,
       "task_points": 0.12406083291861042,
       "removal_task_points": 0.05492519687253183,
@@ -1286,6 +1420,7 @@
       "wording_points_change": 0.007537129129075688
      },
      "pairs_2": {
+      "training_mse": 0.03747122663153865,
       "sequence_tv": 0.135463378240823,
       "task_points": 0.09123105237363835,
       "removal_task_points": 0.043179196834988144,
@@ -1293,6 +1428,7 @@
       "wording_points_change": 0.0020810104319065152
      },
      "draws_0.5": {
+      "training_mse": 0.10290153723346257,
       "sequence_tv": 0.2756886712199325,
       "task_points": 0.1194529957422804,
       "removal_task_points": 0.04476767708448176,
@@ -1300,6 +1436,7 @@
       "wording_points_change": 0.024139206076370667
      },
      "draws_1": {
+      "training_mse": 0.10290153723346257,
       "sequence_tv": 0.14284262987248053,
       "task_points": 0.09328401131053526,
       "removal_task_points": 0.03797654886473779,
@@ -1307,6 +1444,7 @@
       "wording_points_change": 0.006507755203328001
      },
      "draws_2": {
+      "training_mse": 0.10290153723346257,
       "sequence_tv": 0.15080742595497149,
       "task_points": 0.07758114673367655,
       "removal_task_points": 0.034529958432382685,
@@ -1328,6 +1466,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04288843105473003,
       "sequence_tv": 0.24471375557728894,
       "task_points": 0.16641314384368044,
       "removal_task_points": 0.08302517914079384,
@@ -1335,6 +1474,7 @@
       "wording_points_change": 0.046916137442245216
      },
      "pairs_1": {
+      "training_mse": 0.04288843105473003,
       "sequence_tv": 0.11863413703084634,
       "task_points": 0.11644339753978597,
       "removal_task_points": 0.058657413182721024,
@@ -1342,6 +1482,7 @@
       "wording_points_change": 0.01398858680135055
      },
      "pairs_2": {
+      "training_mse": 0.04288843105473003,
       "sequence_tv": 0.13519141601630674,
       "task_points": 0.088763261827907,
       "removal_task_points": 0.04456429952409293,
@@ -1349,6 +1490,7 @@
       "wording_points_change": 0.0042318728433444995
      },
      "draws_0.5": {
+      "training_mse": 0.10739600267873292,
       "sequence_tv": 0.26860617699969214,
       "task_points": 0.163481074242987,
       "removal_task_points": 0.060230944276264624,
@@ -1356,6 +1498,7 @@
       "wording_points_change": 0.03841692839442573
      },
      "draws_1": {
+      "training_mse": 0.10739600267873292,
       "sequence_tv": 0.13369286877432995,
       "task_points": 0.1092379876341337,
       "removal_task_points": 0.045520918931743204,
@@ -1363,6 +1506,7 @@
       "wording_points_change": 0.010018029679324659
      },
      "draws_2": {
+      "training_mse": 0.10739600267873292,
       "sequence_tv": 0.14447908866473658,
       "task_points": 0.08396371276116465,
       "removal_task_points": 0.03813895956930677,
@@ -1389,6 +1533,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.043996105858940454,
       "sequence_tv": 0.3495368723524049,
       "task_points": 0.15937114764862567,
       "removal_task_points": 0.02011298425137555,
@@ -1396,6 +1541,7 @@
       "wording_points_change": 0.047575196631262424
      },
      "pairs_1": {
+      "training_mse": 0.043996105858940454,
       "sequence_tv": 0.1383235774733188,
       "task_points": 0.10901981645040118,
       "removal_task_points": 0.023305117356377393,
@@ -1403,6 +1549,7 @@
       "wording_points_change": 0.018176808058801324
      },
      "pairs_2": {
+      "training_mse": 0.043996105858940454,
       "sequence_tv": 0.06696826103128646,
       "task_points": 0.08446520862887433,
       "removal_task_points": 0.022656200739246186,
@@ -1410,6 +1557,7 @@
       "wording_points_change": 0.007446811941858715
      },
      "draws_0.5": {
+      "training_mse": 0.07851180216481439,
       "sequence_tv": 0.27063961329086866,
       "task_points": 0.11319388031389598,
       "removal_task_points": 0.01715787994006157,
@@ -1417,6 +1565,7 @@
       "wording_points_change": 0.013288135987053185
      },
      "draws_1": {
+      "training_mse": 0.07851180216481439,
       "sequence_tv": 0.11819639889886202,
       "task_points": 0.08743613970745337,
       "removal_task_points": 0.020544939827647265,
@@ -1424,6 +1573,7 @@
       "wording_points_change": 0.005427726364413379
      },
      "draws_2": {
+      "training_mse": 0.07851180216481439,
       "sequence_tv": 0.10581438714812359,
       "task_points": 0.07458127355831881,
       "removal_task_points": 0.021148729112620165,
@@ -1445,6 +1595,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04202119848606793,
       "sequence_tv": 0.30015507371648925,
       "task_points": 0.19473055815013063,
       "removal_task_points": 0.03557070801809526,
@@ -1452,6 +1603,7 @@
       "wording_points_change": 0.025176190074383115
      },
      "pairs_1": {
+      "training_mse": 0.04202119848606793,
       "sequence_tv": 0.14558614880706994,
       "task_points": 0.12280855900476104,
       "removal_task_points": 0.028258515686957517,
@@ -1459,6 +1611,7 @@
       "wording_points_change": 0.008277469476144987
      },
      "pairs_2": {
+      "training_mse": 0.04202119848606793,
       "sequence_tv": 0.10822329951475171,
       "task_points": 0.08991464005134456,
       "removal_task_points": 0.024476924583708627,
@@ -1466,6 +1619,7 @@
       "wording_points_change": 0.003220771875543982
      },
      "draws_0.5": {
+      "training_mse": 0.08156338636781094,
       "sequence_tv": 0.24489298465739612,
       "task_points": 0.12384049444905755,
       "removal_task_points": 0.025796687178682852,
@@ -1473,6 +1627,7 @@
       "wording_points_change": 0.0034767606888218335
      },
      "draws_1": {
+      "training_mse": 0.08156338636781094,
       "sequence_tv": 0.11632566427155967,
       "task_points": 0.09315647690777953,
       "removal_task_points": 0.02465147471125803,
@@ -1480,6 +1635,7 @@
       "wording_points_change": 0.0013246909277311297
      },
      "draws_2": {
+      "training_mse": 0.08156338636781094,
       "sequence_tv": 0.1179767328975808,
       "task_points": 0.07739875142389187,
       "removal_task_points": 0.02300107040606522,
@@ -1501,6 +1657,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.044048273544153534,
       "sequence_tv": 0.29215278358644525,
       "task_points": 0.1542724280176147,
       "removal_task_points": 0.12045428958054161,
@@ -1508,6 +1665,7 @@
       "wording_points_change": 0.004957901292164588
      },
      "pairs_1": {
+      "training_mse": 0.044048273544153534,
       "sequence_tv": 0.11038756876658687,
       "task_points": 0.11196170909557976,
       "removal_task_points": 0.07895689272324213,
@@ -1515,6 +1673,7 @@
       "wording_points_change": -0.0011181147313650518
      },
      "pairs_2": {
+      "training_mse": 0.044048273544153534,
       "sequence_tv": 0.07960430065984828,
       "task_points": 0.08641332778461817,
       "removal_task_points": 0.05843329967981915,
@@ -1522,6 +1681,7 @@
       "wording_points_change": -0.0008942482177621836
      },
      "draws_0.5": {
+      "training_mse": 0.07160664622330166,
       "sequence_tv": 0.23893381387918444,
       "task_points": 0.1313184867380402,
       "removal_task_points": 0.0981525746479261,
@@ -1529,6 +1689,7 @@
       "wording_points_change": 0.01652853830729793
      },
      "draws_1": {
+      "training_mse": 0.07160664622330166,
       "sequence_tv": 0.1091900017055368,
       "task_points": 0.09845946741937375,
       "removal_task_points": 0.06696943797683647,
@@ -1536,6 +1697,7 @@
       "wording_points_change": 0.0035702228819252876
      },
      "draws_2": {
+      "training_mse": 0.07160664622330166,
       "sequence_tv": 0.11008120318402048,
       "task_points": 0.07984471742967186,
       "removal_task_points": 0.05298121221971187,
@@ -1557,6 +1719,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.0477357973090807,
       "sequence_tv": 0.2567525064606744,
       "task_points": 0.18536532629560365,
       "removal_task_points": 0.115837539105013,
@@ -1564,6 +1727,7 @@
       "wording_points_change": 0.03692744408043124
      },
      "pairs_1": {
+      "training_mse": 0.0477357973090807,
       "sequence_tv": 0.09735342963031739,
       "task_points": 0.12002556276731761,
       "removal_task_points": 0.07789759946593103,
@@ -1571,6 +1735,7 @@
       "wording_points_change": 0.013365305088062433
      },
      "pairs_2": {
+      "training_mse": 0.0477357973090807,
       "sequence_tv": 0.08321117056245958,
       "task_points": 0.08919463384958597,
       "removal_task_points": 0.05837567254758684,
@@ -1578,6 +1743,7 @@
       "wording_points_change": 0.005228872434635004
      },
      "draws_0.5": {
+      "training_mse": 0.06785584112632553,
       "sequence_tv": 0.21924065122521463,
       "task_points": 0.15807291191485442,
       "removal_task_points": 0.11656630519869238,
@@ -1585,6 +1751,7 @@
       "wording_points_change": -0.000621623856655297
      },
      "draws_1": {
+      "training_mse": 0.06785584112632553,
       "sequence_tv": 0.10140315103835731,
       "task_points": 0.1080582057591297,
       "removal_task_points": 0.07430697322969658,
@@ -1592,6 +1759,7 @@
       "wording_points_change": -0.005231470134899177
      },
      "draws_2": {
+      "training_mse": 0.06785584112632553,
       "sequence_tv": 0.11022849136227533,
       "task_points": 0.08373758548132623,
       "removal_task_points": 0.05589975361925945,
@@ -1618,6 +1786,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03155950724421229,
       "sequence_tv": 0.19806123611223014,
       "task_points": 0.1462572472211971,
       "removal_task_points": 0.022690092247713026,
@@ -1625,6 +1794,7 @@
       "wording_points_change": -0.04011849453795287
      },
      "pairs_1": {
+      "training_mse": 0.03155950724421229,
       "sequence_tv": 0.11908012506232332,
       "task_points": 0.105161478807236,
       "removal_task_points": 0.01813418251682025,
@@ -1632,6 +1802,7 @@
       "wording_points_change": -0.00839849725445483
      },
      "pairs_2": {
+      "training_mse": 0.03155950724421229,
       "sequence_tv": 0.1688776815072723,
       "task_points": 0.08320892800988207,
       "removal_task_points": 0.014398604673856993,
@@ -1639,6 +1810,7 @@
       "wording_points_change": -0.000887695985556939
      },
      "draws_0.5": {
+      "training_mse": 0.09114043318063132,
       "sequence_tv": 0.20147267610336678,
       "task_points": 0.10277869328561527,
       "removal_task_points": 0.01233996348015558,
@@ -1646,6 +1818,7 @@
       "wording_points_change": -0.03641513007599438
      },
      "draws_1": {
+      "training_mse": 0.09114043318063132,
       "sequence_tv": 0.11603227213811265,
       "task_points": 0.0909380883057494,
       "removal_task_points": 0.012163231469083978,
@@ -1653,6 +1826,7 @@
       "wording_points_change": -0.014318229917451563
      },
      "draws_2": {
+      "training_mse": 0.09114043318063132,
       "sequence_tv": 0.15531471065187963,
       "task_points": 0.07858930333954785,
       "removal_task_points": 0.01147290040410705,
@@ -1674,6 +1848,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03471630852345334,
       "sequence_tv": 0.22357213568172715,
       "task_points": 0.15459883009993797,
       "removal_task_points": 0.01144296465116394,
@@ -1681,6 +1856,7 @@
       "wording_points_change": -0.06931881046734631
      },
      "pairs_1": {
+      "training_mse": 0.03471630852345334,
       "sequence_tv": 0.13640172476016527,
       "task_points": 0.10780797280012806,
       "removal_task_points": 0.012920145606757789,
@@ -1688,6 +1864,7 @@
       "wording_points_change": -0.029648871563144455
      },
      "pairs_2": {
+      "training_mse": 0.03471630852345334,
       "sequence_tv": 0.16920236413533507,
       "task_points": 0.08445132926147422,
       "removal_task_points": 0.012177785323335024,
@@ -1695,6 +1872,7 @@
       "wording_points_change": -0.011776647540537002
      },
      "draws_0.5": {
+      "training_mse": 0.08876103665538224,
       "sequence_tv": 0.22112376389293203,
       "task_points": 0.12197338068362343,
       "removal_task_points": 0.009804249804521395,
@@ -1702,6 +1880,7 @@
       "wording_points_change": -0.05637460792923508
      },
      "draws_1": {
+      "training_mse": 0.08876103665538224,
       "sequence_tv": 0.11978256181149424,
       "task_points": 0.09966763100915532,
       "removal_task_points": 0.011042370638766964,
@@ -1709,6 +1888,7 @@
       "wording_points_change": -0.02015920785003856
      },
      "draws_2": {
+      "training_mse": 0.08876103665538224,
       "sequence_tv": 0.15301358402663987,
       "task_points": 0.08245299861291228,
       "removal_task_points": 0.010975949675375168,
@@ -1730,6 +1910,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.0331010298666278,
       "sequence_tv": 0.22221667517372093,
       "task_points": 0.18538370248203306,
       "removal_task_points": 0.0164728575015984,
@@ -1737,6 +1918,7 @@
       "wording_points_change": 0.003559842111368939
      },
      "pairs_1": {
+      "training_mse": 0.0331010298666278,
       "sequence_tv": 0.13962820431419862,
       "task_points": 0.12371366416473761,
       "removal_task_points": 0.014828225526216477,
@@ -1744,6 +1926,7 @@
       "wording_points_change": -0.00137796549821435
      },
      "pairs_2": {
+      "training_mse": 0.0331010298666278,
       "sequence_tv": 0.18988585098818017,
       "task_points": 0.09173474938135259,
       "removal_task_points": 0.012865103583161609,
@@ -1751,6 +1934,7 @@
       "wording_points_change": -0.0012205326412143384
      },
      "draws_0.5": {
+      "training_mse": 0.08475399686976942,
       "sequence_tv": 0.20478648146292852,
       "task_points": 0.18172330977096215,
       "removal_task_points": 0.014132074344653226,
@@ -1758,6 +1942,7 @@
       "wording_points_change": 0.01847938588768556
      },
      "draws_1": {
+      "training_mse": 0.08475399686976942,
       "sequence_tv": 0.11904233853380575,
       "task_points": 0.1221040656634067,
       "removal_task_points": 0.013673842389342631,
@@ -1765,6 +1950,7 @@
       "wording_points_change": 0.0020076465793905686
      },
      "draws_2": {
+      "training_mse": 0.08475399686976942,
       "sequence_tv": 0.1784043705456707,
       "task_points": 0.0913860032222957,
       "removal_task_points": 0.012321842171804076,
@@ -1786,6 +1972,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.031532403267484854,
       "sequence_tv": 0.20330536368752072,
       "task_points": 0.20342680780449823,
       "removal_task_points": 0.012834702975711022,
@@ -1793,6 +1980,7 @@
       "wording_points_change": 0.0028907802457531877
      },
      "pairs_1": {
+      "training_mse": 0.031532403267484854,
       "sequence_tv": 0.13593228019783485,
       "task_points": 0.12707454186700898,
       "removal_task_points": 0.013306590393171018,
@@ -1800,6 +1988,7 @@
       "wording_points_change": 0.0027032934845260363
      },
      "pairs_2": {
+      "training_mse": 0.031532403267484854,
       "sequence_tv": 0.1920486874508534,
       "task_points": 0.09194976805088474,
       "removal_task_points": 0.012233792732573964,
@@ -1807,6 +1996,7 @@
       "wording_points_change": 0.0010290685491988506
      },
      "draws_0.5": {
+      "training_mse": 0.08277100641165815,
       "sequence_tv": 0.22429836988176083,
       "task_points": 0.15281487015956835,
       "removal_task_points": 0.018243112228841212,
@@ -1814,6 +2004,7 @@
       "wording_points_change": -0.0016841840127522559
      },
      "draws_1": {
+      "training_mse": 0.08277100641165815,
       "sequence_tv": 0.13327933264272512,
       "task_points": 0.11261545237661086,
       "removal_task_points": 0.016022152491922688,
@@ -1821,6 +2012,7 @@
       "wording_points_change": -0.00474575332465332
      },
      "draws_2": {
+      "training_mse": 0.08277100641165815,
       "sequence_tv": 0.18108721380755,
       "task_points": 0.08794588759308614,
       "removal_task_points": 0.013573033079820251,
@@ -1847,6 +2039,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.044773110845717765,
       "sequence_tv": 0.3189532488684806,
       "task_points": 0.1314438297969268,
       "removal_task_points": 0.034595545274487584,
@@ -1854,6 +2047,7 @@
       "wording_points_change": -0.09250154653896658
      },
      "pairs_1": {
+      "training_mse": 0.044773110845717765,
       "sequence_tv": 0.13999818435039102,
       "task_points": 0.09885923959813427,
       "removal_task_points": 0.0301225435384363,
@@ -1861,6 +2055,7 @@
       "wording_points_change": -0.034637389463698647
      },
      "pairs_2": {
+      "training_mse": 0.044773110845717765,
       "sequence_tv": 0.07775531795009609,
       "task_points": 0.08055054812382137,
       "removal_task_points": 0.026010840766726814,
@@ -1868,6 +2063,7 @@
       "wording_points_change": -0.012927087499223708
      },
      "draws_0.5": {
+      "training_mse": 0.08529103125846563,
       "sequence_tv": 0.18304079958137437,
       "task_points": 0.12400692230737717,
       "removal_task_points": 0.03389392401498936,
@@ -1875,6 +2071,7 @@
       "wording_points_change": -0.05079408915104048
      },
      "draws_1": {
+      "training_mse": 0.08529103125846563,
       "sequence_tv": 0.08297590630504864,
       "task_points": 0.09273978251746084,
       "removal_task_points": 0.027990676760405467,
@@ -1882,6 +2079,7 @@
       "wording_points_change": -0.019735015827581758
      },
      "draws_2": {
+      "training_mse": 0.08529103125846563,
       "sequence_tv": 0.08265345301847138,
       "task_points": 0.07716381500473438,
       "removal_task_points": 0.024491249824144832,
@@ -1903,6 +2101,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.046253899114760716,
       "sequence_tv": 0.2992380735146798,
       "task_points": 0.13714100055772302,
       "removal_task_points": 0.023006170414030518,
@@ -1910,6 +2109,7 @@
       "wording_points_change": -0.06201703497789848
      },
      "pairs_1": {
+      "training_mse": 0.046253899114760716,
       "sequence_tv": 0.12484520207275973,
       "task_points": 0.09976783415230411,
       "removal_task_points": 0.024394465103512626,
@@ -1917,6 +2117,7 @@
       "wording_points_change": -0.024332236843847374
      },
      "pairs_2": {
+      "training_mse": 0.046253899114760716,
       "sequence_tv": 0.06615982856435024,
       "task_points": 0.08064469160521334,
       "removal_task_points": 0.023341755874664367,
@@ -1924,6 +2125,7 @@
       "wording_points_change": -0.009510802266470626
      },
      "draws_0.5": {
+      "training_mse": 0.08002195847366597,
       "sequence_tv": 0.19051630035432043,
       "task_points": 0.11964889484119606,
       "removal_task_points": 0.036244345709817494,
@@ -1931,6 +2133,7 @@
       "wording_points_change": -0.03526382542373252
      },
      "draws_1": {
+      "training_mse": 0.08002195847366597,
       "sequence_tv": 0.0826643759145949,
       "task_points": 0.09108919462975296,
       "removal_task_points": 0.028942721536356172,
@@ -1938,6 +2141,7 @@
       "wording_points_change": -0.012142302178605943
      },
      "draws_2": {
+      "training_mse": 0.08002195847366597,
       "sequence_tv": 0.08705308723377841,
       "task_points": 0.07648947394323802,
       "removal_task_points": 0.024892775581667907,
@@ -1959,6 +2163,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04522606135196788,
       "sequence_tv": 0.2696279967958925,
       "task_points": 0.10060956647979649,
       "removal_task_points": 0.0,
@@ -1966,6 +2171,7 @@
       "wording_points_change": 0.018248620786797454
      },
      "pairs_1": {
+      "training_mse": 0.04522606135196788,
       "sequence_tv": 0.10454417635509958,
       "task_points": 0.0852245504017298,
       "removal_task_points": 0.0,
@@ -1973,6 +2179,7 @@
       "wording_points_change": 0.010734200102761703
      },
      "pairs_2": {
+      "training_mse": 0.04522606135196788,
       "sequence_tv": 0.062127154509676784,
       "task_points": 0.07409111627150555,
       "removal_task_points": 0.0,
@@ -1980,6 +2187,7 @@
       "wording_points_change": 0.005362239888948239
      },
      "draws_0.5": {
+      "training_mse": 0.07624595353887281,
       "sequence_tv": 0.18378183471256837,
       "task_points": 0.0970725711995229,
       "removal_task_points": 0.0,
@@ -1987,6 +2195,7 @@
       "wording_points_change": 0.05281234003222189
      },
      "draws_1": {
+      "training_mse": 0.07624595353887281,
       "sequence_tv": 0.0982930924311061,
       "task_points": 0.07859291308034916,
       "removal_task_points": 0.0,
@@ -1994,6 +2203,7 @@
       "wording_points_change": 0.023275559699198044
      },
      "draws_2": {
+      "training_mse": 0.07624595353887281,
       "sequence_tv": 0.09951277301748845,
       "task_points": 0.06997323980581087,
       "removal_task_points": 0.0,
@@ -2015,6 +2225,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04243651790976955,
       "sequence_tv": 0.3219960842914476,
       "task_points": 0.16654824785763533,
       "removal_task_points": 0.0,
@@ -2022,6 +2233,7 @@
       "wording_points_change": 0.047973979860306326
      },
      "pairs_1": {
+      "training_mse": 0.04243651790976955,
       "sequence_tv": 0.12407969584667874,
       "task_points": 0.1093537569934082,
       "removal_task_points": 0.0,
@@ -2029,6 +2241,7 @@
       "wording_points_change": 0.023833214777402096
      },
      "pairs_2": {
+      "training_mse": 0.04243651790976955,
       "sequence_tv": 0.04981453155540276,
       "task_points": 0.08364871634576887,
       "removal_task_points": 0.0,
@@ -2036,6 +2249,7 @@
       "wording_points_change": 0.01040424630517714
      },
      "draws_0.5": {
+      "training_mse": 0.07147189657727514,
       "sequence_tv": 0.23261761555889648,
       "task_points": 0.12316187981666338,
       "removal_task_points": 0.0,
@@ -2043,6 +2257,7 @@
       "wording_points_change": 0.04544948152025962
      },
      "draws_1": {
+      "training_mse": 0.07147189657727514,
       "sequence_tv": 0.10449038927612775,
       "task_points": 0.08928255674817842,
       "removal_task_points": 0.0,
@@ -2050,6 +2265,7 @@
       "wording_points_change": 0.020248137097153306
      },
      "draws_2": {
+      "training_mse": 0.07147189657727514,
       "sequence_tv": 0.09233098292900221,
       "task_points": 0.07483721294899157,
       "removal_task_points": 0.0,
@@ -2076,6 +2292,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.02883617759400217,
       "sequence_tv": 0.2795083370310432,
       "task_points": 0.1975599773030225,
       "removal_task_points": 0.01668439605509548,
@@ -2083,6 +2300,7 @@
       "wording_points_change": 0.0031674883254685267
      },
      "pairs_1": {
+      "training_mse": 0.02883617759400217,
       "sequence_tv": 0.11374841844881443,
       "task_points": 0.12683521724164748,
       "removal_task_points": 0.014503678893487108,
@@ -2090,6 +2308,7 @@
       "wording_points_change": 0.0042814846177837915
      },
      "pairs_2": {
+      "training_mse": 0.02883617759400217,
       "sequence_tv": 0.12570128915273177,
       "task_points": 0.09247975870470877,
       "removal_task_points": 0.012659596501928407,
@@ -2097,6 +2316,7 @@
       "wording_points_change": 0.0022095334172302743
      },
      "draws_0.5": {
+      "training_mse": 0.08707138808329341,
       "sequence_tv": 0.23074900949893667,
       "task_points": 0.20448760864314497,
       "removal_task_points": 0.02234751342445873,
@@ -2104,6 +2324,7 @@
       "wording_points_change": -0.017896213038565537
      },
      "draws_1": {
+      "training_mse": 0.08707138808329341,
       "sequence_tv": 0.08382406646543594,
       "task_points": 0.12923619348486542,
       "removal_task_points": 0.016735926845700556,
@@ -2111,6 +2332,7 @@
       "wording_points_change": -0.0029982898309108275
      },
      "draws_2": {
+      "training_mse": 0.08707138808329341,
       "sequence_tv": 0.12183455791584333,
       "task_points": 0.09340461257591913,
       "removal_task_points": 0.013553608646775022,
@@ -2132,6 +2354,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03146983951584171,
       "sequence_tv": 0.25972105968227044,
       "task_points": 0.2310151105660176,
       "removal_task_points": 0.022370065718890955,
@@ -2139,6 +2362,7 @@
       "wording_points_change": -0.009342984646528031
      },
      "pairs_1": {
+      "training_mse": 0.03146983951584171,
       "sequence_tv": 0.08208634793595072,
       "task_points": 0.1383136986534105,
       "removal_task_points": 0.017161193211044003,
@@ -2146,6 +2370,7 @@
       "wording_points_change": -0.0017206914097416919
      },
      "pairs_2": {
+      "training_mse": 0.03146983951584171,
       "sequence_tv": 0.11176869515027273,
       "task_points": 0.09678901498024373,
       "removal_task_points": 0.013849105378958582,
@@ -2153,6 +2378,7 @@
       "wording_points_change": -0.00017587341418273672
      },
      "draws_0.5": {
+      "training_mse": 0.0835750315810953,
       "sequence_tv": 0.2200268674826781,
       "task_points": 0.22596398088877356,
       "removal_task_points": 0.01773982310156631,
@@ -2160,6 +2386,7 @@
       "wording_points_change": -0.036217953627872786
      },
      "draws_1": {
+      "training_mse": 0.0835750315810953,
       "sequence_tv": 0.08230195014653982,
       "task_points": 0.13561422790714536,
       "removal_task_points": 0.015209357693883402,
@@ -2167,6 +2394,7 @@
       "wording_points_change": -0.011037076095400632
      },
      "draws_2": {
+      "training_mse": 0.0835750315810953,
       "sequence_tv": 0.12361389663600206,
       "task_points": 0.09537399355979187,
       "removal_task_points": 0.013002352629098652,
@@ -2188,6 +2416,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.026646808801246983,
       "sequence_tv": 0.28169513050313133,
       "task_points": 0.15513981859402431,
       "removal_task_points": 0.024239200249334354,
@@ -2195,6 +2424,7 @@
       "wording_points_change": 0.013221401845049299
      },
      "pairs_1": {
+      "training_mse": 0.026646808801246983,
       "sequence_tv": 0.10231939482275809,
       "task_points": 0.11134206003467711,
       "removal_task_points": 0.024813037737876832,
@@ -2202,6 +2432,7 @@
       "wording_points_change": 0.006789699787368202
      },
      "pairs_2": {
+      "training_mse": 0.026646808801246983,
       "sequence_tv": 0.0948268758184902,
       "task_points": 0.0863704461168529,
       "removal_task_points": 0.0233547643921906,
@@ -2209,6 +2440,7 @@
       "wording_points_change": 0.0032293562562204434
      },
      "draws_0.5": {
+      "training_mse": 0.08539743922930271,
       "sequence_tv": 0.24637752551575856,
       "task_points": 0.12278014634857298,
       "removal_task_points": 0.019505391883964163,
@@ -2216,6 +2448,7 @@
       "wording_points_change": 0.03411494658549397
      },
      "draws_1": {
+      "training_mse": 0.08539743922930271,
       "sequence_tv": 0.10650726381544925,
       "task_points": 0.095944440360525,
       "removal_task_points": 0.022560416194160826,
@@ -2223,6 +2456,7 @@
       "wording_points_change": 0.014566454818155243
      },
      "draws_2": {
+      "training_mse": 0.08539743922930271,
       "sequence_tv": 0.11898340064670927,
       "task_points": 0.07948800622571171,
       "removal_task_points": 0.022374227417683672,
@@ -2244,6 +2478,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.02565826317489761,
       "sequence_tv": 0.27625586344856834,
       "task_points": 0.15580847123266398,
       "removal_task_points": 0.017757193286745725,
@@ -2251,6 +2486,7 @@
       "wording_points_change": 0.00097894112002982
      },
      "pairs_1": {
+      "training_mse": 0.02565826317489761,
       "sequence_tv": 0.09732163591523042,
       "task_points": 0.10858217577049156,
       "removal_task_points": 0.020518888539163053,
@@ -2258,6 +2494,7 @@
       "wording_points_change": 0.003960651782354602
      },
      "pairs_2": {
+      "training_mse": 0.02565826317489761,
       "sequence_tv": 0.10402077002124226,
       "task_points": 0.08419450674366225,
       "removal_task_points": 0.02100946256523334,
@@ -2265,6 +2502,7 @@
       "wording_points_change": 0.0024538777464480147
      },
      "draws_0.5": {
+      "training_mse": 0.08398820940480248,
       "sequence_tv": 0.23803408384034874,
       "task_points": 0.1379622734552031,
       "removal_task_points": 0.012542811696774072,
@@ -2272,6 +2510,7 @@
       "wording_points_change": 0.02536798648574275
      },
      "draws_1": {
+      "training_mse": 0.08398820940480248,
       "sequence_tv": 0.09379902097448434,
       "task_points": 0.09880727425835426,
       "removal_task_points": 0.017759970216592494,
@@ -2279,6 +2518,7 @@
       "wording_points_change": 0.012983637872341924
      },
      "draws_2": {
+      "training_mse": 0.08398820940480248,
       "sequence_tv": 0.11401763999584832,
       "task_points": 0.07962319001440726,
       "removal_task_points": 0.019851457932414954,
@@ -2305,6 +2545,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03754954834793626,
       "sequence_tv": 0.24746374864292725,
       "task_points": 0.12299073281405454,
       "removal_task_points": 0.0,
@@ -2312,6 +2553,7 @@
       "wording_points_change": -0.017818106502137054
      },
      "pairs_1": {
+      "training_mse": 0.03754954834793626,
       "sequence_tv": 0.11017761040659398,
       "task_points": 0.09510441075068088,
       "removal_task_points": 0.0,
@@ -2319,6 +2561,7 @@
       "wording_points_change": -0.006790775610711191
      },
      "pairs_2": {
+      "training_mse": 0.03754954834793626,
       "sequence_tv": 0.12038252324005358,
       "task_points": 0.07871995295115991,
       "removal_task_points": 0.0,
@@ -2326,6 +2569,7 @@
       "wording_points_change": -0.0026578507774342175
      },
      "draws_0.5": {
+      "training_mse": 0.10249026192249464,
       "sequence_tv": 0.24768741481865736,
       "task_points": 0.14877440673409706,
       "removal_task_points": 0.0,
@@ -2333,6 +2577,7 @@
       "wording_points_change": 0.01944216785315403
      },
      "draws_1": {
+      "training_mse": 0.10249026192249464,
       "sequence_tv": 0.1365729711838081,
       "task_points": 0.10110349021744755,
       "removal_task_points": 0.0,
@@ -2340,6 +2585,7 @@
       "wording_points_change": 0.003407082530815883
      },
      "draws_2": {
+      "training_mse": 0.10249026192249464,
       "sequence_tv": 0.13504760603970395,
       "task_points": 0.08000163824482937,
       "removal_task_points": 0.0,
@@ -2361,6 +2607,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.035138050501180254,
       "sequence_tv": 0.2694635735222395,
       "task_points": 0.13684495027802634,
       "removal_task_points": 0.0,
@@ -2368,6 +2615,7 @@
       "wording_points_change": 0.0011347349299795778
      },
      "pairs_1": {
+      "training_mse": 0.035138050501180254,
       "sequence_tv": 0.11670746702431736,
       "task_points": 0.09655583475662004,
       "removal_task_points": 0.0,
@@ -2375,6 +2623,7 @@
       "wording_points_change": 0.0032756697774251123
      },
      "pairs_2": {
+      "training_mse": 0.035138050501180254,
       "sequence_tv": 0.12273801210323043,
       "task_points": 0.0783215379520513,
       "removal_task_points": 0.0,
@@ -2382,6 +2631,7 @@
       "wording_points_change": 0.0017987798689437454
      },
      "draws_0.5": {
+      "training_mse": 0.10052001392549456,
       "sequence_tv": 0.23815065817962505,
       "task_points": 0.14130485599808726,
       "removal_task_points": 0.0,
@@ -2389,6 +2639,7 @@
       "wording_points_change": 0.034496889722280585
      },
      "draws_1": {
+      "training_mse": 0.10052001392549456,
       "sequence_tv": 0.1179110406615888,
       "task_points": 0.09867292081655248,
       "removal_task_points": 0.0,
@@ -2396,6 +2647,7 @@
       "wording_points_change": 0.008204644631218717
      },
      "draws_2": {
+      "training_mse": 0.10052001392549456,
       "sequence_tv": 0.12253470671751565,
       "task_points": 0.07922872567410454,
       "removal_task_points": 0.0,
@@ -2417,6 +2669,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04840803371188674,
       "sequence_tv": 0.2847082403187037,
       "task_points": 0.1577499580066611,
       "removal_task_points": 0.0,
@@ -2424,6 +2677,7 @@
       "wording_points_change": 0.02237015186195523
      },
      "pairs_1": {
+      "training_mse": 0.04840803371188674,
       "sequence_tv": 0.14655883716367216,
       "task_points": 0.10689005058548567,
       "removal_task_points": 0.0,
@@ -2431,6 +2685,7 @@
       "wording_points_change": 0.011007818928929037
      },
      "pairs_2": {
+      "training_mse": 0.04840803371188674,
       "sequence_tv": 0.14329256936031706,
       "task_points": 0.08266506625202927,
       "removal_task_points": 0.0,
@@ -2438,6 +2693,7 @@
       "wording_points_change": 0.00481043614266864
      },
      "draws_0.5": {
+      "training_mse": 0.09915190812866019,
       "sequence_tv": 0.2236488669446268,
       "task_points": 0.10534728727055742,
       "removal_task_points": 0.0,
@@ -2445,6 +2701,7 @@
       "wording_points_change": 0.03466145531898519
      },
      "draws_1": {
+      "training_mse": 0.09915190812866019,
       "sequence_tv": 0.14873895913833368,
       "task_points": 0.08935204566245603,
       "removal_task_points": 0.0,
@@ -2452,6 +2709,7 @@
       "wording_points_change": 0.014613709673202982
      },
      "draws_2": {
+      "training_mse": 0.09915190812866019,
       "sequence_tv": 0.154144853613153,
       "task_points": 0.07670493441329757,
       "removal_task_points": 0.0,
@@ -2473,6 +2731,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03157543772081147,
       "sequence_tv": 0.31891733568095415,
       "task_points": 0.1797149626473381,
       "removal_task_points": 0.0,
@@ -2480,6 +2739,7 @@
       "wording_points_change": 0.011932989738112222
      },
      "pairs_1": {
+      "training_mse": 0.03157543772081147,
       "sequence_tv": 0.15354774820391176,
       "task_points": 0.12000153527513097,
       "removal_task_points": 0.0,
@@ -2487,6 +2747,7 @@
       "wording_points_change": 0.007698728358568116
      },
      "pairs_2": {
+      "training_mse": 0.03157543772081147,
       "sequence_tv": 0.1346073954587344,
       "task_points": 0.08884601001525651,
       "removal_task_points": 0.0,
@@ -2494,6 +2755,7 @@
       "wording_points_change": 0.003623358900607653
      },
      "draws_0.5": {
+      "training_mse": 0.0996763335937284,
       "sequence_tv": 0.25419427950890544,
       "task_points": 0.11876884734120555,
       "removal_task_points": 0.0,
@@ -2501,6 +2763,7 @@
       "wording_points_change": 0.01761769286798815
      },
      "draws_1": {
+      "training_mse": 0.0996763335937284,
       "sequence_tv": 0.15502072416328205,
       "task_points": 0.0924255979363936,
       "removal_task_points": 0.0,
@@ -2508,6 +2771,7 @@
       "wording_points_change": 0.005428598833323455
      },
      "draws_2": {
+      "training_mse": 0.0996763335937284,
       "sequence_tv": 0.15610208141767007,
       "task_points": 0.07745658175516831,
       "removal_task_points": 0.0,
@@ -2534,6 +2798,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.019076826915013664,
       "sequence_tv": 0.30428067494984334,
       "task_points": 0.154387099817187,
       "removal_task_points": 0.0,
@@ -2541,6 +2806,7 @@
       "wording_points_change": 0.004566869588034296
      },
      "pairs_1": {
+      "training_mse": 0.019076826915013664,
       "sequence_tv": 0.1464015682363194,
       "task_points": 0.10989771858792549,
       "removal_task_points": 0.0,
@@ -2548,6 +2814,7 @@
       "wording_points_change": 0.009178206827620342
      },
      "pairs_2": {
+      "training_mse": 0.019076826915013664,
       "sequence_tv": 0.142711773893139,
       "task_points": 0.08556555870513143,
       "removal_task_points": 0.0,
@@ -2555,6 +2822,7 @@
       "wording_points_change": 0.006417958546325316
      },
      "draws_0.5": {
+      "training_mse": 0.08366022147287669,
       "sequence_tv": 0.31055094164672226,
       "task_points": 0.1633479253566349,
       "removal_task_points": 0.0,
@@ -2562,6 +2830,7 @@
       "wording_points_change": 0.013877797709848011
      },
      "draws_1": {
+      "training_mse": 0.08366022147287669,
       "sequence_tv": 0.16572945295454744,
       "task_points": 0.10328049318063498,
       "removal_task_points": 0.0,
@@ -2569,6 +2838,7 @@
       "wording_points_change": 0.008028273610025866
      },
      "draws_2": {
+      "training_mse": 0.08366022147287669,
       "sequence_tv": 0.17289338223537146,
       "task_points": 0.07948481885670106,
       "removal_task_points": 0.0,
@@ -2590,6 +2860,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.021874957185135165,
       "sequence_tv": 0.2890768608696068,
       "task_points": 0.15729593463848085,
       "removal_task_points": 0.0,
@@ -2597,6 +2868,7 @@
       "wording_points_change": 0.02484676874287526
      },
      "pairs_1": {
+      "training_mse": 0.021874957185135165,
       "sequence_tv": 0.16715104025757443,
       "task_points": 0.11069260912467385,
       "removal_task_points": 0.0,
@@ -2604,6 +2876,7 @@
       "wording_points_change": 0.01445467729162207
      },
      "pairs_2": {
+      "training_mse": 0.021874957185135165,
       "sequence_tv": 0.15737523286316077,
       "task_points": 0.08630517151831713,
       "removal_task_points": 0.0,
@@ -2611,6 +2884,7 @@
       "wording_points_change": 0.007728612497836008
      },
      "draws_0.5": {
+      "training_mse": 0.08444610553863173,
       "sequence_tv": 0.2542016281591388,
       "task_points": 0.21366635168177073,
       "removal_task_points": 0.0,
@@ -2618,6 +2892,7 @@
       "wording_points_change": 0.08086576485745986
      },
      "draws_1": {
+      "training_mse": 0.08444610553863173,
       "sequence_tv": 0.10639555042696495,
       "task_points": 0.12556990379358096,
       "removal_task_points": 0.0,
@@ -2625,6 +2900,7 @@
       "wording_points_change": 0.03195204104393335
      },
      "draws_2": {
+      "training_mse": 0.08444610553863173,
       "sequence_tv": 0.1409063631793872,
       "task_points": 0.08969521947262062,
       "removal_task_points": 0.0,
@@ -2646,6 +2922,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03132577015160336,
       "sequence_tv": 0.22228175329039382,
       "task_points": 0.2274097024018898,
       "removal_task_points": 0.0,
@@ -2653,6 +2930,7 @@
       "wording_points_change": -0.18484368111682714
      },
      "pairs_1": {
+      "training_mse": 0.03132577015160336,
       "sequence_tv": 0.10222164077882527,
       "task_points": 0.1370035378110635,
       "removal_task_points": 0.0,
@@ -2660,6 +2938,7 @@
       "wording_points_change": -0.07300620337083377
      },
      "pairs_2": {
+      "training_mse": 0.03132577015160336,
       "sequence_tv": 0.15465318306477774,
       "task_points": 0.09593392045152282,
       "removal_task_points": 0.0,
@@ -2667,6 +2946,7 @@
       "wording_points_change": -0.029014672629041862
      },
      "draws_0.5": {
+      "training_mse": 0.10533902598049709,
       "sequence_tv": 0.2253549515974615,
       "task_points": 0.22486173422164185,
       "removal_task_points": 0.0,
@@ -2674,6 +2954,7 @@
       "wording_points_change": -0.14623336351438931
      },
      "draws_1": {
+      "training_mse": 0.10533902598049709,
       "sequence_tv": 0.12114839259279303,
       "task_points": 0.13482841441303683,
       "removal_task_points": 0.0,
@@ -2681,6 +2962,7 @@
       "wording_points_change": -0.056081871431448826
      },
      "draws_2": {
+      "training_mse": 0.10533902598049709,
       "sequence_tv": 0.16283278214570795,
       "task_points": 0.09473280269829162,
       "removal_task_points": 0.0,
@@ -2702,6 +2984,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03466660965136079,
       "sequence_tv": 0.23331698397782855,
       "task_points": 0.22381603258414348,
       "removal_task_points": 0.0,
@@ -2709,6 +2992,7 @@
       "wording_points_change": -0.23156982255421749
      },
      "pairs_1": {
+      "training_mse": 0.03466660965136079,
       "sequence_tv": 0.1166965789889276,
       "task_points": 0.13386931132459717,
       "removal_task_points": 0.0,
@@ -2716,6 +3000,7 @@
       "wording_points_change": -0.09396990209014822
      },
      "pairs_2": {
+      "training_mse": 0.03466660965136079,
       "sequence_tv": 0.16838431742592427,
       "task_points": 0.09369200446557854,
       "removal_task_points": 0.0,
@@ -2723,6 +3008,7 @@
       "wording_points_change": -0.038202987989660354
      },
      "draws_0.5": {
+      "training_mse": 0.10196945756620034,
       "sequence_tv": 0.30391840241116563,
       "task_points": 0.2805044435422736,
       "removal_task_points": 0.0,
@@ -2730,6 +3016,7 @@
       "wording_points_change": -0.15571112995339326
      },
      "draws_1": {
+      "training_mse": 0.10196945756620034,
       "sequence_tv": 0.12619101095894628,
       "task_points": 0.1614491806624967,
       "removal_task_points": 0.0,
@@ -2737,6 +3024,7 @@
       "wording_points_change": -0.07332566995614186
      },
      "draws_2": {
+      "training_mse": 0.10196945756620034,
       "sequence_tv": 0.1512805859466424,
       "task_points": 0.10514583092338252,
       "removal_task_points": 0.0,
@@ -2763,6 +3051,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.012365292667728916,
       "sequence_tv": 0.1903308038905153,
       "task_points": 0.1731750712390971,
       "removal_task_points": 0.044268397808383035,
@@ -2770,6 +3059,7 @@
       "wording_points_change": -0.022750344781687817
      },
      "pairs_1": {
+      "training_mse": 0.012365292667728916,
       "sequence_tv": 0.15342172989239272,
       "task_points": 0.1214457925219021,
       "removal_task_points": 0.035623907621300695,
@@ -2777,6 +3067,7 @@
       "wording_points_change": -0.010096428120073598
      },
      "pairs_2": {
+      "training_mse": 0.012365292667728916,
       "sequence_tv": 0.2198563432668808,
       "task_points": 0.09163948078334111,
       "removal_task_points": 0.02879188484773011,
@@ -2784,6 +3075,7 @@
       "wording_points_change": -0.004571651200458101
      },
      "draws_0.5": {
+      "training_mse": 0.09570512414204767,
       "sequence_tv": 0.2678202382470366,
       "task_points": 0.18621385846889243,
       "removal_task_points": 0.017345747393378644,
@@ -2791,6 +3083,7 @@
       "wording_points_change": -0.017761332453523036
      },
      "draws_1": {
+      "training_mse": 0.09570512414204767,
       "sequence_tv": 0.12568901131115445,
       "task_points": 0.12765998855288907,
       "removal_task_points": 0.0203204034684022,
@@ -2798,6 +3091,7 @@
       "wording_points_change": -0.007383197572598888
      },
      "draws_2": {
+      "training_mse": 0.09570512414204767,
       "sequence_tv": 0.2030668769309645,
       "task_points": 0.09270795545416546,
       "removal_task_points": 0.02092811708542063,
@@ -2819,6 +3113,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.01571747200787513,
       "sequence_tv": 0.19922997861611902,
       "task_points": 0.15365044698432975,
       "removal_task_points": 0.03731726137967494,
@@ -2826,6 +3121,7 @@
       "wording_points_change": -0.017969498484757332
      },
      "pairs_1": {
+      "training_mse": 0.01571747200787513,
       "sequence_tv": 0.13375301923001043,
       "task_points": 0.11260277608364566,
       "removal_task_points": 0.03156443550279082,
@@ -2833,6 +3129,7 @@
       "wording_points_change": -0.008049002177049923
      },
      "pairs_2": {
+      "training_mse": 0.01571747200787513,
       "sequence_tv": 0.21652236712626105,
       "task_points": 0.0875066389429974,
       "removal_task_points": 0.026571420965194277,
@@ -2840,6 +3137,7 @@
       "wording_points_change": -0.003540585219005271
      },
      "draws_0.5": {
+      "training_mse": 0.09777101537628433,
       "sequence_tv": 0.3333500903623323,
       "task_points": 0.19571263784658782,
       "removal_task_points": 0.015567696162300422,
@@ -2847,6 +3145,7 @@
       "wording_points_change": 0.0219808042039778
      },
      "draws_1": {
+      "training_mse": 0.09777101537628433,
       "sequence_tv": 0.1185298123732115,
       "task_points": 0.1341060287936455,
       "removal_task_points": 0.0206977649036489,
@@ -2854,6 +3153,7 @@
       "wording_points_change": 0.01227472776946955
      },
      "draws_2": {
+      "training_mse": 0.09777101537628433,
       "sequence_tv": 0.18180729334871248,
       "task_points": 0.09560617778106842,
       "removal_task_points": 0.02153319132772428,
@@ -2875,6 +3175,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.013840493457344187,
       "sequence_tv": 0.22163245400672815,
       "task_points": 0.08034565573490376,
       "removal_task_points": 0.11865677077535858,
@@ -2882,6 +3183,7 @@
       "wording_points_change": -0.005733827223367554
      },
      "pairs_1": {
+      "training_mse": 0.013840493457344187,
       "sequence_tv": 0.12753721838971752,
       "task_points": 0.08182770497486877,
       "removal_task_points": 0.09632403473482537,
@@ -2889,6 +3191,7 @@
       "wording_points_change": -0.0017058045243079217
      },
      "pairs_2": {
+      "training_mse": 0.013840493457344187,
       "sequence_tv": 0.17311932432259167,
       "task_points": 0.07470929817957803,
       "removal_task_points": 0.08052840406892892,
@@ -2896,6 +3199,7 @@
       "wording_points_change": -0.00046443974790175147
      },
      "draws_0.5": {
+      "training_mse": 0.11378180792895508,
       "sequence_tv": 0.30563627252425174,
       "task_points": 0.08376154112058637,
       "removal_task_points": 0.12630343741262232,
@@ -2903,6 +3207,7 @@
       "wording_points_change": -0.026353894599724134
      },
      "draws_1": {
+      "training_mse": 0.11378180792895508,
       "sequence_tv": 0.08671738110854797,
       "task_points": 0.08683832949814875,
       "removal_task_points": 0.09760797797698356,
@@ -2910,6 +3215,7 @@
       "wording_points_change": -0.005783376283740968
      },
      "draws_2": {
+      "training_mse": 0.11378180792895508,
       "sequence_tv": 0.1404913390589959,
       "task_points": 0.07773838342062092,
       "removal_task_points": 0.08032537696470665,
@@ -2931,6 +3237,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.01226670678793648,
       "sequence_tv": 0.22871556342228136,
       "task_points": 0.07955246609454428,
       "removal_task_points": 0.1405431292108838,
@@ -2938,6 +3245,7 @@
       "wording_points_change": -0.010392945924859825
      },
      "pairs_1": {
+      "training_mse": 0.01226670678793648,
       "sequence_tv": 0.12176355984412485,
       "task_points": 0.08177536648140234,
       "removal_task_points": 0.1054444405149152,
@@ -2945,6 +3253,7 @@
       "wording_points_change": -0.004612893503346701
      },
      "pairs_2": {
+      "training_mse": 0.01226670678793648,
       "sequence_tv": 0.1716314869900499,
       "task_points": 0.0748249732241735,
       "removal_task_points": 0.08428739290492776,
@@ -2952,6 +3261,7 @@
       "wording_points_change": -0.0019928722079541987
      },
      "draws_0.5": {
+      "training_mse": 0.11201348486989227,
       "sequence_tv": 0.2975279661632001,
       "task_points": 0.09338321643588574,
       "removal_task_points": 0.14652758526206341,
@@ -2959,6 +3269,7 @@
       "wording_points_change": -0.03419518917804261
      },
      "draws_1": {
+      "training_mse": 0.11201348486989227,
       "sequence_tv": 0.09931755391655966,
       "task_points": 0.08992253526559571,
       "removal_task_points": 0.10445662025894656,
@@ -2966,6 +3277,7 @@
       "wording_points_change": -0.008054502085717691
      },
      "draws_2": {
+      "training_mse": 0.11201348486989227,
       "sequence_tv": 0.14746642911493624,
       "task_points": 0.07895087233699045,
       "removal_task_points": 0.08277692339776864,
@@ -2992,6 +3304,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.057712376100918804,
       "sequence_tv": 0.25688958638204584,
       "task_points": 0.150417240429181,
       "removal_task_points": 0.010195659029394703,
@@ -2999,6 +3312,7 @@
       "wording_points_change": -0.034716035973929964
      },
      "pairs_1": {
+      "training_mse": 0.057712376100918804,
       "sequence_tv": 0.09881279487429434,
       "task_points": 0.10536785005551579,
       "removal_task_points": 0.011987400264922453,
@@ -3006,6 +3320,7 @@
       "wording_points_change": -0.017299469587418514
      },
      "pairs_2": {
+      "training_mse": 0.057712376100918804,
       "sequence_tv": 0.09853198433991053,
       "task_points": 0.08267536724852667,
       "removal_task_points": 0.01164270442418583,
@@ -3013,6 +3328,7 @@
       "wording_points_change": -0.007367004776356545
      },
      "draws_0.5": {
+      "training_mse": 0.09389375936964672,
       "sequence_tv": 0.2798971666490928,
       "task_points": 0.16946862249471506,
       "removal_task_points": 0.013282210382744804,
@@ -3020,6 +3336,7 @@
       "wording_points_change": -0.029071882787853727
      },
      "draws_1": {
+      "training_mse": 0.09389375936964672,
       "sequence_tv": 0.10528998112774242,
       "task_points": 0.11895250310770897,
       "removal_task_points": 0.012917322648066797,
@@ -3027,6 +3344,7 @@
       "wording_points_change": -0.019136113110718854
      },
      "draws_2": {
+      "training_mse": 0.09389375936964672,
       "sequence_tv": 0.09284471393841108,
       "task_points": 0.08905959478049749,
       "removal_task_points": 0.01187536171573692,
@@ -3048,6 +3366,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.053737549393229396,
       "sequence_tv": 0.2809795236474183,
       "task_points": 0.16219106541150755,
       "removal_task_points": 0.008837428479773706,
@@ -3055,6 +3374,7 @@
       "wording_points_change": -0.014898430058857291
      },
      "pairs_1": {
+      "training_mse": 0.053737549393229396,
       "sequence_tv": 0.09941266858005271,
       "task_points": 0.10906291107863342,
       "removal_task_points": 0.010805347676175832,
@@ -3062,6 +3382,7 @@
       "wording_points_change": -0.007360259540230105
      },
      "pairs_2": {
+      "training_mse": 0.053737549393229396,
       "sequence_tv": 0.08942179235867313,
       "task_points": 0.08424726570868714,
       "removal_task_points": 0.010953539632144287,
@@ -3069,6 +3390,7 @@
       "wording_points_change": -0.0031971226155110208
      },
      "draws_0.5": {
+      "training_mse": 0.09636484328246338,
       "sequence_tv": 0.3060157402365976,
       "task_points": 0.14791814243394746,
       "removal_task_points": 0.00520136742848045,
@@ -3076,6 +3398,7 @@
       "wording_points_change": -0.016886490394135895
      },
      "draws_1": {
+      "training_mse": 0.09636484328246338,
       "sequence_tv": 0.12930859839103426,
       "task_points": 0.10398657906611128,
       "removal_task_points": 0.008609517289871027,
@@ -3083,6 +3406,7 @@
       "wording_points_change": -0.005047889782810384
      },
      "draws_2": {
+      "training_mse": 0.09636484328246338,
       "sequence_tv": 0.09656847198896194,
       "task_points": 0.0822199548645243,
       "removal_task_points": 0.009863028111110542,
@@ -3104,6 +3428,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.05600020137755866,
       "sequence_tv": 0.24167668550387045,
       "task_points": 0.0821478891263651,
       "removal_task_points": 0.0028551187599094685,
@@ -3111,6 +3436,7 @@
       "wording_points_change": 0.065306875576771
      },
      "pairs_1": {
+      "training_mse": 0.05600020137755866,
       "sequence_tv": 0.09670742094444175,
       "task_points": 0.07619396805622375,
       "removal_task_points": 0.006328838366502344,
@@ -3118,6 +3444,7 @@
       "wording_points_change": 0.026089475190081222
      },
      "pairs_2": {
+      "training_mse": 0.05600020137755866,
       "sequence_tv": 0.11003915169227052,
       "task_points": 0.07042335130789559,
       "removal_task_points": 0.008490437930736762,
@@ -3125,6 +3452,7 @@
       "wording_points_change": 0.010517872774159935
      },
      "draws_0.5": {
+      "training_mse": 0.09810724545879154,
       "sequence_tv": 0.24411220826090177,
       "task_points": 0.08922806814257583,
       "removal_task_points": 0.0028034204198656362,
@@ -3132,6 +3460,7 @@
       "wording_points_change": 0.06060821375278807
      },
      "draws_1": {
+      "training_mse": 0.09810724545879154,
       "sequence_tv": 0.09632314072245715,
       "task_points": 0.08178349797628331,
       "removal_task_points": 0.006098792461367556,
@@ -3139,6 +3468,7 @@
       "wording_points_change": 0.023008763684363
      },
      "draws_2": {
+      "training_mse": 0.09810724545879154,
       "sequence_tv": 0.1071159914120228,
       "task_points": 0.07341415161453485,
       "removal_task_points": 0.008289083872436855,
@@ -3160,6 +3490,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04688665471355102,
       "sequence_tv": 0.27037275771937275,
       "task_points": 0.11003062502481004,
       "removal_task_points": 0.005372074636792341,
@@ -3167,6 +3498,7 @@
       "wording_points_change": 0.13845088037731132
      },
      "pairs_1": {
+      "training_mse": 0.04688665471355102,
       "sequence_tv": 0.11783192371569531,
       "task_points": 0.08506939205066216,
       "removal_task_points": 0.00840019569795177,
@@ -3174,6 +3506,7 @@
       "wording_points_change": 0.05033831767290407
      },
      "pairs_2": {
+      "training_mse": 0.04688665471355102,
       "sequence_tv": 0.11050587287251021,
       "task_points": 0.07366741949592698,
       "removal_task_points": 0.009689184972702013,
@@ -3181,6 +3514,7 @@
       "wording_points_change": 0.01871197187254764
      },
      "draws_0.5": {
+      "training_mse": 0.1011722025984751,
       "sequence_tv": 0.2512923431824002,
       "task_points": 0.10394968531662657,
       "removal_task_points": 0.004330981448104197,
@@ -3188,6 +3522,7 @@
       "wording_points_change": 0.07760322667963013
      },
      "draws_1": {
+      "training_mse": 0.1011722025984751,
       "sequence_tv": 0.1154945613200553,
       "task_points": 0.08790842604763545,
       "removal_task_points": 0.0073224324913636,
@@ -3195,6 +3530,7 @@
       "wording_points_change": 0.027604562446020463
      },
      "draws_2": {
+      "training_mse": 0.1011722025984751,
       "sequence_tv": 0.11362602800356199,
       "task_points": 0.07631716530705113,
       "removal_task_points": 0.008958235369786568,
@@ -3221,6 +3557,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04781303274217732,
       "sequence_tv": 0.2854026816543883,
       "task_points": 0.3011226575103524,
       "removal_task_points": 0.03427436595814321,
@@ -3228,6 +3565,7 @@
       "wording_points_change": 0.062328422149936114
      },
      "pairs_1": {
+      "training_mse": 0.04781303274217732,
       "sequence_tv": 0.09802538563868621,
       "task_points": 0.16258939534106404,
       "removal_task_points": 0.02099444117838308,
@@ -3235,6 +3573,7 @@
       "wording_points_change": 0.020300740553250887
      },
      "pairs_2": {
+      "training_mse": 0.04781303274217732,
       "sequence_tv": 0.07741803716304305,
       "task_points": 0.10496651404461046,
       "removal_task_points": 0.015227895939263594,
@@ -3242,6 +3581,7 @@
       "wording_points_change": 0.00803255474890504
      },
      "draws_0.5": {
+      "training_mse": 0.0889890573877658,
       "sequence_tv": 0.2656029443302043,
       "task_points": 0.1916552526224904,
       "removal_task_points": 0.01877249382758681,
@@ -3249,6 +3589,7 @@
       "wording_points_change": 0.06011750755596357
      },
      "draws_1": {
+      "training_mse": 0.0889890573877658,
       "sequence_tv": 0.13873989185712648,
       "task_points": 0.11989106468230902,
       "removal_task_points": 0.015412623154095632,
@@ -3256,6 +3597,7 @@
       "wording_points_change": 0.01603665356775015
      },
      "draws_2": {
+      "training_mse": 0.0889890573877658,
       "sequence_tv": 0.12249275383663913,
       "task_points": 0.08826136138500293,
       "removal_task_points": 0.01304108073726893,
@@ -3277,6 +3619,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.041837237822690616,
       "sequence_tv": 0.31185071459075575,
       "task_points": 0.3087298679362199,
       "removal_task_points": 0.04171289003748298,
@@ -3284,6 +3627,7 @@
       "wording_points_change": 0.015171573270098986
      },
      "pairs_1": {
+      "training_mse": 0.041837237822690616,
       "sequence_tv": 0.10826012499540147,
       "task_points": 0.16637627385073606,
       "removal_task_points": 0.02389486702026679,
@@ -3291,6 +3635,7 @@
       "wording_points_change": 0.0055810743239879355
      },
      "pairs_2": {
+      "training_mse": 0.041837237822690616,
       "sequence_tv": 0.07479835579762117,
       "task_points": 0.10703818131968948,
       "removal_task_points": 0.016396787336377668,
@@ -3298,6 +3643,7 @@
       "wording_points_change": 0.0021940211635911415
      },
      "draws_0.5": {
+      "training_mse": 0.09030141071276246,
       "sequence_tv": 0.22344730700604576,
       "task_points": 0.1853743138271161,
       "removal_task_points": 0.012673795164951294,
@@ -3305,6 +3651,7 @@
       "wording_points_change": 0.030995563949222496
      },
      "draws_1": {
+      "training_mse": 0.09030141071276246,
       "sequence_tv": 0.11352158576867842,
       "task_points": 0.1145145857702311,
       "removal_task_points": 0.012501287255320837,
@@ -3312,6 +3659,7 @@
       "wording_points_change": 0.007301295771226107
      },
      "draws_2": {
+      "training_mse": 0.09030141071276246,
       "sequence_tv": 0.11937195623300687,
       "task_points": 0.08555830862190378,
       "removal_task_points": 0.01165494370316963,
@@ -3333,6 +3681,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.0456758213408415,
       "sequence_tv": 0.27739067757642266,
       "task_points": 0.21593376350613813,
       "removal_task_points": 0.012952056834487566,
@@ -3340,6 +3689,7 @@
       "wording_points_change": 0.09743586902444644
      },
      "pairs_1": {
+      "training_mse": 0.0456758213408415,
       "sequence_tv": 0.09835956519208681,
       "task_points": 0.1321342965948708,
       "removal_task_points": 0.012318054566808082,
@@ -3347,6 +3697,7 @@
       "wording_points_change": 0.03288428889144734
      },
      "pairs_2": {
+      "training_mse": 0.0456758213408415,
       "sequence_tv": 0.08461766089140686,
       "task_points": 0.09390376275957774,
       "removal_task_points": 0.011570942155875579,
@@ -3354,6 +3705,7 @@
       "wording_points_change": 0.011911156120673623
      },
      "draws_0.5": {
+      "training_mse": 0.07741604617400118,
       "sequence_tv": 0.192996190119416,
       "task_points": 0.2032422397533426,
       "removal_task_points": 0.02567386115314937,
@@ -3361,6 +3713,7 @@
       "wording_points_change": 0.06920623819376642
      },
      "draws_1": {
+      "training_mse": 0.07741604617400118,
       "sequence_tv": 0.09775468670076427,
       "task_points": 0.12102436917029484,
       "removal_task_points": 0.01733033472311068,
@@ -3368,6 +3721,7 @@
       "wording_points_change": 0.023353209049317675
      },
      "draws_2": {
+      "training_mse": 0.07741604617400118,
       "sequence_tv": 0.12278706278899201,
       "task_points": 0.08839754700125968,
       "removal_task_points": 0.013638427289708703,
@@ -3389,6 +3743,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.04284254074440371,
       "sequence_tv": 0.2976587245651502,
       "task_points": 0.2546097905148728,
       "removal_task_points": 0.0335583123718475,
@@ -3396,6 +3751,7 @@
       "wording_points_change": 0.11671260427351252
      },
      "pairs_1": {
+      "training_mse": 0.04284254074440371,
       "sequence_tv": 0.10488273446525698,
       "task_points": 0.14697549260059872,
       "removal_task_points": 0.0207141142283749,
@@ -3403,6 +3759,7 @@
       "wording_points_change": 0.03754610166748156
      },
      "pairs_2": {
+      "training_mse": 0.04284254074440371,
       "sequence_tv": 0.07684145169560151,
       "task_points": 0.0998171622974195,
       "removal_task_points": 0.015158313727554131,
@@ -3410,6 +3767,7 @@
       "wording_points_change": 0.012984482926579777
      },
      "draws_0.5": {
+      "training_mse": 0.07787106549652713,
       "sequence_tv": 0.1949451066321488,
       "task_points": 0.23917092069759077,
       "removal_task_points": 0.030698148542154625,
@@ -3417,6 +3775,7 @@
       "wording_points_change": 0.04230176191378277
      },
      "draws_1": {
+      "training_mse": 0.07787106549652713,
       "sequence_tv": 0.08998018952734735,
       "task_points": 0.13282114915686216,
       "removal_task_points": 0.01907700002714981,
@@ -3424,6 +3783,7 @@
       "wording_points_change": 0.015415457861609846
      },
      "draws_2": {
+      "training_mse": 0.07787106549652713,
       "sequence_tv": 0.1180602722783345,
       "task_points": 0.0927742483891982,
       "removal_task_points": 0.014321770617063901,
@@ -3450,6 +3810,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03385664529051528,
       "sequence_tv": 0.2764895614818508,
       "task_points": 0.18443647739659683,
       "removal_task_points": 0.10250954534728121,
@@ -3457,6 +3818,7 @@
       "wording_points_change": 0.039943337102941
      },
      "pairs_1": {
+      "training_mse": 0.03385664529051528,
       "sequence_tv": 0.11269899295685497,
       "task_points": 0.12313576770887616,
       "removal_task_points": 0.07584616992266832,
@@ -3464,6 +3826,7 @@
       "wording_points_change": 0.016381156605446597
      },
      "pairs_2": {
+      "training_mse": 0.03385664529051528,
       "sequence_tv": 0.09983248409658166,
       "task_points": 0.091423676630517,
       "removal_task_points": 0.05881737319147637,
@@ -3471,6 +3834,7 @@
       "wording_points_change": 0.006881368778260517
      },
      "draws_0.5": {
+      "training_mse": 0.07848486362918945,
       "sequence_tv": 0.251715377022258,
       "task_points": 0.24892692330584337,
       "removal_task_points": 0.14038936845942734,
@@ -3478,6 +3842,7 @@
       "wording_points_change": 0.035868122727574385
      },
      "draws_1": {
+      "training_mse": 0.07848486362918945,
       "sequence_tv": 0.09574721871279553,
       "task_points": 0.14599592311825327,
       "removal_task_points": 0.08818066392824644,
@@ -3485,6 +3850,7 @@
       "wording_points_change": 0.015026909811480974
      },
      "draws_2": {
+      "training_mse": 0.07848486362918945,
       "sequence_tv": 0.11051746587940464,
       "task_points": 0.09971823194755544,
       "removal_task_points": 0.06302267212593309,
@@ -3506,6 +3872,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03596982276544233,
       "sequence_tv": 0.252708893676142,
       "task_points": 0.18208353564206575,
       "removal_task_points": 0.10762095707978511,
@@ -3513,6 +3880,7 @@
       "wording_points_change": 0.026351516214902396
      },
      "pairs_1": {
+      "training_mse": 0.03596982276544233,
       "sequence_tv": 0.10183864575558502,
       "task_points": 0.12214854359893274,
       "removal_task_points": 0.07711571624887371,
@@ -3520,6 +3888,7 @@
       "wording_points_change": 0.008455413305894686
      },
      "pairs_2": {
+      "training_mse": 0.03596982276544233,
       "sequence_tv": 0.1030752401369853,
       "task_points": 0.09119262801188949,
       "removal_task_points": 0.05935282914342473,
@@ -3527,6 +3896,7 @@
       "wording_points_change": 0.0031151528882070838
      },
      "draws_0.5": {
+      "training_mse": 0.07612362597989533,
       "sequence_tv": 0.2286639220482425,
       "task_points": 0.22187547600073954,
       "removal_task_points": 0.10397378673339147,
@@ -3534,6 +3904,7 @@
       "wording_points_change": 0.0067366592770023125
      },
      "draws_1": {
+      "training_mse": 0.07612362597989533,
       "sequence_tv": 0.08267999813130275,
       "task_points": 0.13379570931289334,
       "removal_task_points": 0.07266497439278106,
@@ -3541,6 +3912,7 @@
       "wording_points_change": 0.0020529354002463973
      },
      "draws_2": {
+      "training_mse": 0.07612362597989533,
       "sequence_tv": 0.11956365085618459,
       "task_points": 0.09411340391120457,
       "removal_task_points": 0.05644448621889631,
@@ -3562,6 +3934,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.03126967877198025,
       "sequence_tv": 0.30178813554617556,
       "task_points": 0.1879529245022302,
       "removal_task_points": 0.2275332640565292,
@@ -3569,6 +3942,7 @@
       "wording_points_change": 0.00820380640592875
      },
      "pairs_1": {
+      "training_mse": 0.03126967877198025,
       "sequence_tv": 0.12084879906866562,
       "task_points": 0.12953089071366175,
       "removal_task_points": 0.12930534977874686,
@@ -3576,6 +3950,7 @@
       "wording_points_change": -0.0012286682659031455
      },
      "pairs_2": {
+      "training_mse": 0.03126967877198025,
       "sequence_tv": 0.10237009740141799,
       "task_points": 0.09485426999896596,
       "removal_task_points": 0.08599839913894192,
@@ -3583,6 +3958,7 @@
       "wording_points_change": -0.0014576738746234948
      },
      "draws_0.5": {
+      "training_mse": 0.07973504355993728,
       "sequence_tv": 0.22624719892354705,
       "task_points": 0.14099668238739238,
       "removal_task_points": 0.14831764156637586,
@@ -3590,6 +3966,7 @@
       "wording_points_change": 0.018084841473684617
      },
      "draws_1": {
+      "training_mse": 0.07973504355993728,
       "sequence_tv": 0.10067665040954829,
       "task_points": 0.1046643211897624,
       "removal_task_points": 0.09577657938275475,
@@ -3597,6 +3974,7 @@
       "wording_points_change": 0.0007397939594783152
      },
      "draws_2": {
+      "training_mse": 0.07973504355993728,
       "sequence_tv": 0.11639692866749173,
       "task_points": 0.08322114609954298,
       "removal_task_points": 0.07216651555268763,
@@ -3618,6 +3996,7 @@
     ],
     "metrics": {
      "pairs_0.5": {
+      "training_mse": 0.034740197107394705,
       "sequence_tv": 0.2928549080747544,
       "task_points": 0.1764811985538023,
       "removal_task_points": 0.20514322356203216,
@@ -3625,6 +4004,7 @@
       "wording_points_change": 0.014971925445899786
      },
      "pairs_1": {
+      "training_mse": 0.034740197107394705,
       "sequence_tv": 0.11210658962583103,
       "task_points": 0.12271437635561286,
       "removal_task_points": 0.11986651489151222,
@@ -3632,6 +4012,7 @@
       "wording_points_change": -7.278166526256818e-05
      },
      "pairs_2": {
+      "training_mse": 0.034740197107394705,
       "sequence_tv": 0.09800771888883887,
       "task_points": 0.09167071761506224,
       "removal_task_points": 0.0823540337292305,
@@ -3639,6 +4020,7 @@
       "wording_points_change": -0.0013649753806482118
      },
      "draws_0.5": {
+      "training_mse": 0.07746147529932543,
       "sequence_tv": 0.21311095687388934,
       "task_points": 0.1670646011446427,
       "removal_task_points": 0.14459332565771826,
@@ -3646,6 +4028,7 @@
       "wording_points_change": 0.02018733441058242
      },
      "draws_1": {
+      "training_mse": 0.07746147529932543,
       "sequence_tv": 0.09049650091515679,
       "task_points": 0.11285757014086303,
       "removal_task_points": 0.09356005338150902,
@@ -3653,6 +4036,7 @@
       "wording_points_change": 0.003602523792034327
      },
      "draws_2": {
+      "training_mse": 0.07746147529932543,
       "sequence_tv": 0.1215013641013227,
       "task_points": 0.08594739805102211,
       "removal_task_points": 0.07091384182180108,

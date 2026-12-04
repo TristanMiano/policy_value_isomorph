@@ -24,6 +24,8 @@ The continuous-control and forecasting experiments compare scores learned from o
 
 The portability review traces which questions can be asked of each original model. Its replay checks the fixed controller's response when only certain motor commands are available. [Checkpoint G findings and interface decision](CHECKPOINT_G.md)
 
+The sequence experiments ask what can be learned when a model reveals only its favorite. Asking which of two answers it prefers predicted its replacement choice on all 48 prompts of a fixed language-model study. An exactly enumerable example shows how two generators can agree on every such choice and still produce different output frequencies. A tool-using agent illustrates how a score for the consequence of a call depends on the information it reveals and how the agent acts afterward. [Phase VII findings](PHASE_VII.md) · [Experiments and reproduction](experiments/phase_vii/README.md)
+
 A worked tic-tac-toe board shows how two moves can both win yet imply different conclusions about what the player prefers. The evaluation contract specifies how to rank a reconstruction for copying choices, winning games or predicting choices after the available moves change. [Worked example](docs/hand_worked_atlas.md) · [Evaluation contract](docs/evaluation_contract.md) · [Claim ledger](CLAIM_LEDGER.md)
 
 ---

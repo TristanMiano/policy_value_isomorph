@@ -1,0 +1,10 @@
+{
+ "seed": 91,
+ "alternative": "square each positive integer weight before normalizing at each prefix",
+ "histories": 160,
+ "menus_per_history": 15,
+ "matching_replies": 2400,
+ "token_probability_distance": 0.11499224470240317,
+ "prompts": 32,
+ "complete_output_distance": 0.16141268590108226
+}
