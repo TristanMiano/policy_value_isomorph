@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Phase VII Tasks 91–99 are complete. Checkpoint H is next and has not started.** The sequence experiments measure how well recovered scores copy choices, predict replacements, reproduce whole outputs and earn task points. [Phase VII findings](PHASE_VII.md) · [Measurements and reproduction](experiments/phase_vii/README.md)
+**Checkpoint H is complete. Phase VIII begins with Task 100, which has not started.** The review records which observations can support copying a decision, predicting a changed choice and estimating consequences across the tested domains. [Checkpoint H review](CHECKPOINT_H.md) · [Phase VII results](PHASE_VII.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -55,13 +55,13 @@ D(S_P, h, C)               declared decoder producing behavior
 R(P, contract, seed)       recovery procedure returning a ValueArtifact
 ```
 
-A `policy` is therefore any history-to-action transducer: a tabular controller, MLP, time-series forecaster, robot controller, autoregressive language model, tool-using agent, or another bounded decision procedure. For large or continuous output spaces, `C(h)` may be a generated candidate set and the primary universal object will usually be action/continuation value `Q(h,a)` or energy rather than a scalar state value alone.
+A policy maps an observed history to an action or action distribution. The supported interfaces include board-game players, controllers, forecasters, token generators and a tool-using agent. For large or continuous output spaces, `C(h)` may be a generated candidate set. An action score keeps the candidate and its history visible. Claims about choices outside that set require evidence of coverage. [Scope by interface](CHECKPOINT_H.md)
 
 A `ValueArtifact` must eventually contain not only a trained network, but also its decoder, normalization, recovery contract, supported domain, provenance, uncertainty/repeated-run information, and evaluation results.
 
 ## High-level theses
 
-### PV-H1 — Universal value-form representation
+### PV-H1 — Exact value representations under stated decoders
 
 For broad policy classes, an exact value-like representation exists after fixing a decoder and minimal structure on the action space.
 
@@ -113,7 +113,7 @@ where `S` is the move score, `mu` gives the base weights and `T` is a positive t
 
 The same conceptual interface—history, candidates, policy access, counterfactual query family, decoder, normalization, and evaluation semantics—should apply across discrete games, continuous controllers, forecasting models, autoregressive sequence models, and agents, even when the concrete recovery algorithm differs.
 
-**Research route:** build adapters in increasing difficulty and publish a capability matrix specifying which semantics are supported under black-box, probability/logit, rollout, and white-box access.
+**Evidence:** the checkpoint relates ordinary choices, pair queries, samples, numerical scores, observed consequences and internal access to the meanings each can support. [Capabilities and remaining scope](CHECKPOINT_H.md)
 
 ### PV-H7 — External value recovery can become a neural interpretability program
 
@@ -750,7 +750,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 ## Checkpoint H — General policy-to-value adjudication
 
-- [ ] Evaluate the original broad objective: what method family, rather than one monolithic algorithm, now transforms arbitrary policy interfaces into declared value forms? Publish the supported adapter/semantics matrix and prune unsupported universality language.
+- [x] Evaluate how far a common family of methods turns observations from the tested policy interfaces into scores with a declared meaning. Publish the supported adapter and score meanings and scope claims to their evidence.
+  - Completed 2026-12-03. Reviewed the sequence and tool studies against the game, control and forecasting evidence. The full-vocabulary replay quantified the probability excluded by the four-answer menus even when all pairwise replacement predictions matched. Updated the representation claim and left Task 100 unopened. [Decision and capabilities](CHECKPOINT_H.md) · [Replay](scripts/review_checkpoint_h.py)
 
 ---
 

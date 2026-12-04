@@ -6,21 +6,17 @@ For common definitions of histories, scores and whole-play utility, see the [not
 
 A **policy** `P` is the original rule for choosing an action or assigning probabilities to the available actions. A **score** is a number attached to an action or its consequences. A **decoder** turns scores into actions or action probabilities. The project asks how closely a score and decoder together can reproduce a policy's choices.
 
-> Given an arbitrary policy `P`, recover a value-like object together with a declared selection mechanism that approximately reproduces `P`.
-
-This raises an important design question: which selection mechanism should be expected to reproduce an arbitrary `P` most faithfully?
-
-The answer depends on the target claim.
+Given the actions, probabilities or consequences available from an original, which scores reproduce its observed decisions, and how closely do they predict a new decision? The answer depends on the observations and on what the score is meant to predict. [Checkpoint H by domain and type of access](../CHECKPOINT_H.md)
 
 - **Behavioral reconstruction** measures how closely the recovered choices match the original. For a policy that always makes one fixed choice, assign that choice the largest score and select it (`argmax`). For a policy that draws actions at random, recover the original move probabilities and sample from them.
 - **Von Neumann–Morgenstern (VNM) expected utility** assigns each possible complete outcome a numerical utility. An action's **lottery** is the set of possible outcomes and their probabilities. Choose an action with the greatest probability-weighted average utility.
 - A **rollout** is a simulated continuation under a specified policy. The average payoff from a position (its state value, `V`) or after a specified first action (its action value, `Q`) can be estimated from rollouts. The action with the greatest expected payoff can differ from the original choice.
 
-The project should therefore treat universal policy reconstruction and expected-utility factorization as two related but distinct research problems.
+The first problem asks how accurately the decoder copies the policy. The second asks how much of that behavior one utility over complete outcomes can explain across decisions.
 
 ---
 
-## 1. The universal reconstruction form
+## 1. The reconstruction contract
 
 Let
 
@@ -321,7 +317,7 @@ The clean theoretical spine is
 P  ->  S_P  ->  U.
 ```
 
-### Stage A: universal behavioral value form
+### Stage A: encode or fit observed behavior
 
 Recover a move score `S_P` such that
 
@@ -336,7 +332,7 @@ deterministic policy  -> argmax
 stochastic policy     -> normalized sampling.
 ```
 
-This stage establishes the broad policy-value representation claim.
+Encoding a known action or known probabilities supplies an exact reference on the stated menu. Fitting observations and predicting withheld histories requires separate evidence.
 
 ### Stage B: expected-utility factorization
 
@@ -407,7 +403,7 @@ To prevent overloaded uses of “value,” use the following distinctions:
 - **Utility factorization:** a representation of action scores as expectations of one utility over induced consequences.
 - **Mechanistic value:** an internal representation that causally mediates the source policy.
 
-The main universal claim concerns decoder value. Return value and utility factorization add semantics and explanatory content.
+The representation results specify a decoder, the information supplied and the supported action space. A return interpretation additionally depends on the environment, continuation rule and utility.
 
 ---
 
@@ -427,11 +423,11 @@ A deterministic expected-utility maximizer reproduces the source move when the s
 
 The project should therefore defend two nested theses:
 
-> **Behavioral representation thesis:** broad policy classes admit exact or arbitrarily accurate value-plus-decoder representations.
+> **Behavioral representation thesis:** a known favorite on a finite menu, known discrete probabilities, or a known command in a space with a distance separating distinct commands each has an exact score encoding under its stated decoder.
 
 > **Utility-factorization thesis:** some behaviorally faithful value representations also admit simple, stable, useful factorizations as expected utility over trajectories.
 
-The first thesis gives the universal policy-value bridge. The second determines when that bridge supports a substantive rational-agent or VNM-style interpretation.
+How far an encoding generalizes from partial observations, and how accurately a shared utility predicts new choices, are measurable questions for each original and interface. [Checkpoint H review](../CHECKPOINT_H.md)
 
 See also:
 
