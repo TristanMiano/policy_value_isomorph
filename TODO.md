@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Phase VIII Tasks 100–109, including 103a and 103b, are complete. Checkpoint I is next and has not started.** The two-game study traces how individual units and groups contribute to copying the original's move and scoring a game's continuation. [Hidden-unit findings](PHASE_VIII.md) · [Worked score equations](experiments/phase_viii/unit_atlas.md) · [Results from independent originals](experiments/phase_viii/results.md)
+**Checkpoint I is complete. Phase IX starts with Task 110, which has not started.** The two-game review compared the original and value networks on the same boards and measured the moves changed by altering their hidden units. [Checkpoint I decision](CHECKPOINT_I.md) · [Policy and value comparisons](experiments/phase_viii/checkpoint_i/results.md) · [Phase VIII research](PHASE_VIII.md)
 
 A completed detour tested learning a discounted whole-game value directly from a frozen original's moves in tic-tac-toe and Connect Four. It includes exact reward comparisons, held-out move agreement, external game outcomes and a control for who moves last. [Findings and reproduction](experiments/inverse_value/README.md)
 
@@ -819,8 +819,9 @@ The completed study compares networks trained to predict the original's chosen m
 
 ## Checkpoint I — Interpretability adjudication
 
-- [ ] Quantify how accurately recovered values predict behavior under changed conditions and how much altering the proposed internal mechanism changes decisions. Report both effects, their uncertainty and the tested conditions before updating the project title or subtitle.
-- [ ] Review Tasks 103a and 103b together. Identify which unit or group interpretations recur across architectures, how far they can be traced through contributing subnetworks, and at which layers the two networks share or change the computation that produces their moves. Include alternative explanations that still fit the measured effects.
+- [x] Quantify how accurately recovered values predict behavior under changed conditions and how much altering the proposed internal mechanism changes decisions. Report both effects, their uncertainty and the tested conditions before updating the project title or subtitle.
+- [x] Review Tasks 103a and 103b together. Identify which unit or group interpretations recur across architectures, how far they can be traced through contributing subnetworks, and at which layers the two networks share or change the computation that produces their moves. Include alternative explanations that still fit the measured effects.
+  - Completed 2026-12-03. Examined the final units of both original policies, including the actual Connect Four pattern detectors, and trained two- and eight-unit policy controls. Replayed policy and value interventions, changed choices and win predictions. The project title remains *Policy-to-Value Reconstruction Demo*. [Decision and evidence](CHECKPOINT_I.md) · [Worked equations and outcome controls](experiments/phase_viii/checkpoint_i/results.md)
 
 ---
 

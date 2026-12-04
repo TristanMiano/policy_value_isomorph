@@ -1,0 +1,37 @@
+# Reproducing the policy-layer review
+
+The [checkpoint review](../../../CHECKPOINT_I.md) interprets the [tables and equations](results.md). A hidden unit supplies one internal number. The original policy produces one score per legal next move. The value networks assign one score to a move arriving at the current board. The audit places both at the same distinct, continuing board and labels the next player and the previous player explicitly.
+
+## Boards, targets and training
+
+Use the Phase VIII [frozen originals, visit collections, paired partitions and fitted weights](../README.md). The tic-tac-toe original has two trained layers of 128 rectified units and nine output scores. Rectification sets negative input sums to zero. The Connect Four original uses 12 binary pattern matches per legal column and sums their learned weights. The actual detectors and their coding follow the [game implementation](../../../src/policy_value_isomorph/phase_v_rules.hpp). A change to one detector changes every legal move that activates that detector. The 84 slot measurements instead follow one column and one pattern group through its different possible detector identities.
+
+For each of two partitions per original, sample up to 1,700 candidate moves in each of the established Phase VIII interpretation populations, retain the first occurrence of each resulting board and omit terminal boards. Publish both lists of move identifiers. Every tic-tac-toe symmetry of a training board, or the reflection of a Connect Four training board, is excluded from the held interpretation panel. Original model training preceded this analysis. An optimal tic-tac-toe original had seen all reachable decision boards during its own training. Withholding here applies to selecting and estimating explanations. The arriving-move tag is available to the action-aware frequency network. The board-only frequency control removes it.
+
+The added narrow policies see two occupancy planes from the **next mover**'s perspective and a single turn indicator, then 64 rectified units, two or eight rectified final units, and a score per move. They minimize the negative natural log probability of the frozen original's demonstrated move among legal choices. Observed counts are deterministic on the fitting roots, so the normalized count target puts probability one on the demonstrated move. Each root has equal sampling probability. Use Adam with step size 0.003, 192 sampled roots per update, and validation loss to select among 120, 240 and 480 updates. Training and validation omit entire symmetry groups of held successor boards. Save every selected weight and bias. There are 256 compact confirmation policies and 64 separate pilot fits. [Training losses and actual copy rates](results.md) · [Original training and certification](../README.md)
+
+## Explanations, edits and uncertainty
+
+Fit each linear probe by squared error, with training-centered and training-scaled features and a ridge penalty of 0.01 times the number of training cases. The penalty shrinks the fitted weights. Next-choice prediction uses one target per move, with a one for the original's favorite and zeros for all other moves. Take the legal move with the largest predicted number. A raw-board predictor and an untrained layer supply references. For outcome targets, use both seats choosing uniformly. Tic-tac-toe sums all continuations exactly. Connect Four estimates three ending probabilities with 24 paths per resulting board. An additional check clips predictions to [0,1] and estimates held outcomes using a fresh 96-path sample. Draws enter the outcome labels. Probabilities for the next and previous mover are not assumed to sum to one.
+
+Individual units are assigned the label with the largest absolute training correlation. Preserve the signed withheld correlation for that label. For each concept separately, preserve the training-selected unit and its signed withheld correlation. A unit with no activity variation on the withheld panel gets its own category. For interventions, choose a different withheld donor board with the same seat and the closest number of pieces, sampling tied donors randomly. The legal menu stays fixed. The largest-influence policy unit maximizes training activity spread times the root-mean-square variation of its outgoing weights over legal action scores, centered within each menu. Replacing that unit's activity changes every legal action score by its outgoing weight times the displacement. The random reference averages replacements over every other unit. A second reference uses the identical displacement in another coordinate. These are interventions on the computation. The selected donor values are observed on legal boards, though the combined edited vector need not occur naturally.
+
+For the underlying Connect Four binary detectors, use each training-observed detector's contribution to legal score variance to rank detectors. Keep the number of withheld boards activating each, and the number changing choice when its weight is removed from *all* legal moves. The family-removal control replays the exact native summation order after zeroing a complete pattern group. Slot 9, numbered from zero, encodes seat, column and immediate win/block indicators together. The table of learned coefficients determines how much that information influences a particular original.
+
+Statistical comparisons average splits and initializations within each original. The 16 original means determine the reported sample standard deviations. A paired difference subtracts methods evaluated on the same boards and originals. Use Student intervals for tic-tac-toe and separate-variance intervals averaging the two equally weighted teaching families for Connect Four. Use Holm adjustment for the eight announced checkpoint contrasts. The narrow-width, intervention and changed-objective contrasts have a separate adjustment, as do the supplementary controls. The two-teacher removal comparison uses two independent groups of eight. The broader Phase VIII confirmation and its 12 primary contrasts remain separate. This review reuses its original cohort. [Prior design and pilot precision](DESIGN.md) · [Checkpoint estimates](confirm.json) · [Controls](controls.json)
+
+## Replay
+
+Use the existing Linux or WSL Phase V environment and set `OMP_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1`, and `MKL_NUM_THREADS=1`. The repository-root commands below rebuild the saved evidence. The final verification checks the actual board encodings, distinct symmetry groups, legal winning moves, probabilities, all compact policy readouts and the score differences on edited examples.
+
+```bash
+python scripts/checkpoint_i_policies.py pilot
+python scripts/review_checkpoint_i.py pilot
+python scripts/checkpoint_i_policies.py confirm
+python scripts/review_checkpoint_i.py confirm
+python scripts/checkpoint_i_controls.py
+python scripts/checkpoint_i_tables.py
+python scripts/verify_checkpoint_i.py
+```
+
+The per-game directories contain one compressed JSON record per original and partition, and both sets of compact-policy weights. In keys ending in `_0` or `_1` the suffix identifies the initialization. The saved original and value names match the method definitions in the source study. The first fit of each game includes the exact activity vectors, selected before-and-after moves, output weight differences, earlier contributors and scores needed to replay the worked equations. [Tic-tac-toe archive](tictactoe) · [Connect Four archive](connect4)
