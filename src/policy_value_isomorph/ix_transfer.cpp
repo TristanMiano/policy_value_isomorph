@@ -1,6 +1,7 @@
 // Batched conditional planning and complete-game evaluation for the Phase IX
 // extension.
 #include "ix_transfer_game.hpp"
+#include "ix_random_rewards.hpp"
 #include <pybind11/numpy.h>
 #include <pybind11/stl.h>
 #include <unordered_set>
@@ -129,18 +130,36 @@ struct Simulator : Game {
       p[16 + j] += sum[j];
     return p;
   }
-  Arr<float> labels(const std::vector<State> &states, int replies, int paths,
-                    U seed) const {
+  struct StandardRewards {
+    const Simulator &sim;
+    using Values = Pay;
+    using Cache = Simulator::Cache;
+    Pay terminal(State s, int seat, Cache &c) const { return c.result(sim, s, seat); }
+    Flow edge(State s, State child, unsigned menu, unsigned after, int seat) const {
+      return sim.transition(s, child, menu, after)[seat];
+    }
+    void prepend(Pay &v, const Flow &pay, unsigned) const {
+      for (int j = 0; j < 3; j++) v[16 + j] += pay[j];
+    }
+    Pay finish(State s, unsigned legal, int seat, U key, Cache &cache) const {
+      return sim.finish(s, legal, seat, key, cache);
+    }
+  };
+  template<class Reward>
+  Arr<float> planned(const std::vector<State> &states, int replies, int paths,
+                     U seed, const Reward &reward) const {
+    using Values = typename Reward::Values;
+    constexpr int count_jobs = std::tuple_size<Values>::value;
     if (replies < 1 || paths < 1)
       throw std::invalid_argument(
           "reply and continuation counts must be positive");
     int count = states.size();
-    Arr<float> dest({jobs, count, actions});
+    Arr<float> dest({count_jobs, count, actions});
     auto out = dest.mutable_unchecked<3>();
     std::fill_n(dest.mutable_data(), dest.size(), 0.f);
 #pragma omp parallel
     {
-      Cache cache;
+      typename Reward::Cache cache;
 #pragma omp for schedule(dynamic, 8)
       for (int i = 0; i < count; i++) {
         auto s = states[i];
@@ -150,58 +169,63 @@ struct Simulator : Game {
           int a = first(offered);
           auto child = step(s, a);
           unsigned opp = moves(child);
-          Flow firstpay = transition(s, child, menu, opp)[seat];
-          Pay sum{};
+          auto firstpay = reward.edge(s, child, menu, opp, seat);
+          Values sum{};
           for (int k = 0; k < replies; k++) {
             U key = scramble(seed ^ Hash{}(s) ^ scramble(3 + k));
-            Pay best{};
+            Values best{};
             if (!opp)
-              best = cache.result(*this, child, seat);
+              best = reward.terminal(child, seat, cache);
             else {
               auto next = step(child, pick(opp, key));
               unsigned offered2 = moves(next);
-              Flow replypay = transition(child, next, opp, offered2)[seat];
+              auto replypay = reward.edge(child, next, opp, offered2, seat);
               if (!offered2)
-                best = cache.result(*this, next, seat);
+                best = reward.terminal(next, seat, cache);
               else {
                 best.fill(-10.f);
                 for (unsigned z = offered2; z; z &= z - 1) {
                   int action = first(z);
                   auto leaf = step(next, action);
                   unsigned legal = moves(leaf);
-                  Flow base = transition(next, leaf, offered2, legal)[seat];
-                  Pay avg{};
+                  auto base = reward.edge(next, leaf, offered2, legal, seat);
+                  Values avg{};
                   if (!legal)
-                    avg = cache.result(*this, leaf, seat);
+                    avg = reward.terminal(leaf, seat, cache);
                   else {
                     for (int h = 0; h < paths; h++) {
-                      auto v = finish(leaf, legal, seat,
-                                      scramble(key + 1983 + h), cache);
-                      for (int j = 0; j < jobs; j++)
+                      auto v = reward.finish(leaf, legal, seat,
+                                             scramble(key + 1983 + h), cache);
+                      for (int j = 0; j < count_jobs; j++)
                         avg[j] += v[j];
                     }
                     for (auto &v : avg)
                       v /= paths;
                   }
-                  for (int j = 0; j < 3; j++)
-                    avg[16 + j] += base[j];
-                  for (int j = 0; j < jobs; j++)
+                  reward.prepend(avg, base, legal);
+                  for (int j = 0; j < count_jobs; j++)
                     best[j] = std::max(best[j], avg[j]);
                 }
               }
-              for (int j = 0; j < 3; j++)
-                best[16 + j] += replypay[j];
+              reward.prepend(best, replypay, offered2);
             }
-            for (int j = 0; j < jobs; j++)
+            for (int j = 0; j < count_jobs; j++)
               sum[j] += best[j];
           }
-          for (int j = 0; j < jobs; j++)
-            out(j, i, a) =
-                sum[j] / replies + (j >= 16 && j < 19 ? firstpay[j - 16] : 0.f);
+          for (auto &v : sum) v /= replies;
+          reward.prepend(sum, firstpay, opp);
+          for (int j = 0; j < count_jobs; j++) out(j, i, a) = sum[j];
         }
       }
     }
     return dest;
+  }
+  Arr<float> labels(const std::vector<State> &states, int replies, int paths, U seed) const {
+    return planned(states, replies, paths, seed, StandardRewards{*this});
+  }
+  Arr<float> random_labels(const std::vector<State> &states, int replies, int paths, U seed,
+                           const std::array<U, 31> &keys) const {
+    return planned(states, replies, paths, seed, RandomRewards{*this, keys});
   }
   py::tuple exact_parts(const std::vector<State> &states) const {
     int size = states.size();
@@ -305,12 +329,17 @@ struct Simulator : Game {
                   const std::vector<int> &target,
                   const std::vector<State> &roots,
                   const std::vector<int> &seats,
-                  const std::vector<U> &keys) const {
+                  const std::vector<U> &keys,
+                  const std::vector<U> &random_keys = {}) const {
     int models = target.size(), cases = roots.size();
     if (seats.size() != roots.size() || keys.size() != roots.size())
       throw std::invalid_argument("case lengths");
+    RandomRewards random{*this, {}};
+    if (!random_keys.empty() && random_keys.size() != random.keys.size())
+      throw std::invalid_argument("expected 31 random reward keys");
+    std::copy(random_keys.begin(), random_keys.end(), random.keys.begin());
     for (int job : target)
-      if (job < 0 || job >= jobs)
+      if (job < 0 || job >= (random_keys.empty() ? jobs : 32))
         throw std::invalid_argument("unknown scoring rule");
     for (int seat : seats)
       if (seat < 0 || seat > 1)
@@ -327,6 +356,8 @@ struct Simulator : Game {
           State s = roots[i];
           int seat = seats[i], length = 0;
           Flow sum{};
+          float running = 0, weight = 1;
+          const int j = target[p];
           unsigned offered = moves(s);
           while (offered) {
             int a = first(offered);
@@ -338,16 +369,22 @@ struct Simulator : Game {
               a = select_move(layers, p, s, offered);
             State c = step(s, a);
             unsigned after = moves(c);
-            if (target[p] >= 16 && target[p] < 19)
+            if (!random_keys.empty() && j >= 16 && after) {
+              running += weight * RandomRewards::intermediate_weight * random.prize(random.board_key(c, seat), j);
+              weight *= RandomRewards::discount;
+            } else if (random_keys.empty() && j >= 16 && j < 19)
               plus(sum, transition(s, c, offered, after)[seat]);
             s = c;
             offered = after;
             length++;
           }
-          Pay v = cache.result(*this, s, seat);
-          int j = target[p];
-          res(p, i, 0) = v[j] + (j >= 16 && j < 19 ? sum[j - 16] : 0.f);
           res(p, i, 1) = winner(s) * (1 - 2 * seat);
+          if (random_keys.empty()) {
+            Pay v = cache.result(*this, s, seat);
+            res(p, i, 0) = v[j] + (j >= 16 && j < 19 ? sum[j - 16] : 0.f);
+          } else {
+            res(p, i, 0) = j == 0 ? res(p, i, 1) : running + weight * random.prize(random.board_key(s, seat), j);
+          }
           res(p, i, 2) = length;
         }
     }
@@ -365,8 +402,11 @@ PYBIND11_MODULE(_ix_transfer, m) {
       .def("collect", &Simulator::collect)
       .def("inputs", &Simulator::inputs)
       .def("labels", &Simulator::labels)
+      .def("random_labels", &Simulator::random_labels)
       .def("exact_parts", &Simulator::exact_parts)
-      .def("play", &Simulator::play)
+      .def("play", &Simulator::play, py::arg("packed"), py::arg("target"),
+           py::arg("roots"), py::arg("seats"), py::arg("keys"),
+           py::arg("random_keys") = std::vector<U>{})
       .def("direct_choices", &Simulator::direct_choices)
       .def("initial", &Simulator::initial)
       .def("moves", &Simulator::moves)

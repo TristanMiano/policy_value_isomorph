@@ -61,13 +61,15 @@ def linear_reader(x, q, mask, train, test):
     )
 
 
-def source_models(x, q, mask, game, block, d):
+def source_models(x, q, mask, game, block, d, *, single_only=False):
     n, _, a = q.shape
     for tag, count, width in [
         ("single", n, a),
         ("shared_matched", 1, n * a),
         ("shared_all", 1, n * a),
     ]:
+        if single_only and tag != "single":
+            continue
         dest = d / (tag + ".npz")
         if dest.exists():
             continue
@@ -120,7 +122,9 @@ def source_models(x, q, mask, game, block, d):
         archive(dest, net)
     return {
         name: restore(d / (name + ".npz"))
-        for name in ("single", "shared_matched", "shared_all")
+        for name in (
+            ("single",) if single_only else ("single", "shared_matched", "shared_all")
+        )
     }
 
 

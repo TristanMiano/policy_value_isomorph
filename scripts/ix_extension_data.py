@@ -69,7 +69,12 @@ def native():
     folder = ROOT / "src/policy_value_isomorph"
     inputs = [
         folder / name
-        for name in ("ix_transfer.cpp", "ix_transfer_game.hpp", "phase_v_rules.hpp")
+        for name in (
+            "ix_transfer.cpp",
+            "ix_transfer_game.hpp",
+            "ix_random_rewards.hpp",
+            "phase_v_rules.hpp",
+        )
     ]
     digest = hashlib.sha256(
         b"".join(p.read_bytes() for p in inputs)

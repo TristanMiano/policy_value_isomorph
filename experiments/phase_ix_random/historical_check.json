@@ -1,0 +1,14 @@
+{
+  "tictactoe": {
+    "structured_rank": 1.0,
+    "largest_job_difference": 0.0
+  },
+  "connect4": {
+    "structured_rank": 4.0,
+    "largest_job_difference": 0.0
+  },
+  "reversi4": {
+    "structured_rank": 8.0,
+    "largest_job_difference": 0.0
+  }
+}
