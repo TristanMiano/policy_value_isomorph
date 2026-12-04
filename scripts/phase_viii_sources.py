@@ -1,4 +1,5 @@
 """Generate fresh frozen originals and independently collected, symmetry-split move counts."""
+
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -51,5 +52,7 @@ if __name__ == "__main__":
     parser.add_argument("count", type=int)
     args = parser.parse_args()
     with ProcessPoolExecutor(5) as pool:
-        for result in pool.map(generate, [(g,b) for b in range(args.first,args.first+args.count) for g in GAMES]):
+        for result in pool.map(
+            generate, [(g, b) for b in range(args.first, args.first + args.count) for g in GAMES]
+        ):
             print(*result, flush=True)

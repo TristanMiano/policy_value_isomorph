@@ -1,0 +1,22 @@
+{
+  "boards": 4520,
+  "optimal_moves": 4520,
+  "mean_payoff_forgone": 0.0,
+  "worst_payoff_forgone": 0,
+  "same_minimax_move": 3500,
+  "seed": 6426,
+  "passes": 90,
+  "priority": [
+    5,
+    0,
+    1,
+    6,
+    7,
+    8,
+    2,
+    3,
+    4
+  ],
+  "own_teacher_matches": 4520,
+  "loss_nats": 0.015038702636957169
+}

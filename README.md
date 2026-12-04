@@ -30,6 +30,8 @@ Checkpoint H records which questions each original can answer, from board moves 
 
 A two-game study trained networks to predict a discounted whole-game score directly from a frozen player's observed moves. They can choose a move without simulating future play. An exact tic-tac-toe calculation separates the choice of reward from errors in learning its value. A Connect Four control measures how much playing strength comes from knowing whose move ends the game. [Inverse reinforcement learning detour](experiments/inverse_value/README.md)
 
+In tic-tac-toe and Connect Four, we examined how the internal units of a network combine to score a move. Networks trained to copy the original had units sensitive to its favorite move. Networks trained to estimate a finished game's score carried information about the mover's winning chances. The study gives the actual weights, tests the proposed separate X and O interpretation, and changes earlier units to measure their contribution to play. [Phase VIII findings](PHASE_VIII.md) · [Equations and interpretations for individual units](experiments/phase_viii/unit_atlas.md)
+
 A worked tic-tac-toe board shows how two moves can both win yet imply different conclusions about what the player prefers. The evaluation contract specifies how to rank a reconstruction for copying choices, winning games or predicting choices after the available moves change. [Worked example](docs/hand_worked_atlas.md) · [Evaluation contract](docs/evaluation_contract.md) · [Claim ledger](CLAIM_LEDGER.md)
 
 ---

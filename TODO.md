@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Checkpoint H is complete. Phase VIII begins with Task 100, which has not started.** The review records which observations can support copying a decision, predicting a changed choice and estimating consequences across the tested domains. [Checkpoint H review](CHECKPOINT_H.md) · [Phase VII results](PHASE_VII.md)
+**Phase VIII Tasks 100–109, including 103a and 103b, are complete. Checkpoint I is next and has not started.** The two-game study traces how individual units and groups contribute to copying the original's move and scoring a game's continuation. [Hidden-unit findings](PHASE_VIII.md) · [Worked score equations](experiments/phase_viii/unit_atlas.md) · [Results from independent originals](experiments/phase_viii/results.md)
 
 A completed detour tested learning a discounted whole-game value directly from a frozen original's moves in tic-tac-toe and Connect Four. It includes exact reward comparisons, held-out move agreement, external game outcomes and a control for who moves last. [Findings and reproduction](experiments/inverse_value/README.md)
 
@@ -761,57 +761,59 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 # Phase VIII — Neural value semantics and mechanistic interpretability
 
-- [ ] **100. Freeze mechanistic interpretability hypotheses.**
+The completed study compares networks trained to predict the original's chosen move with networks trained to predict a complete game's discounted score. It measures how activities change scores and decisions and how the results vary across independently trained originals, board collections and network initializations. [Study design](experiments/phase_viii/DESIGN.md) · [Report](PHASE_VIII.md) · [Models and reproduction](experiments/phase_viii/README.md)
+
+- [x] **100. Freeze mechanistic interpretability hypotheses.**
   - Define external value prediction, internal decodability, causal mediation, gradient alignment, and changed-objective transfer as separate claims.
   - **Done when:** no probe accuracy result can be mislabeled causal.
 
-- [ ] **101. Probe policy internals for recovered value variables.**
+- [x] **101. Probe policy internals for recovered value variables.**
   - Predict aligned values, rankings, and gaps from hidden layers across states and actions.
   - **Done when:** train/test splits prevent trivial state or action leakage.
 
-- [ ] **102. Compare internal representations across independently trained policies and values.**
+- [x] **102. Compare internal representations across independently trained policies and values.**
   - Use CKA/related measures only alongside functional alignment and output behavior.
   - **Done when:** representation similarity is interpreted at its actual invariance level.
 
-- [ ] **103. Test causal interventions on candidate value features.**
+- [x] **103. Test causal interventions on candidate value features.**
   - Use activation patching, steering, ablation, or controlled latent edits and predict their effect on action values and choices.
   - **Done when:** predicted direction and size are recorded before intervention and observed changes are compared numerically with matched controls.
 
-- [ ] **103a. Module 1 — What do individual units and their contributing subnetworks value?**
+- [x] **103a. Module 1 — What do individual units and their contributing subnetworks value?**
   - Start with tic-tac-toe. A *hidden unit* produces one internal number for each board. The *readout* combines the last hidden layer into the board score used to choose a move. Train and freeze the original player first. Fit board-scoring networks to its observed move counts divided by visits to the board where the move was available. Keep game results out of this fitting target.
   - Test the proposed X and O interpretation against explicit alternatives. On each legal board, calculate X's and O's separate chances of winning under two rules for finishing the game. Under one, both seats use the frozen original player. Under the other, both choose uniformly among legal moves. Retain draws so that a lower chance of X winning can mean a higher chance of a draw or an O win. Compare how accurately individual units and groups predict each chance, the original player's move frequencies, and simpler features such as occupancy of a particular cell. Examine boards where these explanations predict different rankings. Record meanings suggested by inspecting training boards and test them on withheld boards.
   - Measure how the network *uses* each candidate. Replace its unit or group activity with activity from another legal board while holding the rest fixed. Predict and measure the resulting changes in the output score, the ordering of legal moves and the chosen move. Compare with changes of matched magnitude to randomly chosen units in the same layer. Measure the contribution of the proposed X and O signals separately for moves made by each seat. A final weighted sum has fixed weights, so trace any turn-dependent combination back to where it is computed.
   - Try final hidden layers of 1, 2, 8 and 32 units, and vary the number of hidden layers separately. Include networks trained through all layers and a control that keeps randomly initialized hidden weights fixed and fits only the readout. Keep inputs, counts and board splits paired. Report training loss, move agreement and the distribution of prediction errors and intervention effects across **all** units, by layer, architecture and independent fit.
   - For the recursive question, define a *subnetwork* by its inputs, included units and connections, and designated output. Begin with all paths feeding one candidate unit. Work backward layer by layer, repeating the prediction and replacement tests on its contributors. Include equally sized subnetworks chosen without looking at results and retain examples where contributors encode board features or cancel one another. Report the number examined out of each defined population, which meanings recur, and how the effects change with depth. A claim covering every subnetwork requires an argument over a specified class.
 
-- [ ] **103b. Module 2 — Where do the original player and its board-scoring network compute alike or differently?**
+- [x] **103b. Module 2 — Where do the original player and its board-scoring network compute alike or differently?**
   - Use the paired networks and candidate meanings from 103a, including those with small measured effects. A layer's *representation* is the list of its unit activities for each input board. Compare every pair of layers on **identical legal boards**, allowing different depths and widths. For the separate move comparison, give the original player the board before the move, score each legal successor with the board network, and choose the highest score using the recorded tie rule.
   - For each layer, measure the distance between the two activity lists for each pair of boards. Correlate those distances across networks to measure how similarly the layers group boards. Also fit a linear map from one layer's activities to the other's on training boards and measure its prediction error on withheld boards. Include controls using the board cells alone, untrained networks, and independently trained copies solving the same task. Check how the measures respond to reordering units while preserving the network's output.
   - Locate where the computations separate. At each depth measure how accurately the activities predict the seat-specific quantities from 103a and the original player's legal move ordering. Substitute the mapped activities from one network into the other, let the remaining layers run, and measure the change in score and move agreement relative to the unaltered recipient and matched control substitutions. Compare evidence for a shared computation up to the readout, an earlier change, or differences spread over several layers. Report the full layer-by-layer effects.
   - Explain cases of similar play with different internal activity. On the same boards, distinguish a change of internal coordinates recovered by the fitted map, different features that favor the same move, and different moves with the same best guaranteed game result. Use the interventions from 103a to test those explanations. Give board examples and denominators, the fraction of moves copied, and paired win, draw and loss rates against the same named opponents with seats equally weighted.
   - For both modules, reserve whole groups of rotated or reflected boards for evaluation before selecting units or fitting maps. Use pilot variation to plan fresh repetitions of original-player training, game collection, board splits and network initialization. Publish individual repetitions, their mean and spread, paired differences with 95% confidence intervals and numerical p-values adjusted across the planned comparisons. Separate exact results on a fixed set of boards from variation across trained networks. [Replication and statistical evidence](docs/evaluation_contract.md#replication-and-statistical-evidence)
 
-- [ ] **104. Test backpropagated marginal-value semantics.**
+- [x] **104. Test backpropagated marginal-value semantics.**
   - Compare `-dL/dh` or objective gradients with recovered local value differences and policy sensitivity.
   - **Done when:** the result distinguishes training-objective marginal value from deployment return or latent preference.
 
-- [ ] **105. Search for interpretable value directions or concepts.**
+- [x] **105. Search for interpretable value directions or concepts.**
   - Relate features to stable action/trajectory tradeoffs, not merely labels.
   - **Done when:** the report gives prediction errors for choices under changed conditions, with paired differences from the comparison methods on the same unseen examples.
 
-- [ ] **106. Test changed-decoder and changed-objective transfer.**
+- [x] **106. Test changed-decoder and changed-objective transfer.**
   - Compare errors in predicting choices from retained values and from direct policy labels when the rule for taking an action, sampling temperature, constraints, costs, or available moves change. Give the magnitude and direction of the difference on the same cases.
   - **Done when:** the experiment directly connects this repo to the value-first thesis.
 
-- [ ] **107. Compare value-based interpretability against standard baselines.**
+- [x] **107. Compare value-based interpretability against standard baselines.**
   - Include logits/probabilities, saliency, local linear surrogates, behavior cloning, and mechanistic probes not trained on value.
   - **Done when:** the report gives the size, direction and uncertainty of the differences between methods on the same interpretability tasks.
 
-- [ ] **108. Run one preregistered mechanistic confirmation experiment.**
+- [x] **108. Run one preregistered mechanistic confirmation experiment.**
   - Select the most promising policy class and hypothesis only after pilot work, then freeze the final protocol.
   - **Done when:** the confirmation reports measured effects, uncertainty and tested conditions for PV-H7.
 
-- [ ] **109. Write the neural value-semantics research report.**
+- [x] **109. Write the neural value-semantics research report.**
   - Separate behavioral representation, external interpretability, and internal mechanism throughout.
   - **Done when:** every proposed connection to an internal mechanism links to its measured effects, uncertainty and conditions, including estimates near zero.
 
