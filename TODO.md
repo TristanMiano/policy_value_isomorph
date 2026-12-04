@@ -732,7 +732,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Prefer a model small enough for reproducible local experiments; make `transformers` an optional dependency.
   - **Done when:** logits/probabilities, constrained candidates, and black-box-like modes can all be exercised.
 
-- [ ] **97. Add a tool-using agent adapter.**
+- [x] **97. Add a tool-using agent adapter.**
+  - Completed 2026-12-03. Enumerated all 48 history-call entries of a two-cell lookup task. The original sees only returned observations. The atlas records exact choice probabilities, tool costs and returns under two rules for finishing. [Calls and transitions](src/policy_value_isomorph/lookup_agent.py) · [Full atlas](experiments/phase_vii/agent_atlas.json)
   - Represent tool calls and structured arguments as actions, with explicit environment transition and outcome contracts.
   - **Done when:** one small agent task yields a value atlas over alternative calls and continuations.
 
