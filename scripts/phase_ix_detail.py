@@ -22,9 +22,6 @@ def details(d, out, cond):
     def loads(key):
         return d["rob_" + key]
 
-    def point(key):
-        return summary(loads(key))
-
     sections = [
         "# Transfer, exposure and source quality",
         "A reward pays a scalar prize on the last tic-tac-toe board. A source learns one prize. A target player learns a new prize using only the source’s frozen hidden activities. Return is the target prize earned in a complete game against an opponent choosing uniformly among legal moves. Raw payoff is in units from −1 to +1. Advantages and regrets below use percentage points of this two-unit span. For each table, mean ± SD gives the mean and sample standard deviation over the independent confirmation groups. Brackets give individual 95% intervals for paired differences under a Student t model. The main report defines each reward and control. [Reward definitions and study design](results.md#rewards-players-and-repeats)",

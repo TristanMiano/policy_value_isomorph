@@ -87,7 +87,7 @@ def main():
         )
         print("pilot replay", b, flush=True)
     result = dict(timing=metrics, variation=component, curve=np.array(curves).tolist())
-    (OUT / "pilot_record.json").write_text(json.dumps(result, indent=1))
+    (OUT / "pilot_record.json").write_text(json.dumps(result, indent=1, default=float))
     txt = [
         "# Development measurements",
         "The pilot used the complete 16-reward transfer table in five independent groups. A transfer advantage is the later player’s expected target prize minus the prize from raw board inputs, multiplied by 50 to express percentage points of the two-unit reward range. Both seats count equally against a uniform legal-move opponent. Rows below compare a source trained on winning with raw board cells, using the same small nonlinear target learner in both cases. The learning curve excludes winning as a target and weights each represented family equally. Each entry gives the mean ± sample standard deviation across the five groups, which are separate from confirmation.",

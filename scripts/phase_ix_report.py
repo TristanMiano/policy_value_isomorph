@@ -110,14 +110,27 @@ def primary_and_chain(data, out):
         for key, x in groups.items()
     }
     lineage = []
+    ratios = {}
     for j, s in enumerate(chain):
         if j == idx:
             continue
         first = diff(direct, idx, j).mean(1)
         third = diff(after, idx, j).mean(1)
+        first_interval = estimate(first)
+        ratios[s] = dict(
+            mean=float(third.mean() / first.mean()),
+            ci=(
+                np.quantile(
+                    third[boot].mean(1) / first[boot].mean(1), [0.025, 0.975]
+                ).tolist()
+                if first_interval["lo"] * first_interval["hi"] > 0
+                else None
+            ),
+        )
         for key, v in (("second", first), ("third", third), ("change", third - first)):
             lineage.append(dict(reference=s, generation=key, **estimate(v)))
     holm(lineage)
+    info["lineage_ratio"] = ratios
     export(out / "winning_lineage.tsv", lineage)
     info["winning_lineage"] = {
         s: {v["generation"]: v for v in lineage if v["reference"] == s}
@@ -128,6 +141,16 @@ def primary_and_chain(data, out):
         s: estimate(50 * (after[:, j, 16:] - direct[:, j, 16:]).mean(1))
         for j, s in enumerate(chain)
     }
+    controls = []
+    for s in ("untrained", "reconstruct", "shared", "shared_matched", "shared_equal"):
+        j = data["teachers"].index(s)
+        controls.append(
+            dict(
+                reference=s, **estimate(50 * (ret[:, 0, 16:] - ret[:, j, 16:]).mean(1))
+            )
+        )
+    holm(controls)
+    info["winning_controls"] = {v["reference"]: v for v in controls}
     (out / "inference.json").write_text(json.dumps(info, indent=2, allow_nan=False))
     return info
 

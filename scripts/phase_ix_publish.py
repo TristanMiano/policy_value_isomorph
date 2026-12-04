@@ -355,5 +355,35 @@ def publish(d, info, br, out):
             ],
         ),
     ]
+    i = next(i for i, p in enumerate(text) if p.startswith("![Transfer"))
+    first_pair = next(
+        v
+        for v in read(out / "teacher_pairs.tsv")
+        if v["panel"] == "fresh common"
+        and {v["teacher"], v["reference"]} == set(order[:2])
+    )
+    text.insert(
+        i,
+        "The two leading fresh teachers were selected from the same results. Their two-sided comparison gives p = "
+        + f"{float(first_pair['p']):.3g}"
+        + " and Holm-adjusted p = "
+        + f"{float(first_pair['p_holm']):.3g}"
+        + " across the 240 fixed and fresh teacher pairs. The family-specific rankings are descriptive, with individual paired intervals.",
+    )
+    i += 1
+    text.insert(
+        i,
+        tab(
+            [
+                "What was supplied to the target player",
+                "Winning teacher minus this control",
+                "Holm p for five contrasts",
+            ],
+            [
+                (LABEL[key], fmt(v), ps(v))
+                for key, v in info["winning_controls"].items()
+            ],
+        ),
+    )
     (out / "results.md").write_text("\n\n".join(text) + "\n", encoding="utf8")
     details(d, out, cond)

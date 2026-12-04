@@ -1,6 +1,8 @@
 """Average dependent fits inside their independent block, preserving all original result files."""
 
 import json
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 import numpy as np
 from phase_ix_game import OUT, NAMES
 from phase_ix_fit import folder
@@ -109,7 +111,16 @@ def collect(ids, dest):
     for b in ids:
         file = dest / f"block_{b}.npz"
         if not file.exists():
-            np.savez_compressed(file, **block_record(b))
+            record = block_record(b)
+            with NamedTemporaryFile(dir=dest, suffix=".npz", delete=False) as stream:
+                temp = Path(stream.name)
+                try:
+                    np.savez_compressed(stream, **record)
+                except BaseException:
+                    stream.close()
+                    temp.unlink(missing_ok=True)
+                    raise
+            temp.replace(file)
 
 
 if __name__ == "__main__":
