@@ -676,7 +676,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Select a simple simulator only if Tasks 84–86 show stable value recovery and the added dependency buys a genuinely new test.
   - **Done when:** either complete the scoped case study or document a justified rejection/defer decision.
 
-- [ ] **88. Define a time-series model as a policy over predictions or interventions.**
+- [x] **88. Define a time-series model as a policy over predictions or interventions.**
+  - Completed 2026-12-03. Defined two-history forecasting with fixed and random sources, explicit restricted-menu replies, a passive transition and a loss for every candidate on the same realized future. The exact expected loss also follows from the known synthetic process. [Forecast contract](experiments/phase_vi/PROTOCOL.md) · [Tape and original](src/policy_value_isomorph/forecast_policy.py) · [Counterfactual fixture](tests/test_forecast_policy.py)
   - Make context/history, output candidates, transition/evaluation semantics, and task loss explicit.
   - **Done when:** the mapping is not merely metaphorical and supports counterfactual candidate scoring.
 
