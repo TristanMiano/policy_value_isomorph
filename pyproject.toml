@@ -18,6 +18,8 @@ policy-value-cli = "policy_value_isomorph.cli:main"
 phase-iv = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
 phase-v = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
 phase-vi = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+phase-vii = ["numpy>=1.24", "scipy>=1.10"]
+language-model = ["transformers>=4.46,<5", "safetensors>=0.4"]
 neural-control = ["numpy>=1.24"]
 muon = ["torch>=2.9"]
 dev = [

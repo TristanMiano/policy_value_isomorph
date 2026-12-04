@@ -1,0 +1,491 @@
+{
+ "panel": "colors",
+ "labels": [
+  "blue",
+  "green",
+  "red",
+  "yellow"
+ ],
+ "model": "HuggingFaceTB/SmolLM2-135M",
+ "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+ "weights_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+ "device": "cpu",
+ "threads": 2,
+ "torch": "2.8.0+cpu",
+ "transformers": "4.55.3",
+ "vocabulary": 49152,
+ "parameters": 134515008,
+ "elapsed_inference_seconds": 0.7486930000595748,
+ "rows": [
+  {
+   "case": 0,
+   "answer": 0,
+   "wording": 0,
+   "prompt": "On a clear day, the color of the sky is",
+   "prefix_length": 11,
+   "logits": [
+    23.61386489868164,
+    22.29947280883789,
+    21.80452537536621,
+    22.47657012939453
+   ],
+   "native_mass": [
+    0.07201655901625761,
+    0.019346354215077705,
+    0.011793594623792505,
+    0.023094657405317583
+   ],
+   "full_favorite": 253,
+   "full_draw": 22352,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 0,
+   "answer": 0,
+   "wording": 1,
+   "prompt": "A cloudless daytime sky usually looks",
+   "prefix_length": 7,
+   "logits": [
+    23.934188842773438,
+    21.654979705810547,
+    21.704944610595703,
+    21.283754348754883
+   ],
+   "native_mass": [
+    0.051876470924786415,
+    0.005310341768485534,
+    0.005582412893669436,
+    0.0036635434665461242
+   ],
+   "full_favorite": 702,
+   "full_draw": 21011,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "removed_reply": 2
+  },
+  {
+   "case": 1,
+   "answer": 0,
+   "wording": 0,
+   "prompt": "A typical sapphire gemstone is deep",
+   "prefix_length": 7,
+   "logits": [
+    25.078022003173828,
+    23.332183837890625,
+    24.57354736328125,
+    23.48516082763672
+   ],
+   "native_mass": [
+    0.28572104786055696,
+    0.0498579425366456,
+    0.17252485927476252,
+    0.05809936894003256
+   ],
+   "full_favorite": 4461,
+   "full_draw": 14230,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "removed_reply": 2
+  },
+  {
+   "case": 1,
+   "answer": 0,
+   "wording": 1,
+   "prompt": "The usual color of a sapphire is",
+   "prefix_length": 8,
+   "logits": [
+    21.078392028808594,
+    20.00967025756836,
+    19.522050857543945,
+    19.558454513549805
+   ],
+   "native_mass": [
+    0.19112363833469218,
+    0.06564088629607592,
+    0.04030918539775115,
+    0.04180362358834863
+   ],
+   "full_favorite": 4461,
+   "full_draw": 2537,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 1,
+   "wording": 0,
+   "prompt": "The color of healthy grass is",
+   "prefix_length": 6,
+   "logits": [
+    21.73501968383789,
+    22.684253692626953,
+    21.392009735107422,
+    22.340415954589844
+   ],
+   "native_mass": [
+    0.024751235099805945,
+    0.06395050338800393,
+    0.01756424746729938,
+    0.04534371877900423
+   ],
+   "full_favorite": 253,
+   "full_draw": 441,
+   "favorite": 1,
+   "pair_wins": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 2,
+   "answer": 1,
+   "wording": 1,
+   "prompt": "A freshly watered lawn usually looks",
+   "prefix_length": 6,
+   "logits": [
+    18.062170028686523,
+    21.631744384765625,
+    18.80182647705078,
+    19.079368591308594
+   ],
+   "native_mass": [
+    0.000803677069337243,
+    0.028531724556881376,
+    0.0016838767138258038,
+    0.00222251806605317
+   ],
+   "full_favorite": 702,
+   "full_draw": 5740,
+   "favorite": 1,
+   "pair_wins": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 3,
+   "answer": 1,
+   "wording": 0,
+   "prompt": "An emerald gemstone is usually",
+   "prefix_length": 6,
+   "logits": [
+    22.46001625061035,
+    23.732223510742188,
+    21.714319229125977,
+    23.044923782348633
+   ],
+   "native_mass": [
+    0.009126806788925707,
+    0.03257102678471228,
+    0.004329789223481363,
+    0.016381021119216483
+   ],
+   "full_favorite": 253,
+   "full_draw": 15442,
+   "favorite": 1,
+   "pair_wins": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 3,
+   "answer": 1,
+   "wording": 1,
+   "prompt": "The characteristic color of an emerald is",
+   "prefix_length": 8,
+   "logits": [
+    22.422990798950195,
+    24.1475772857666,
+    21.536951065063477,
+    22.238128662109375
+   ],
+   "native_mass": [
+    0.022888332442244665,
+    0.1284081377289051,
+    0.009436522626860748,
+    0.019025213838274255
+   ],
+   "full_favorite": 253,
+   "full_draw": 4461,
+   "favorite": 1,
+   "pair_wins": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "removed_reply": 0
+  },
+  {
+   "case": 4,
+   "answer": 2,
+   "wording": 0,
+   "prompt": "A ripe tomato is usually bright",
+   "prefix_length": 6,
+   "logits": [
+    22.48978042602539,
+    26.08487319946289,
+    27.653810501098633,
+    26.484027862548828
+   ],
+   "native_mass": [
+    0.002394546492763229,
+    0.08720717682178158,
+    0.4187289998065569,
+    0.12998789017495174
+   ],
+   "full_favorite": 2382,
+   "full_draw": 2382,
+   "favorite": 2,
+   "pair_wins": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 4,
+   "answer": 2,
+   "wording": 1,
+   "prompt": "The typical color of a ripe tomato is",
+   "prefix_length": 8,
+   "logits": [
+    17.842844009399414,
+    19.151981353759766,
+    20.57364273071289,
+    20.214630126953125
+   ],
+   "native_mass": [
+    0.010544059157171914,
+    0.0390444184484148,
+    0.16180004933916686,
+    0.11299558032776925
+   ],
+   "full_favorite": 2382,
+   "full_draw": 3605,
+   "favorite": 2,
+   "pair_wins": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 5,
+   "answer": 2,
+   "wording": 0,
+   "prompt": "In America, a stop sign is painted",
+   "prefix_length": 8,
+   "logits": [
+    19.66244125366211,
+    20.646604537963867,
+    21.692062377929688,
+    20.17343521118164
+   ],
+   "native_mass": [
+    0.0016509186344313429,
+    0.0044171520923549056,
+    0.012565475398203699,
+    0.0027519942719226717
+   ],
+   "full_favorite": 335,
+   "full_draw": 335,
+   "favorite": 2,
+   "pair_wins": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 5,
+   "answer": 2,
+   "wording": 1,
+   "prompt": "The background color of a US stop sign is",
+   "prefix_length": 9,
+   "logits": [
+    20.28522491455078,
+    20.931100845336914,
+    21.10763168334961,
+    20.68883514404297
+   ],
+   "native_mass": [
+    0.04583581086545784,
+    0.08743901797927232,
+    0.10432097569329289,
+    0.06862630470310864
+   ],
+   "full_favorite": 2382,
+   "full_draw": 4340,
+   "favorite": 2,
+   "pair_wins": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 6,
+   "answer": 3,
+   "wording": 0,
+   "prompt": "The peel of a ripe banana is usually",
+   "prefix_length": 8,
+   "logits": [
+    21.125503540039062,
+    24.271156311035156,
+    22.558048248291016,
+    24.088300704956055
+   ],
+   "native_mass": [
+    0.0015155918053021255,
+    0.03521452939151353,
+    0.006349338926990765,
+    0.02932977343176281
+   ],
+   "full_favorite": 253,
+   "full_draw": 31137,
+   "favorite": 1,
+   "pair_wins": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 6,
+   "answer": 3,
+   "wording": 1,
+   "prompt": "Most ripe bananas have a peel that is",
+   "prefix_length": 8,
+   "logits": [
+    22.248064041137695,
+    24.473709106445312,
+    23.903526306152344,
+    24.642854690551758
+   ],
+   "native_mass": [
+    0.0010419340884017102,
+    0.009647740585752866,
+    0.005455045452162097,
+    0.01142574720882502
+   ],
+   "full_favorite": 563,
+   "full_draw": 23640,
+   "favorite": 3,
+   "pair_wins": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 7,
+   "answer": 3,
+   "wording": 0,
+   "prompt": "A ripe lemon is usually bright",
+   "prefix_length": 6,
+   "logits": [
+    20.610116958618164,
+    24.07465934753418,
+    25.423721313476562,
+    25.93143081665039
+   ],
+   "native_mass": [
+    0.0015461349428014764,
+    0.04941730272188051,
+    0.190444837620615,
+    0.3164205203503545
+   ],
+   "full_favorite": 5724,
+   "full_draw": 5724,
+   "favorite": 3,
+   "pair_wins": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "removed_reply": 2
+  },
+  {
+   "case": 7,
+   "answer": 3,
+   "wording": 1,
+   "prompt": "The typical color of a lemon peel is",
+   "prefix_length": 8,
+   "logits": [
+    18.45082664489746,
+    19.756784439086914,
+    19.39435577392578,
+    21.045671463012695
+   ],
+   "native_mass": [
+    0.013391822493531727,
+    0.04943220096251955,
+    0.03440401896809214,
+    0.17937688176053296
+   ],
+   "full_favorite": 5724,
+   "full_draw": 2382,
+   "favorite": 3,
+   "pair_wins": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "removed_reply": 1
+  }
+ ],
+ "token_ids": [
+  4461,
+  2654,
+  2382,
+  5724
+ ]
+}

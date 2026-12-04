@@ -24,6 +24,10 @@ The continuous-control and forecasting experiments compare scores learned from o
 
 The portability review traces which questions can be asked of each original model. Its replay checks the fixed controller's response when only certain motor commands are available. [Checkpoint G findings and interface decision](CHECKPOINT_G.md)
 
+The sequence experiments ask what can be learned when a model reveals only its favorite. Asking which of two answers it prefers predicted its replacement choice on all 48 prompts of a fixed language-model study. An exactly enumerable example shows how two generators can agree on every such choice and still produce different output frequencies. A tool-using agent illustrates how a score for the consequence of a call depends on the information it reveals and how the agent acts afterward. [Phase VII findings](PHASE_VII.md) · [Experiments and reproduction](experiments/phase_vii/README.md)
+
+Checkpoint H records which questions each original can answer, from board moves and motor commands to text and tool calls. Restricting a text model to four answers can preserve its ordering while excluding most of the probability it assigns to the vocabulary. [Capabilities by domain and full-vocabulary replay](CHECKPOINT_H.md)
+
 A worked tic-tac-toe board shows how two moves can both win yet imply different conclusions about what the player prefers. The evaluation contract specifies how to rank a reconstruction for copying choices, winning games or predicting choices after the available moves change. [Worked example](docs/hand_worked_atlas.md) · [Evaluation contract](docs/evaluation_contract.md) · [Claim ledger](CLAIM_LEDGER.md)
 
 ---
@@ -194,15 +198,13 @@ Put differently:
 - On a **too-small** state representation, `V` may blur distinctions that `Q` preserves.
 - On a **rich enough** state representation, those distinctions can often be moved back into `V`.
 
-For tic-tac-toe, the simple board state is already rich enough. For larger games, it may not be.
+In tic-tac-toe the board and side to move determine the legal moves and game outcomes under fixed future players. A score attached only to the resulting board reproduces a particular player's choices when the rankings required by all its parent boards are compatible. [Exact condition and tic-tac-toe construction](CHECKPOINT_C.md)
 
 ---
 
 ## Project thesis for this repo
 
-The broad thesis is:
-
-> Given a sufficiently well-defined policy `P`, a value-like action or continuation score plus an appropriate declared decoder can reproduce its behavior exactly or approximately.
+For a finite set of options, scoring the known favorite highest reproduces a fixed choice. Logarithms of known choice probabilities reproduce a random choice when exponentiated, normalized and sampled. With access only to observed decisions, the accuracy of fitted scores on new histories and menus is an empirical question. [Supported constructions and their limits](CHECKPOINT_H.md)
 
 The stronger empirical thesis is:
 

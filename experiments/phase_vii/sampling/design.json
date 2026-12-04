@@ -1,0 +1,62 @@
+{
+ "pilot_blocks": 8,
+ "confirmation_blocks": 16,
+ "contrasts": [
+  {
+   "method": "pairs_0.5",
+   "reference": "pairs_1",
+   "endpoint": "task_points",
+   "target_half_width": 0.025,
+   "pilot_sd": 0.019940609953190736,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.010625601005726027,
+   "power": [
+    {
+     "effect": 0.025,
+     "probability": 0.9900963413346623
+    },
+    {
+     "effect": 0.05,
+     "probability": 0.9999999999962212
+    }
+   ]
+  },
+  {
+   "method": "pairs_1",
+   "reference": "draws_1",
+   "endpoint": "sequence_tv",
+   "target_half_width": 0.025,
+   "pilot_sd": 0.023091968079151096,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.01230484121709425,
+   "power": [
+    {
+     "effect": 0.025,
+     "probability": 0.9564953558422077
+    },
+    {
+     "effect": 0.05,
+     "probability": 0.9999999898743612
+    }
+   ]
+  }
+ ],
+ "confirmation_seeds": [
+  7200000,
+  7201000,
+  7202000,
+  7203000,
+  7204000,
+  7205000,
+  7206000,
+  7207000,
+  7208000,
+  7209000,
+  7210000,
+  7211000,
+  7212000,
+  7213000,
+  7214000,
+  7215000
+ ]
+}

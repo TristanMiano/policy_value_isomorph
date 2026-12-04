@@ -1,0 +1,2026 @@
+[
+ {
+  "seed": 7100000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7100100,
+    "init_seed": 7100102,
+    "test": [
+     9,
+     7,
+     12,
+     5
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.0340828797111069,
+      "sequence_tv": 0.24473103352713504,
+      "task_points": 0.20997774678439024,
+      "removal_task_points": 0.0394787952017878,
+      "removed_root_tv": 0.16019127733020627,
+      "wording_points_change": -0.07997478155949285
+     },
+     "pairs_1": {
+      "training_mse": 0.0340828797111069,
+      "sequence_tv": 0.10690460784333236,
+      "task_points": 0.1325135088377601,
+      "removal_task_points": 0.02318889617860069,
+      "removed_root_tv": 0.08891485484105077,
+      "wording_points_change": -0.03102316247467456
+     },
+     "pairs_2": {
+      "training_mse": 0.0340828797111069,
+      "sequence_tv": 0.13129817609010908,
+      "task_points": 0.09483945837054428,
+      "removal_task_points": 0.01613297081143653,
+      "removed_root_tv": 0.0966473774166316,
+      "wording_points_change": -0.012253213242852116
+     },
+     "draws_0.5": {
+      "training_mse": 0.09712000994234923,
+      "sequence_tv": 0.2313674966254828,
+      "task_points": 0.19445869913755653,
+      "removal_task_points": 0.013352806313382546,
+      "removed_root_tv": 0.17169521491084494,
+      "wording_points_change": -0.12280551638152931
+     },
+     "draws_1": {
+      "training_mse": 0.09712000994234923,
+      "sequence_tv": 0.10062070685315973,
+      "task_points": 0.12656058820403915,
+      "removal_task_points": 0.0121047750191008,
+      "removed_root_tv": 0.08362194677676149,
+      "wording_points_change": -0.0491345591054447
+     },
+     "draws_2": {
+      "training_mse": 0.09712000994234923,
+      "sequence_tv": 0.1262179983510089,
+      "task_points": 0.0925251083101492,
+      "removal_task_points": 0.01130357667387003,
+      "removed_root_tv": 0.07033785922400779,
+      "wording_points_change": -0.01911601731581424
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7100100,
+    "init_seed": 7100103,
+    "test": [
+     9,
+     7,
+     12,
+     5
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.0365089023313004,
+      "sequence_tv": 0.23805805135737595,
+      "task_points": 0.21489426970669828,
+      "removal_task_points": 0.033705786389239725,
+      "removed_root_tv": 0.13338701660611824,
+      "wording_points_change": -0.11178449056288146
+     },
+     "pairs_1": {
+      "training_mse": 0.0365089023313004,
+      "sequence_tv": 0.10102584371537363,
+      "task_points": 0.1349465216994192,
+      "removal_task_points": 0.021125814609646555,
+      "removed_root_tv": 0.06095256719814275,
+      "wording_points_change": -0.0463487018446951
+     },
+     "pairs_2": {
+      "training_mse": 0.0365089023313004,
+      "sequence_tv": 0.13314761479958256,
+      "task_points": 0.09525339972161118,
+      "removal_task_points": 0.015291615094376146,
+      "removed_root_tv": 0.09361461156013992,
+      "wording_points_change": -0.017920624112456422
+     },
+     "draws_0.5": {
+      "training_mse": 0.08523747572253258,
+      "sequence_tv": 0.24530308424373065,
+      "task_points": 0.2069792869424944,
+      "removal_task_points": 0.013282151468324377,
+      "removed_root_tv": 0.17343563479226598,
+      "wording_points_change": -0.09605636961917824
+     },
+     "draws_1": {
+      "training_mse": 0.08523747572253258,
+      "sequence_tv": 0.1187323317746668,
+      "task_points": 0.134322983072202,
+      "removal_task_points": 0.012284967820810294,
+      "removed_root_tv": 0.0882498045713576,
+      "wording_points_change": -0.033756293066607115
+     },
+     "draws_2": {
+      "training_mse": 0.08523747572253258,
+      "sequence_tv": 0.13208281525391902,
+      "task_points": 0.09695934714596098,
+      "removal_task_points": 0.011434146409584752,
+      "removed_root_tv": 0.07172528983296277,
+      "wording_points_change": -0.012181732813819013
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7100110,
+    "init_seed": 7100112,
+    "test": [
+     14,
+     9,
+     4,
+     6
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.03997708190930641,
+      "sequence_tv": 0.21330331808435282,
+      "task_points": 0.15136247243405807,
+      "removal_task_points": 0.020789479836974458,
+      "removed_root_tv": 0.0961663395415969,
+      "wording_points_change": -0.0209441958478955
+     },
+     "pairs_1": {
+      "training_mse": 0.03997708190930641,
+      "sequence_tv": 0.10579129978320695,
+      "task_points": 0.11122164783629349,
+      "removal_task_points": 0.015433843821633698,
+      "removed_root_tv": 0.061257751234143724,
+      "wording_points_change": -0.010689325239495874
+     },
+     "pairs_2": {
+      "training_mse": 0.03997708190930641,
+      "sequence_tv": 0.1534782623414848,
+      "task_points": 0.08685189059163681,
+      "removal_task_points": 0.012847758801907827,
+      "removed_root_tv": 0.10198613535133921,
+      "wording_points_change": -0.004741437346440454
+     },
+     "draws_0.5": {
+      "training_mse": 0.09314322323687091,
+      "sequence_tv": 0.23587783827456926,
+      "task_points": 0.15047742293817498,
+      "removal_task_points": 0.010589395680083059,
+      "removed_root_tv": 0.12197778705070912,
+      "wording_points_change": -0.04547998297371572
+     },
+     "draws_1": {
+      "training_mse": 0.09314322323687091,
+      "sequence_tv": 0.12296704645964124,
+      "task_points": 0.1082448120086486,
+      "removal_task_points": 0.010715353019782532,
+      "removed_root_tv": 0.0791611892286537,
+      "wording_points_change": -0.016943330017117852
+     },
+     "draws_2": {
+      "training_mse": 0.09314322323687091,
+      "sequence_tv": 0.15148083348165425,
+      "task_points": 0.08491597101044421,
+      "removal_task_points": 0.010618455988771515,
+      "removed_root_tv": 0.10802842097638785,
+      "wording_points_change": -0.006842484654418796
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7100110,
+    "init_seed": 7100113,
+    "test": [
+     14,
+     9,
+     4,
+     6
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.041997424497844965,
+      "sequence_tv": 0.19879812834572794,
+      "task_points": 0.1268993830756346,
+      "removal_task_points": 0.010573447241885851,
+      "removed_root_tv": 0.12260088056381686,
+      "wording_points_change": -0.03206161890253223
+     },
+     "pairs_1": {
+      "training_mse": 0.041997424497844965,
+      "sequence_tv": 0.11270535775042254,
+      "task_points": 0.0985198975266135,
+      "removal_task_points": 0.011121649355567385,
+      "removed_root_tv": 0.07300549168506129,
+      "wording_points_change": -0.014208158999190836
+     },
+     "pairs_2": {
+      "training_mse": 0.041997424497844965,
+      "sequence_tv": 0.1553858589114207,
+      "task_points": 0.08073170003265948,
+      "removal_task_points": 0.010936153675509057,
+      "removed_root_tv": 0.09573164912426953,
+      "wording_points_change": -0.005974312375402791
+     },
+     "draws_0.5": {
+      "training_mse": 0.09762918589428791,
+      "sequence_tv": 0.25504229196990447,
+      "task_points": 0.15105893445639668,
+      "removal_task_points": 0.010504785765194787,
+      "removed_root_tv": 0.15188152303573837,
+      "wording_points_change": -0.05056474198959557
+     },
+     "draws_1": {
+      "training_mse": 0.09762918589428791,
+      "sequence_tv": 0.12275582595749807,
+      "task_points": 0.10966895391824871,
+      "removal_task_points": 0.011119009872403432,
+      "removed_root_tv": 0.07994230991254994,
+      "wording_points_change": -0.02500656457176916
+     },
+     "draws_2": {
+      "training_mse": 0.09762918589428791,
+      "sequence_tv": 0.1562027467357336,
+      "task_points": 0.08583181430030265,
+      "removal_task_points": 0.010948063147713967,
+      "removed_root_tv": 0.09739212133547173,
+      "wording_points_change": -0.011947350320081287
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7101000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7101100,
+    "init_seed": 7101102,
+    "test": [
+     9,
+     5,
+     1,
+     10
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.01950851504107394,
+      "sequence_tv": 0.17725776323778092,
+      "task_points": 0.12975018121750442,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.11663277631654975,
+      "wording_points_change": 0.020254093994595334
+     },
+     "pairs_1": {
+      "training_mse": 0.01950851504107394,
+      "sequence_tv": 0.12622559736921612,
+      "task_points": 0.10070517047011865,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.07127273464394968,
+      "wording_points_change": 0.00752363122579023
+     },
+     "pairs_2": {
+      "training_mse": 0.01950851504107394,
+      "sequence_tv": 0.17578621401649136,
+      "task_points": 0.08213054706064707,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.12239593337086335,
+      "wording_points_change": 0.003065320565470396
+     },
+     "draws_0.5": {
+      "training_mse": 0.1105134069960567,
+      "sequence_tv": 0.24272365585873548,
+      "task_points": 0.2181213576572116,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.16784168550879414,
+      "wording_points_change": 0.03063176854160784
+     },
+     "draws_1": {
+      "training_mse": 0.1105134069960567,
+      "sequence_tv": 0.1324806289454395,
+      "task_points": 0.13980092883654544,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.09251984539872576,
+      "wording_points_change": 0.006123978942254013
+     },
+     "draws_2": {
+      "training_mse": 0.1105134069960567,
+      "sequence_tv": 0.1625467412331908,
+      "task_points": 0.09932071396540079,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.11080190428661224,
+      "wording_points_change": 0.0006521540055557211
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7101100,
+    "init_seed": 7101103,
+    "test": [
+     9,
+     5,
+     1,
+     10
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.019085283542513005,
+      "sequence_tv": 0.18983473522345423,
+      "task_points": 0.1429402294936358,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.1538509480162844,
+      "wording_points_change": -0.0002066987127015106
+     },
+     "pairs_1": {
+      "training_mse": 0.019085283542513005,
+      "sequence_tv": 0.11681030746660476,
+      "task_points": 0.1077831195853827,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.0770543648747985,
+      "wording_points_change": -0.0007049255449741096
+     },
+     "pairs_2": {
+      "training_mse": 0.019085283542513005,
+      "sequence_tv": 0.17010342564597714,
+      "task_points": 0.08559947381108049,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.11879850171133675,
+      "wording_points_change": -0.0004106480355442546
+     },
+     "draws_0.5": {
+      "training_mse": 0.10880866322257045,
+      "sequence_tv": 0.23950175514259042,
+      "task_points": 0.19108531923907773,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.1735004845758763,
+      "wording_points_change": 0.0142144336759494
+     },
+     "draws_1": {
+      "training_mse": 0.10880866322257045,
+      "sequence_tv": 0.15301167768968676,
+      "task_points": 0.12597332122360963,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.08264496434550143,
+      "wording_points_change": 0.0005912435229101891
+     },
+     "draws_2": {
+      "training_mse": 0.10880866322257045,
+      "sequence_tv": 0.17455022012686344,
+      "task_points": 0.09291381536243776,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.11186688127396434,
+      "wording_points_change": -0.0019033491109414317
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7101110,
+    "init_seed": 7101112,
+    "test": [
+     6,
+     12,
+     5,
+     7
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.018843596550146443,
+      "sequence_tv": 0.2322799701527138,
+      "task_points": 0.13027733125228147,
+      "removal_task_points": 0.031206782377364545,
+      "removed_root_tv": 0.1892545091835784,
+      "wording_points_change": 0.010484857437228629
+     },
+     "pairs_1": {
+      "training_mse": 0.018843596550146443,
+      "sequence_tv": 0.11039240781857604,
+      "task_points": 0.09964843306998394,
+      "removal_task_points": 0.02005556139592724,
+      "removed_root_tv": 0.06906140376834229,
+      "wording_points_change": 0.005370758111381338
+     },
+     "pairs_2": {
+      "training_mse": 0.018843596550146443,
+      "sequence_tv": 0.14251875719703727,
+      "task_points": 0.08145204768150137,
+      "removal_task_points": 0.01490925623230533,
+      "removed_root_tv": 0.09325099477574655,
+      "wording_points_change": 0.0025616731213380043
+     },
+     "draws_0.5": {
+      "training_mse": 0.09372875679627377,
+      "sequence_tv": 0.24079809790903012,
+      "task_points": 0.09455688156116804,
+      "removal_task_points": 0.0216817147724106,
+      "removed_root_tv": 0.12035803500600853,
+      "wording_points_change": 0.03967442594554522
+     },
+     "draws_1": {
+      "training_mse": 0.09372875679627377,
+      "sequence_tv": 0.1795391932410515,
+      "task_points": 0.08076314747608779,
+      "removal_task_points": 0.016314359308824966,
+      "removed_root_tv": 0.1009187458227674,
+      "wording_points_change": 0.014690849656356648
+     },
+     "draws_2": {
+      "training_mse": 0.09372875679627377,
+      "sequence_tv": 0.19755341169733365,
+      "task_points": 0.07191083373712576,
+      "removal_task_points": 0.013323982774064498,
+      "removed_root_tv": 0.11825607808968691,
+      "wording_points_change": 0.005966497756583564
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7101110,
+    "init_seed": 7101113,
+    "test": [
+     6,
+     12,
+     5,
+     7
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.02139871419880042,
+      "sequence_tv": 0.23384282786959165,
+      "task_points": 0.1100046581720187,
+      "removal_task_points": 0.023621373397401956,
+      "removed_root_tv": 0.19851843470200445,
+      "wording_points_change": 0.005521883052319925
+     },
+     "pairs_1": {
+      "training_mse": 0.02139871419880042,
+      "sequence_tv": 0.12645244214131274,
+      "task_points": 0.09072563362372017,
+      "removal_task_points": 0.017263911283978303,
+      "removed_root_tv": 0.08702597999078009,
+      "wording_points_change": 0.0037811472250732954
+     },
+     "pairs_2": {
+      "training_mse": 0.02139871419880042,
+      "sequence_tv": 0.15200224163344297,
+      "task_points": 0.07740578351720491,
+      "removal_task_points": 0.013797340356235161,
+      "removed_root_tv": 0.0989752725817602,
+      "wording_points_change": 0.0021976848619701256
+     },
+     "draws_0.5": {
+      "training_mse": 0.09713850042460975,
+      "sequence_tv": 0.22734845172166537,
+      "task_points": 0.08813444972368267,
+      "removal_task_points": 0.012186161547605406,
+      "removed_root_tv": 0.08243220521523911,
+      "wording_points_change": 0.028405937630388508
+     },
+     "draws_1": {
+      "training_mse": 0.09713850042460975,
+      "sequence_tv": 0.16618930093913178,
+      "task_points": 0.07747577165299813,
+      "removal_task_points": 0.012360736670356861,
+      "removed_root_tv": 0.08081276437998204,
+      "wording_points_change": 0.011084975524342216
+     },
+     "draws_2": {
+      "training_mse": 0.09713850042460975,
+      "sequence_tv": 0.18828727774427362,
+      "task_points": 0.07046854410094489,
+      "removal_task_points": 0.011620399046673427,
+      "removed_root_tv": 0.11637932358625028,
+      "wording_points_change": 0.004517405122372071
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7102000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7102100,
+    "init_seed": 7102102,
+    "test": [
+     9,
+     2,
+     7,
+     11
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.042297045718560876,
+      "sequence_tv": 0.2619173039172331,
+      "task_points": 0.16117781799550757,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.14208928745467292,
+      "wording_points_change": -0.03529141633890271
+     },
+     "pairs_1": {
+      "training_mse": 0.042297045718560876,
+      "sequence_tv": 0.12737416417655092,
+      "task_points": 0.10815317955308279,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.07562663852459615,
+      "wording_points_change": -0.011197607424861387
+     },
+     "pairs_2": {
+      "training_mse": 0.042297045718560876,
+      "sequence_tv": 0.11399359484188265,
+      "task_points": 0.08335933286509312,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.0819643996959735,
+      "wording_points_change": -0.0032344740523184232
+     },
+     "draws_0.5": {
+      "training_mse": 0.09991229628660961,
+      "sequence_tv": 0.16947444447628587,
+      "task_points": 0.11800591109587935,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.11698003126843115,
+      "wording_points_change": -0.03347084362926212
+     },
+     "draws_1": {
+      "training_mse": 0.09991229628660961,
+      "sequence_tv": 0.09490793960348556,
+      "task_points": 0.09044379386335133,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.0813556924162809,
+      "wording_points_change": -0.01350775837055412
+     },
+     "draws_2": {
+      "training_mse": 0.09991229628660961,
+      "sequence_tv": 0.12670054717818624,
+      "task_points": 0.07616650693364413,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.08806404671025549,
+      "wording_points_change": -0.00576879884990799
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7102100,
+    "init_seed": 7102103,
+    "test": [
+     9,
+     2,
+     7,
+     11
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.036150536887967856,
+      "sequence_tv": 0.30523947772239113,
+      "task_points": 0.14772957392842828,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.25455535583035993,
+      "wording_points_change": -0.05484533446998267
+     },
+     "pairs_1": {
+      "training_mse": 0.036150536887967856,
+      "sequence_tv": 0.14748159393006266,
+      "task_points": 0.10561002429262342,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.12396023820669194,
+      "wording_points_change": -0.01927881676690424
+     },
+     "pairs_2": {
+      "training_mse": 0.036150536887967856,
+      "sequence_tv": 0.12363131974956607,
+      "task_points": 0.08335877837169121,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.08133972436155333,
+      "wording_points_change": -0.007117110460885728
+     },
+     "draws_0.5": {
+      "training_mse": 0.10160176429174655,
+      "sequence_tv": 0.19880840864853833,
+      "task_points": 0.1103045559148168,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.16570101386685307,
+      "wording_points_change": -0.01522247064593378
+     },
+     "draws_1": {
+      "training_mse": 0.10160176429174655,
+      "sequence_tv": 0.10234295278445016,
+      "task_points": 0.09055375366402214,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.09162596496585622,
+      "wording_points_change": -0.010188115441498842
+     },
+     "draws_2": {
+      "training_mse": 0.10160176429174655,
+      "sequence_tv": 0.12800542257243436,
+      "task_points": 0.07704181654847016,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.08541790442007788,
+      "wording_points_change": -0.0053291734685591355
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7102110,
+    "init_seed": 7102112,
+    "test": [
+     3,
+     1,
+     10,
+     8
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.031594458463867,
+      "sequence_tv": 0.31554064568202245,
+      "task_points": 0.17891380643180893,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.21302171599720887,
+      "wording_points_change": 0.0367522840026086
+     },
+     "pairs_1": {
+      "training_mse": 0.031594458463867,
+      "sequence_tv": 0.1285124119030044,
+      "task_points": 0.11960758733916865,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.09413386042145098,
+      "wording_points_change": 0.019905365093860105
+     },
+     "pairs_2": {
+      "training_mse": 0.031594458463867,
+      "sequence_tv": 0.09135844357483902,
+      "task_points": 0.08922737831910639,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.06123262090733614,
+      "wording_points_change": 0.008922726219101647
+     },
+     "draws_0.5": {
+      "training_mse": 0.09484164135102933,
+      "sequence_tv": 0.2065034221293142,
+      "task_points": 0.11255307940642245,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.13035132088377344,
+      "wording_points_change": 0.05263022361662286
+     },
+     "draws_1": {
+      "training_mse": 0.09484164135102933,
+      "sequence_tv": 0.10352106188933154,
+      "task_points": 0.08782723331467855,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.056824541021636976,
+      "wording_points_change": 0.022243819794518595
+     },
+     "draws_2": {
+      "training_mse": 0.09484164135102933,
+      "sequence_tv": 0.10693172903143706,
+      "task_points": 0.07524118198154185,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.06319591250539468,
+      "wording_points_change": 0.009235165998103072
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7102110,
+    "init_seed": 7102113,
+    "test": [
+     3,
+     1,
+     10,
+     8
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.049493687342465176,
+      "sequence_tv": 0.2420231982322118,
+      "task_points": 0.1340244228466589,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.18416257998368835,
+      "wording_points_change": 0.026311854394684787
+     },
+     "pairs_1": {
+      "training_mse": 0.049493687342465176,
+      "sequence_tv": 0.10114688891649075,
+      "task_points": 0.10160583200727562,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.06652973185836851,
+      "wording_points_change": 0.01403570838900677
+     },
+     "pairs_2": {
+      "training_mse": 0.049493687342465176,
+      "sequence_tv": 0.09456654946370255,
+      "task_points": 0.08208838441954375,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.05284712368917413,
+      "wording_points_change": 0.006245338758798291
+     },
+     "draws_0.5": {
+      "training_mse": 0.09759759796154718,
+      "sequence_tv": 0.21418701915221144,
+      "task_points": 0.13372735144408449,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.10901535332469381,
+      "wording_points_change": 0.04666209655782237
+     },
+     "draws_1": {
+      "training_mse": 0.09759759796154718,
+      "sequence_tv": 0.102841150914903,
+      "task_points": 0.09647711052129972,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.05792893171900435,
+      "wording_points_change": 0.01724760291025408
+     },
+     "draws_2": {
+      "training_mse": 0.09759759796154718,
+      "sequence_tv": 0.1087380332483183,
+      "task_points": 0.07886905512219597,
+      "removal_task_points": 0.0,
+      "removed_root_tv": 0.06875648235670385,
+      "wording_points_change": 0.006444324319925608
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7103000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7103100,
+    "init_seed": 7103102,
+    "test": [
+     14,
+     0,
+     12,
+     2
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.041930919832215904,
+      "sequence_tv": 0.2343296661685022,
+      "task_points": 0.16704643278033823,
+      "removal_task_points": 0.14970840685045755,
+      "removed_root_tv": 0.13631884623774015,
+      "wording_points_change": 0.10202191828522589
+     },
+     "pairs_1": {
+      "training_mse": 0.041930919832215904,
+      "sequence_tv": 0.10310992248354242,
+      "task_points": 0.1132628737874197,
+      "removal_task_points": 0.1060902310286518,
+      "removed_root_tv": 0.08558184189767734,
+      "wording_points_change": 0.04017708273555841
+     },
+     "pairs_2": {
+      "training_mse": 0.041930919832215904,
+      "sequence_tv": 0.10905828075867813,
+      "task_points": 0.086151902525407,
+      "removal_task_points": 0.08357785162230916,
+      "removed_root_tv": 0.10215271163969591,
+      "wording_points_change": 0.015918378216405047
+     },
+     "draws_0.5": {
+      "training_mse": 0.09864587325307546,
+      "sequence_tv": 0.26211406075494426,
+      "task_points": 0.170019193108197,
+      "removal_task_points": 0.12212588453771397,
+      "removed_root_tv": 0.15504272239476524,
+      "wording_points_change": 0.10142118804137863
+     },
+     "draws_1": {
+      "training_mse": 0.09864587325307546,
+      "sequence_tv": 0.13892950839918475,
+      "task_points": 0.11294470834628896,
+      "removal_task_points": 0.09526401283878089,
+      "removed_root_tv": 0.10567456893473418,
+      "wording_points_change": 0.0401254468683761
+     },
+     "draws_2": {
+      "training_mse": 0.09864587325307546,
+      "sequence_tv": 0.13476164142457864,
+      "task_points": 0.08559631743598167,
+      "removal_task_points": 0.07906281295617178,
+      "removed_root_tv": 0.11520088858440558,
+      "wording_points_change": 0.015631856469883486
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7103100,
+    "init_seed": 7103103,
+    "test": [
+     14,
+     0,
+     12,
+     2
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.040712940407373825,
+      "sequence_tv": 0.27248815972631135,
+      "task_points": 0.19196584552736065,
+      "removal_task_points": 0.17344251011603107,
+      "removed_root_tv": 0.1679175528675249,
+      "wording_points_change": 0.05736915568025334
+     },
+     "pairs_1": {
+      "training_mse": 0.040712940407373825,
+      "sequence_tv": 0.11534401830205299,
+      "task_points": 0.12135396613819549,
+      "removal_task_points": 0.11531257120750939,
+      "removed_root_tv": 0.07569854678240169,
+      "wording_points_change": 0.020542482226859636
+     },
+     "pairs_2": {
+      "training_mse": 0.040712940407373825,
+      "sequence_tv": 0.11129095228388305,
+      "task_points": 0.08858738332255983,
+      "removal_task_points": 0.08664578470292869,
+      "removed_root_tv": 0.0872670094478184,
+      "wording_points_change": 0.007106064479171793
+     },
+     "draws_0.5": {
+      "training_mse": 0.09942421834609334,
+      "sequence_tv": 0.28529043170826585,
+      "task_points": 0.21589959726098581,
+      "removal_task_points": 0.1518839496601235,
+      "removed_root_tv": 0.18147970410009973,
+      "wording_points_change": 0.07623199654610469
+     },
+     "draws_1": {
+      "training_mse": 0.09942421834609334,
+      "sequence_tv": 0.14072925003648012,
+      "task_points": 0.12905866116799325,
+      "removal_task_points": 0.1069984986138037,
+      "removed_root_tv": 0.11935596049971028,
+      "wording_points_change": 0.028881531612988832
+     },
+     "draws_2": {
+      "training_mse": 0.09942421834609334,
+      "sequence_tv": 0.13523185986808475,
+      "task_points": 0.09082645960859666,
+      "removal_task_points": 0.08305836394905183,
+      "removed_root_tv": 0.11477845693072898,
+      "wording_points_change": 0.010540817548458585
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7103110,
+    "init_seed": 7103112,
+    "test": [
+     3,
+     9,
+     0,
+     12
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.04171515099838088,
+      "sequence_tv": 0.24975696123727134,
+      "task_points": 0.21453169864615926,
+      "removal_task_points": 0.19010921430085642,
+      "removed_root_tv": 0.14027735037749633,
+      "wording_points_change": 0.009568658750378722
+     },
+     "pairs_1": {
+      "training_mse": 0.04171515099838088,
+      "sequence_tv": 0.09531486455358165,
+      "task_points": 0.1321974272557418,
+      "removal_task_points": 0.11202222379937858,
+      "removed_root_tv": 0.05657127809386647,
+      "wording_points_change": 0.001028056574188422
+     },
+     "pairs_2": {
+      "training_mse": 0.04171515099838088,
+      "sequence_tv": 0.10493067235535562,
+      "task_points": 0.09391133333534858,
+      "removal_task_points": 0.07834633294880014,
+      "removed_root_tv": 0.06863202811069483,
+      "wording_points_change": -0.000139556927121854
+     },
+     "draws_0.5": {
+      "training_mse": 0.09127148957422154,
+      "sequence_tv": 0.2615499135620144,
+      "task_points": 0.1533460611865233,
+      "removal_task_points": 0.15502935371829296,
+      "removed_root_tv": 0.16176328852166436,
+      "wording_points_change": 0.031503005122157306
+     },
+     "draws_1": {
+      "training_mse": 0.09127148957422154,
+      "sequence_tv": 0.11551791840050273,
+      "task_points": 0.10935741959940949,
+      "removal_task_points": 0.09888807765734317,
+      "removed_root_tv": 0.09605017693553453,
+      "wording_points_change": 0.006286580934481718
+     },
+     "draws_2": {
+      "training_mse": 0.09127148957422154,
+      "sequence_tv": 0.11674428753392693,
+      "task_points": 0.0852672928973529,
+      "removal_task_points": 0.07354767531560186,
+      "removed_root_tv": 0.08924451235530123,
+      "wording_points_change": 0.0013570249677725375
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7103110,
+    "init_seed": 7103113,
+    "test": [
+     3,
+     9,
+     0,
+     12
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.04640308877934535,
+      "sequence_tv": 0.23115303766778889,
+      "task_points": 0.18067493598949413,
+      "removal_task_points": 0.17353476809584834,
+      "removed_root_tv": 0.10232573958013119,
+      "wording_points_change": 0.046001280194595984
+     },
+     "pairs_1": {
+      "training_mse": 0.04640308877934535,
+      "sequence_tv": 0.08819098322308025,
+      "task_points": 0.12070923227114708,
+      "removal_task_points": 0.10721119087043993,
+      "removed_root_tv": 0.06593839513495925,
+      "wording_points_change": 0.010935729705539743
+     },
+     "pairs_2": {
+      "training_mse": 0.04640308877934535,
+      "sequence_tv": 0.10408496002146964,
+      "task_points": 0.08990199658287645,
+      "removal_task_points": 0.07723010513396542,
+      "removed_root_tv": 0.08109874919061724,
+      "wording_points_change": 0.00275525606377015
+     },
+     "draws_0.5": {
+      "training_mse": 0.08936452044091954,
+      "sequence_tv": 0.27017882589701625,
+      "task_points": 0.1561546915668088,
+      "removal_task_points": 0.1595721699507685,
+      "removed_root_tv": 0.1738549297244127,
+      "wording_points_change": 0.05155578730373375
+     },
+     "draws_1": {
+      "training_mse": 0.08936452044091954,
+      "sequence_tv": 0.12638797077890596,
+      "task_points": 0.11350236131751765,
+      "removal_task_points": 0.10204223920510852,
+      "removed_root_tv": 0.12067414778494538,
+      "wording_points_change": 0.014874050312524232
+     },
+     "draws_2": {
+      "training_mse": 0.08936452044091954,
+      "sequence_tv": 0.1258479937474018,
+      "task_points": 0.08749306604002342,
+      "removal_task_points": 0.07521035753880545,
+      "removed_root_tv": 0.10703854695804199,
+      "wording_points_change": 0.004600816139568798
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7104000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7104100,
+    "init_seed": 7104102,
+    "test": [
+     11,
+     15,
+     2,
+     9
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.0315759813249834,
+      "sequence_tv": 0.25602133122728093,
+      "task_points": 0.15692156828693865,
+      "removal_task_points": 0.10883837083121056,
+      "removed_root_tv": 0.16873840348855593,
+      "wording_points_change": 0.04601714565309015
+     },
+     "pairs_1": {
+      "training_mse": 0.0315759813249834,
+      "sequence_tv": 0.0938082782123845,
+      "task_points": 0.11037262289574777,
+      "removal_task_points": 0.0850072827906197,
+      "removed_root_tv": 0.05973171233052824,
+      "wording_points_change": 0.015246415696896621
+     },
+     "pairs_2": {
+      "training_mse": 0.0315759813249834,
+      "sequence_tv": 0.11537632809269067,
+      "task_points": 0.08558136406539875,
+      "removal_task_points": 0.0688020802206843,
+      "removed_root_tv": 0.07615810650843738,
+      "wording_points_change": 0.00509661708979357
+     },
+     "draws_0.5": {
+      "training_mse": 0.08154383477110755,
+      "sequence_tv": 0.19484309302325997,
+      "task_points": 0.15970474166740017,
+      "removal_task_points": 0.13062964189223686,
+      "removed_root_tv": 0.13039356475555525,
+      "wording_points_change": 0.038355364944730214
+     },
+     "draws_1": {
+      "training_mse": 0.08154383477110755,
+      "sequence_tv": 0.08729877051967096,
+      "task_points": 0.11083152225390412,
+      "removal_task_points": 0.09054314596729438,
+      "removed_root_tv": 0.07415311127371832,
+      "wording_points_change": 0.0167423579709107
+     },
+     "draws_2": {
+      "training_mse": 0.08154383477110755,
+      "sequence_tv": 0.13211918205550705,
+      "task_points": 0.08570485625914133,
+      "removal_task_points": 0.07028166569572449,
+      "removed_root_tv": 0.09669227870820826,
+      "wording_points_change": 0.007272840766286152
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7104100,
+    "init_seed": 7104103,
+    "test": [
+     11,
+     15,
+     2,
+     9
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.032216977536975104,
+      "sequence_tv": 0.23593377984437425,
+      "task_points": 0.1475548316031633,
+      "removal_task_points": 0.10886808122788583,
+      "removed_root_tv": 0.14538830519137833,
+      "wording_points_change": 0.04391038508615318
+     },
+     "pairs_1": {
+      "training_mse": 0.032216977536975104,
+      "sequence_tv": 0.07688792286695763,
+      "task_points": 0.1060483015995049,
+      "removal_task_points": 0.08222461853030305,
+      "removed_root_tv": 0.053050932247082704,
+      "wording_points_change": 0.01574487372514649
+     },
+     "pairs_2": {
+      "training_mse": 0.032216977536975104,
+      "sequence_tv": 0.11890137835684099,
+      "task_points": 0.08362524949570606,
+      "removal_task_points": 0.06702035423309807,
+      "removed_root_tv": 0.08565834885135104,
+      "wording_points_change": 0.006155263971546679
+     },
+     "draws_0.5": {
+      "training_mse": 0.0834017153696858,
+      "sequence_tv": 0.21183624429015324,
+      "task_points": 0.1763091850071808,
+      "removal_task_points": 0.1431596347739744,
+      "removed_root_tv": 0.1657157730849791,
+      "wording_points_change": 0.025954994409589885
+     },
+     "draws_1": {
+      "training_mse": 0.0834017153696858,
+      "sequence_tv": 0.09403227052611993,
+      "task_points": 0.11761504188414902,
+      "removal_task_points": 0.0953063367290655,
+      "removed_root_tv": 0.0898595796529981,
+      "wording_points_change": 0.010612247662030363
+     },
+     "draws_2": {
+      "training_mse": 0.0834017153696858,
+      "sequence_tv": 0.13244926047853198,
+      "task_points": 0.08818528948984922,
+      "removal_task_points": 0.07188449611976688,
+      "removed_root_tv": 0.09670446402969873,
+      "wording_points_change": 0.004246238129843181
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7104110,
+    "init_seed": 7104112,
+    "test": [
+     8,
+     2,
+     11,
+     9
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.03278217083928759,
+      "sequence_tv": 0.23434942524697552,
+      "task_points": 0.13308209532706944,
+      "removal_task_points": 0.1494737582026209,
+      "removed_root_tv": 0.12283208255298667,
+      "wording_points_change": -0.018483006636950763
+     },
+     "pairs_1": {
+      "training_mse": 0.03278217083928759,
+      "sequence_tv": 0.07629982346707724,
+      "task_points": 0.10409110754398992,
+      "removal_task_points": 0.11185555632496642,
+      "removed_root_tv": 0.04263212095106886,
+      "wording_points_change": -0.008545883165073606
+     },
+     "pairs_2": {
+      "training_mse": 0.03278217083928759,
+      "sequence_tv": 0.10854897363246521,
+      "task_points": 0.08417035331598875,
+      "removal_task_points": 0.08763780160141643,
+      "removed_root_tv": 0.06897016094806502,
+      "wording_points_change": -0.003491003416216887
+     },
+     "draws_0.5": {
+      "training_mse": 0.07911092391057734,
+      "sequence_tv": 0.26397989246083636,
+      "task_points": 0.1753227897218037,
+      "removal_task_points": 0.18380053000997723,
+      "removed_root_tv": 0.217690600990458,
+      "wording_points_change": -0.0021213020989041473
+     },
+     "draws_1": {
+      "training_mse": 0.07911092391057734,
+      "sequence_tv": 0.11704320767640781,
+      "task_points": 0.11764206673462944,
+      "removal_task_points": 0.11946264665512978,
+      "removed_root_tv": 0.08565002149585019,
+      "wording_points_change": -0.00699651347634745
+     },
+     "draws_2": {
+      "training_mse": 0.07911092391057734,
+      "sequence_tv": 0.13369621363347134,
+      "task_points": 0.08845417231550148,
+      "removal_task_points": 0.08889242708546347,
+      "removed_root_tv": 0.0822650479063097,
+      "wording_points_change": -0.0036072547460206453
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7104110,
+    "init_seed": 7104113,
+    "test": [
+     8,
+     2,
+     11,
+     9
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.03339677724891036,
+      "sequence_tv": 0.23679279811929538,
+      "task_points": 0.13867189740240365,
+      "removal_task_points": 0.17068587528968737,
+      "removed_root_tv": 0.12227755365858439,
+      "wording_points_change": 0.0006268140495640853
+     },
+     "pairs_1": {
+      "training_mse": 0.03339677724891036,
+      "sequence_tv": 0.0747749678440428,
+      "task_points": 0.10640706763119911,
+      "removal_task_points": 0.11686813260612519,
+      "removed_root_tv": 0.025885523088894136,
+      "wording_points_change": -0.002170202839602089
+     },
+     "pairs_2": {
+      "training_mse": 0.03339677724891036,
+      "sequence_tv": 0.11536523934685426,
+      "task_points": 0.08478091393594066,
+      "removal_task_points": 0.08867443436390275,
+      "removed_root_tv": 0.07556444928044145,
+      "wording_points_change": -0.000915492977438169
+     },
+     "draws_0.5": {
+      "training_mse": 0.07930531288850971,
+      "sequence_tv": 0.2962069228539901,
+      "task_points": 0.1536569371017587,
+      "removal_task_points": 0.1681408158613196,
+      "removed_root_tv": 0.1572742687459623,
+      "wording_points_change": 0.03773171296273349
+     },
+     "draws_1": {
+      "training_mse": 0.07930531288850971,
+      "sequence_tv": 0.12228991211561155,
+      "task_points": 0.1100356619799393,
+      "removal_task_points": 0.11233261223704721,
+      "removed_root_tv": 0.08224835588244453,
+      "wording_points_change": 0.008131126954158931
+     },
+     "draws_2": {
+      "training_mse": 0.07930531288850971,
+      "sequence_tv": 0.12968959327985718,
+      "task_points": 0.08542174793308888,
+      "removal_task_points": 0.08575168172119375,
+      "removed_root_tv": 0.10145390044845655,
+      "wording_points_change": 0.0023055180500605402
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7105000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7105100,
+    "init_seed": 7105102,
+    "test": [
+     12,
+     3,
+     9,
+     11
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.017273283431617423,
+      "sequence_tv": 0.2922008082644385,
+      "task_points": 0.0754840990529789,
+      "removal_task_points": 0.028880788886554487,
+      "removed_root_tv": 0.21298177078051464,
+      "wording_points_change": 0.00995481354318709
+     },
+     "pairs_1": {
+      "training_mse": 0.017273283431617423,
+      "sequence_tv": 0.12374268146797629,
+      "task_points": 0.07725717024231371,
+      "removal_task_points": 0.03057026910368625,
+      "removed_root_tv": 0.07398119274421319,
+      "wording_points_change": 0.004931329086332165
+     },
+     "pairs_2": {
+      "training_mse": 0.017273283431617423,
+      "sequence_tv": 0.12325100487616289,
+      "task_points": 0.07258586963808218,
+      "removal_task_points": 0.02725353176143762,
+      "removed_root_tv": 0.07009894210337728,
+      "wording_points_change": 0.0020976402087734183
+     },
+     "draws_0.5": {
+      "training_mse": 0.10157506084010791,
+      "sequence_tv": 0.24593475006176221,
+      "task_points": 0.12044271031982359,
+      "removal_task_points": 0.06887582931539027,
+      "removed_root_tv": 0.16394960491795718,
+      "wording_points_change": 0.011809937350391968
+     },
+     "draws_1": {
+      "training_mse": 0.10157506084010791,
+      "sequence_tv": 0.09461500859608694,
+      "task_points": 0.09300892991136966,
+      "removal_task_points": 0.04890771594395241,
+      "removed_root_tv": 0.06611484512168894,
+      "wording_points_change": 0.0012010767037934113
+     },
+     "draws_2": {
+      "training_mse": 0.10157506084010791,
+      "sequence_tv": 0.13623261877179965,
+      "task_points": 0.07762590798813357,
+      "removal_task_points": 0.034963531690142394,
+      "removed_root_tv": 0.08955858423869711,
+      "wording_points_change": -0.0006238049406895856
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7105100,
+    "init_seed": 7105103,
+    "test": [
+     12,
+     3,
+     9,
+     11
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.02128545253440852,
+      "sequence_tv": 0.24822360715292308,
+      "task_points": 0.07803461666201543,
+      "removal_task_points": 0.018616076480465468,
+      "removed_root_tv": 0.22025101427343596,
+      "wording_points_change": -0.0062938823588836144
+     },
+     "pairs_1": {
+      "training_mse": 0.02128545253440852,
+      "sequence_tv": 0.08947891438885555,
+      "task_points": 0.0768506920388923,
+      "removal_task_points": 0.023208228416694107,
+      "removed_root_tv": 0.07810564991489954,
+      "wording_points_change": -0.002211701877651467
+     },
+     "pairs_2": {
+      "training_mse": 0.02128545253440852,
+      "sequence_tv": 0.12465131394076572,
+      "task_points": 0.07160209726077596,
+      "removal_task_points": 0.02304987166825152,
+      "removed_root_tv": 0.08544870494026552,
+      "wording_points_change": -0.0008031056698482395
+     },
+     "draws_0.5": {
+      "training_mse": 0.10253972844487581,
+      "sequence_tv": 0.2435606301474995,
+      "task_points": 0.12105832312166204,
+      "removal_task_points": 0.04452758987301142,
+      "removed_root_tv": 0.15619384373421297,
+      "wording_points_change": 0.012735678334854289
+     },
+     "draws_1": {
+      "training_mse": 0.10253972844487581,
+      "sequence_tv": 0.09100682279673807,
+      "task_points": 0.09548925455910824,
+      "removal_task_points": 0.039343823819303014,
+      "removed_root_tv": 0.06443963028529907,
+      "wording_points_change": 0.005873024051113526
+     },
+     "draws_2": {
+      "training_mse": 0.10253972844487581,
+      "sequence_tv": 0.1261004074295468,
+      "task_points": 0.07959879671869818,
+      "removal_task_points": 0.031267623735890496,
+      "removed_root_tv": 0.09216850581819855,
+      "wording_points_change": 0.0021835549385812378
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7105110,
+    "init_seed": 7105112,
+    "test": [
+     7,
+     0,
+     2,
+     13
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.014125003821318365,
+      "sequence_tv": 0.2507335724521921,
+      "task_points": 0.09152467360114287,
+      "removal_task_points": 0.08053461138824804,
+      "removed_root_tv": 0.21671462309094655,
+      "wording_points_change": -0.005823084393245945
+     },
+     "pairs_1": {
+      "training_mse": 0.014125003821318365,
+      "sequence_tv": 0.08848980335838397,
+      "task_points": 0.0854899735508592,
+      "removal_task_points": 0.08219020589640544,
+      "removed_root_tv": 0.07201014688458696,
+      "wording_points_change": -0.0035350122681874693
+     },
+     "pairs_2": {
+      "training_mse": 0.014125003821318365,
+      "sequence_tv": 0.09570752981526265,
+      "task_points": 0.07609791705790797,
+      "removal_task_points": 0.07495601777167885,
+      "removed_root_tv": 0.05191672101787878,
+      "wording_points_change": -0.002030343573363758
+     },
+     "draws_0.5": {
+      "training_mse": 0.09893850871676133,
+      "sequence_tv": 0.24019979542904413,
+      "task_points": 0.10359310593072729,
+      "removal_task_points": 0.06711883331229232,
+      "removed_root_tv": 0.2049063173170511,
+      "wording_points_change": 0.0059046170479371786
+     },
+     "draws_1": {
+      "training_mse": 0.09893850871676133,
+      "sequence_tv": 0.08888812973821517,
+      "task_points": 0.08615336373258448,
+      "removal_task_points": 0.0727504026238506,
+      "removed_root_tv": 0.08463995332093424,
+      "wording_points_change": -0.0023578097797929782
+     },
+     "draws_2": {
+      "training_mse": 0.09893850871676133,
+      "sequence_tv": 0.1135291059014979,
+      "task_points": 0.07466077121746958,
+      "removal_task_points": 0.06930899453481797,
+      "removed_root_tv": 0.08036415728609292,
+      "wording_points_change": -0.002481603610558058
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7105110,
+    "init_seed": 7105113,
+    "test": [
+     7,
+     0,
+     2,
+     13
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.010214353041086519,
+      "sequence_tv": 0.28768679492977917,
+      "task_points": 0.07277168828839725,
+      "removal_task_points": 0.06707914390133692,
+      "removed_root_tv": 0.22486392719657,
+      "wording_points_change": 0.022076785876973815
+     },
+     "pairs_1": {
+      "training_mse": 0.010214353041086519,
+      "sequence_tv": 0.11269460599509573,
+      "task_points": 0.07739028929657718,
+      "removal_task_points": 0.07779378410634316,
+      "removed_root_tv": 0.09994270084924897,
+      "wording_points_change": 0.008675547420808172
+     },
+     "pairs_2": {
+      "training_mse": 0.010214353041086519,
+      "sequence_tv": 0.09117926630237566,
+      "task_points": 0.0730951074660843,
+      "removal_task_points": 0.07371328257210151,
+      "removed_root_tv": 0.0622492363885194,
+      "wording_points_change": 0.003290993681462122
+     },
+     "draws_0.5": {
+      "training_mse": 0.0996142736587011,
+      "sequence_tv": 0.2231465603334693,
+      "task_points": 0.13121314745232604,
+      "removal_task_points": 0.08265432808994974,
+      "removed_root_tv": 0.16697551947114037,
+      "wording_points_change": 0.030838418003270623
+     },
+     "draws_1": {
+      "training_mse": 0.0996142736587011,
+      "sequence_tv": 0.07570252365847507,
+      "task_points": 0.09755599447325658,
+      "removal_task_points": 0.07927924571868497,
+      "removed_root_tv": 0.05448409162885921,
+      "wording_points_change": 0.010947172397962711
+     },
+     "draws_2": {
+      "training_mse": 0.0996142736587011,
+      "sequence_tv": 0.10981539580121799,
+      "task_points": 0.07934519425994445,
+      "removal_task_points": 0.07226318862317464,
+      "removed_root_tv": 0.07199617771569511,
+      "wording_points_change": 0.0036352625378647096
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7106000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7106100,
+    "init_seed": 7106102,
+    "test": [
+     8,
+     2,
+     12,
+     1
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.032991559350393274,
+      "sequence_tv": 0.25091882397139714,
+      "task_points": 0.12157386349284643,
+      "removal_task_points": 0.008252673731047521,
+      "removed_root_tv": 0.17499385347636062,
+      "wording_points_change": 0.036278046503299716
+     },
+     "pairs_1": {
+      "training_mse": 0.032991559350393274,
+      "sequence_tv": 0.10524621880076165,
+      "task_points": 0.09401084348747252,
+      "removal_task_points": 0.010277345892937741,
+      "removed_root_tv": 0.06522911238956686,
+      "wording_points_change": 0.01624433349115205
+     },
+     "pairs_2": {
+      "training_mse": 0.032991559350393274,
+      "sequence_tv": 0.06871290441011021,
+      "task_points": 0.07835206614750534,
+      "removal_task_points": 0.010655157980116453,
+      "removed_root_tv": 0.04723018910630492,
+      "wording_points_change": 0.007366155048306738
+     },
+     "draws_0.5": {
+      "training_mse": 0.10022396481215132,
+      "sequence_tv": 0.21929114734290284,
+      "task_points": 0.0902615834651476,
+      "removal_task_points": 0.010363717050884885,
+      "removed_root_tv": 0.18020900554541558,
+      "wording_points_change": 0.020796974094461712
+     },
+     "draws_1": {
+      "training_mse": 0.10022396481215132,
+      "sequence_tv": 0.10926097744143035,
+      "task_points": 0.07997435156256355,
+      "removal_task_points": 0.010627309428186833,
+      "removed_root_tv": 0.07850743984606715,
+      "wording_points_change": 0.011282512494083333
+     },
+     "draws_2": {
+      "training_mse": 0.10022396481215132,
+      "sequence_tv": 0.09852588468501411,
+      "task_points": 0.07189217225610695,
+      "removal_task_points": 0.010579665040452137,
+      "removed_root_tv": 0.06912636121962082,
+      "wording_points_change": 0.005491750039689436
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7106100,
+    "init_seed": 7106103,
+    "test": [
+     8,
+     2,
+     12,
+     1
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.032441388552623567,
+      "sequence_tv": 0.24054147727091102,
+      "task_points": 0.12303217324439092,
+      "removal_task_points": 0.004194832291756432,
+      "removed_root_tv": 0.13864372929833543,
+      "wording_points_change": 0.02279972228269316
+     },
+     "pairs_1": {
+      "training_mse": 0.032441388552623567,
+      "sequence_tv": 0.09957332035836124,
+      "task_points": 0.09245500757114317,
+      "removal_task_points": 0.0072803318156013175,
+      "removed_root_tv": 0.06731882076494852,
+      "wording_points_change": 0.010236649209995115
+     },
+     "pairs_2": {
+      "training_mse": 0.032441388552623567,
+      "sequence_tv": 0.07437956052839896,
+      "task_points": 0.07689188501071238,
+      "removal_task_points": 0.00892046052363412,
+      "removed_root_tv": 0.06285864397290605,
+      "wording_points_change": 0.004438523267317545
+     },
+     "draws_0.5": {
+      "training_mse": 0.09815690568474984,
+      "sequence_tv": 0.22813937375933624,
+      "task_points": 0.10047966037858752,
+      "removal_task_points": 0.010430389643885304,
+      "removed_root_tv": 0.2090849776959927,
+      "wording_points_change": -0.009227922570394651
+     },
+     "draws_1": {
+      "training_mse": 0.09815690568474984,
+      "sequence_tv": 0.1107588398139677,
+      "task_points": 0.08537519840942936,
+      "removal_task_points": 0.010949294000556423,
+      "removed_root_tv": 0.10381540789038353,
+      "wording_points_change": -0.0014518066024076393
+     },
+     "draws_2": {
+      "training_mse": 0.09815690568474984,
+      "sequence_tv": 0.09367788226207549,
+      "task_points": 0.0747064745776472,
+      "removal_task_points": 0.010830358024170119,
+      "removed_root_tv": 0.07188686952164633,
+      "wording_points_change": -0.0001898075659834391
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7106110,
+    "init_seed": 7106112,
+    "test": [
+     10,
+     9,
+     13,
+     14
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.029922545184193846,
+      "sequence_tv": 0.30173004487635074,
+      "task_points": 0.17491650963008443,
+      "removal_task_points": 0.020917036079889147,
+      "removed_root_tv": 0.17040711608044065,
+      "wording_points_change": -0.09747953369312053
+     },
+     "pairs_1": {
+      "training_mse": 0.029922545184193846,
+      "sequence_tv": 0.11526518724696691,
+      "task_points": 0.1160942891746116,
+      "removal_task_points": 0.02351582153078718,
+      "removed_root_tv": 0.05003374308399115,
+      "wording_points_change": -0.0445745855707899
+     },
+     "pairs_2": {
+      "training_mse": 0.029922545184193846,
+      "sequence_tv": 0.07017864577522301,
+      "task_points": 0.08732498826915236,
+      "removal_task_points": 0.022840085656993584,
+      "removed_root_tv": 0.03552166452740191,
+      "wording_points_change": -0.02023841703804816
+     },
+     "draws_0.5": {
+      "training_mse": 0.07150126906188906,
+      "sequence_tv": 0.18652423524415543,
+      "task_points": 0.10040942554232352,
+      "removal_task_points": 0.01614795442637961,
+      "removed_root_tv": 0.15675216306807294,
+      "wording_points_change": -0.007606468241474498
+     },
+     "draws_1": {
+      "training_mse": 0.07150126906188906,
+      "sequence_tv": 0.11539385847106903,
+      "task_points": 0.08180015667373547,
+      "removal_task_points": 0.019085539592852113,
+      "removed_root_tv": 0.06027112495124737,
+      "wording_points_change": -0.005143887374821091
+     },
+     "draws_2": {
+      "training_mse": 0.07150126906188906,
+      "sequence_tv": 0.12297060638220499,
+      "task_points": 0.0720145792158966,
+      "removal_task_points": 0.02015808343815643,
+      "removed_root_tv": 0.06056057039097808,
+      "wording_points_change": -0.002831762622666767
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7106110,
+    "init_seed": 7106113,
+    "test": [
+     10,
+     9,
+     13,
+     14
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.0260387200139453,
+      "sequence_tv": 0.3288027529197844,
+      "task_points": 0.16305592857616552,
+      "removal_task_points": 0.02212187315578661,
+      "removed_root_tv": 0.19439573137918809,
+      "wording_points_change": -0.10584464379050787
+     },
+     "pairs_1": {
+      "training_mse": 0.0260387200139453,
+      "sequence_tv": 0.14863035258618587,
+      "task_points": 0.11167054220066913,
+      "removal_task_points": 0.02220024311964613,
+      "removed_root_tv": 0.06742552513899638,
+      "wording_points_change": -0.04994102581585169
+     },
+     "pairs_2": {
+      "training_mse": 0.0260387200139453,
+      "sequence_tv": 0.08547159472768112,
+      "task_points": 0.08559444206981484,
+      "removal_task_points": 0.021722559055112542,
+      "removed_root_tv": 0.04285720965296893,
+      "wording_points_change": -0.023710765904641603
+     },
+     "draws_0.5": {
+      "training_mse": 0.07052920109297671,
+      "sequence_tv": 0.1993449436448091,
+      "task_points": 0.13734173526446136,
+      "removal_task_points": 0.015344676499903672,
+      "removed_root_tv": 0.16399967875863924,
+      "wording_points_change": -0.03903027904583099
+     },
+     "draws_1": {
+      "training_mse": 0.07052920109297671,
+      "sequence_tv": 0.09044353187474047,
+      "task_points": 0.09715229841717293,
+      "removal_task_points": 0.018538520369968024,
+      "removed_root_tv": 0.06567391778641299,
+      "wording_points_change": -0.01633892961391689
+     },
+     "draws_2": {
+      "training_mse": 0.07052920109297671,
+      "sequence_tv": 0.10695802540308674,
+      "task_points": 0.07843179839841025,
+      "removal_task_points": 0.01987248936533932,
+      "removed_root_tv": 0.06133509779261199,
+      "wording_points_change": -0.007678781868536521
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 7107000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "data_seed": 7107100,
+    "init_seed": 7107102,
+    "test": [
+     12,
+     10,
+     3,
+     7
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.03184508500893107,
+      "sequence_tv": 0.2596979299840453,
+      "task_points": 0.1506559667808206,
+      "removal_task_points": 0.08002781650759991,
+      "removed_root_tv": 0.17792323325536086,
+      "wording_points_change": -0.02596228938845429
+     },
+     "pairs_1": {
+      "training_mse": 0.03184508500893107,
+      "sequence_tv": 0.08853830307221708,
+      "task_points": 0.10521568448641158,
+      "removal_task_points": 0.06324694040166985,
+      "removed_root_tv": 0.06267776281926968,
+      "wording_points_change": -0.008275831988686127
+     },
+     "pairs_2": {
+      "training_mse": 0.03184508500893107,
+      "sequence_tv": 0.06872098272864158,
+      "task_points": 0.08274739581533923,
+      "removal_task_points": 0.05280927850728588,
+      "removed_root_tv": 0.04357110411505333,
+      "wording_points_change": -0.003010061317564667
+     },
+     "draws_0.5": {
+      "training_mse": 0.08136240547684595,
+      "sequence_tv": 0.20002790377855167,
+      "task_points": 0.08313957706801176,
+      "removal_task_points": 0.041898381949284275,
+      "removed_root_tv": 0.15392993103329866,
+      "wording_points_change": -0.013276849492579625
+     },
+     "draws_1": {
+      "training_mse": 0.08136240547684595,
+      "sequence_tv": 0.11260846916720217,
+      "task_points": 0.07465088377330012,
+      "removal_task_points": 0.04384178176865718,
+      "removed_root_tv": 0.09663957847007927,
+      "wording_points_change": -0.00604841342962552
+     },
+     "draws_2": {
+      "training_mse": 0.08136240547684595,
+      "sequence_tv": 0.11663361656938727,
+      "task_points": 0.0690039750297691,
+      "removal_task_points": 0.0433165467689515,
+      "removed_root_tv": 0.09258953248142379,
+      "wording_points_change": -0.00282124204430376
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "data_seed": 7107100,
+    "init_seed": 7107103,
+    "test": [
+     12,
+     10,
+     3,
+     7
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.034382288126174804,
+      "sequence_tv": 0.3016851104217335,
+      "task_points": 0.12191612124826591,
+      "removal_task_points": 0.06682382651060717,
+      "removed_root_tv": 0.18565336412245878,
+      "wording_points_change": -0.007554779964841141
+     },
+     "pairs_1": {
+      "training_mse": 0.034382288126174804,
+      "sequence_tv": 0.11623903630575562,
+      "task_points": 0.09425500019334193,
+      "removal_task_points": 0.05825408312585216,
+      "removed_root_tv": 0.06498551085757293,
+      "wording_points_change": -0.004266374009918519
+     },
+     "pairs_2": {
+      "training_mse": 0.034382288126174804,
+      "sequence_tv": 0.06930619079873127,
+      "task_points": 0.07855818956779344,
+      "removal_task_points": 0.050834822025003466,
+      "removed_root_tv": 0.038472447730913024,
+      "wording_points_change": -0.0019003585160432546
+     },
+     "draws_0.5": {
+      "training_mse": 0.08331089312140785,
+      "sequence_tv": 0.21301626458341577,
+      "task_points": 0.09533934995724219,
+      "removal_task_points": 0.04655473058192788,
+      "removed_root_tv": 0.1306229496797085,
+      "wording_points_change": 0.002317861998180676
+     },
+     "draws_1": {
+      "training_mse": 0.08331089312140785,
+      "sequence_tv": 0.11034870849014777,
+      "task_points": 0.0786796264051095,
+      "removal_task_points": 0.04636558887207254,
+      "removed_root_tv": 0.09911071165388474,
+      "wording_points_change": -0.0010329968600403892
+     },
+     "draws_2": {
+      "training_mse": 0.08331089312140785,
+      "sequence_tv": 0.118204052628685,
+      "task_points": 0.07054524749945208,
+      "removal_task_points": 0.04455608588477363,
+      "removed_root_tv": 0.09717950108117278,
+      "wording_points_change": -0.0008780372854735093
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "data_seed": 7107110,
+    "init_seed": 7107112,
+    "test": [
+     4,
+     2,
+     5,
+     10
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.03375451926721027,
+      "sequence_tv": 0.29571663599690895,
+      "task_points": 0.18246377465742392,
+      "removal_task_points": 0.06967222224066008,
+      "removed_root_tv": 0.21201842828625422,
+      "wording_points_change": 0.025543723199145954
+     },
+     "pairs_1": {
+      "training_mse": 0.03375451926721027,
+      "sequence_tv": 0.10804646484262746,
+      "task_points": 0.11896218559155447,
+      "removal_task_points": 0.05694760304590256,
+      "removed_root_tv": 0.0699834561062228,
+      "wording_points_change": 0.014792629025928318
+     },
+     "pairs_2": {
+      "training_mse": 0.03375451926721027,
+      "sequence_tv": 0.07714011937309198,
+      "task_points": 0.08808680342865012,
+      "removal_task_points": 0.04947508694058115,
+      "removed_root_tv": 0.039003136108102625,
+      "wording_points_change": 0.006746338229401735
+     },
+     "draws_0.5": {
+      "training_mse": 0.09106704372546488,
+      "sequence_tv": 0.1837786246610642,
+      "task_points": 0.11026771683614567,
+      "removal_task_points": 0.034155336532232496,
+      "removed_root_tv": 0.17048679521038151,
+      "wording_points_change": 0.006704600773362338
+     },
+     "draws_1": {
+      "training_mse": 0.09106704372546488,
+      "sequence_tv": 0.08938411943733784,
+      "task_points": 0.08606330177351543,
+      "removal_task_points": 0.03967302235897302,
+      "removed_root_tv": 0.0829731036085507,
+      "wording_points_change": 0.005561730483629722
+     },
+     "draws_2": {
+      "training_mse": 0.09106704372546488,
+      "sequence_tv": 0.11966696154150769,
+      "task_points": 0.07390223620468438,
+      "removal_task_points": 0.04121426093488518,
+      "removed_root_tv": 0.07618213032339846,
+      "wording_points_change": 0.0029149452418165637
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "data_seed": 7107110,
+    "init_seed": 7107113,
+    "test": [
+     4,
+     2,
+     5,
+     10
+    ],
+    "metrics": {
+     "pairs_0.5": {
+      "training_mse": 0.03193918867413246,
+      "sequence_tv": 0.29720726854798774,
+      "task_points": 0.14986420664819317,
+      "removal_task_points": 0.054442536313553405,
+      "removed_root_tv": 0.23099594341381569,
+      "wording_points_change": 0.022221206738265897
+     },
+     "pairs_1": {
+      "training_mse": 0.03193918867413246,
+      "sequence_tv": 0.09947641447904951,
+      "task_points": 0.10455754532946149,
+      "removal_task_points": 0.049649085487739955,
+      "removed_root_tv": 0.07847198697885152,
+      "wording_points_change": 0.012922538156188147
+     },
+     "pairs_2": {
+      "training_mse": 0.03193918867413246,
+      "sequence_tv": 0.07818030740611694,
+      "task_points": 0.08192206106151675,
+      "removal_task_points": 0.04576023454875383,
+      "removed_root_tv": 0.04643275699071629,
+      "wording_points_change": 0.006198867917433836
+     },
+     "draws_0.5": {
+      "training_mse": 0.08584571067723613,
+      "sequence_tv": 0.22615356779083512,
+      "task_points": 0.10569615326164296,
+      "removal_task_points": 0.02776188400898515,
+      "removed_root_tv": 0.223580615200415,
+      "wording_points_change": 0.002441758694745089
+     },
+     "draws_1": {
+      "training_mse": 0.08584571067723613,
+      "sequence_tv": 0.0975113106712976,
+      "task_points": 0.08495680987376657,
+      "removal_task_points": 0.03815298719852572,
+      "removed_root_tv": 0.08296620004612164,
+      "wording_points_change": 0.00299365880729497
+     },
+     "draws_2": {
+      "training_mse": 0.08584571067723613,
+      "sequence_tv": 0.11028108612838325,
+      "task_points": 0.07370625851854931,
+      "removal_task_points": 0.041120183578387405,
+      "removed_root_tv": 0.06303785977522566,
+      "wording_points_change": 0.002002930566720816
+     }
+    }
+   }
+  ]
+ }
+]

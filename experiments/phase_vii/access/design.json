@@ -1,0 +1,62 @@
+{
+ "pilot_blocks": 8,
+ "confirmation_blocks": 16,
+ "contrasts": [
+  {
+   "method": "pairs",
+   "reference": "favorite",
+   "endpoint": "next_choice",
+   "target_half_width": 0.06,
+   "pilot_sd": 0.056891186864549956,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.030315173597193882,
+   "power": [
+    {
+     "effect": 0.06,
+     "probability": 0.9463088774109285
+    },
+    {
+     "effect": 0.12,
+     "probability": 0.9999999681979828
+    }
+   ]
+  },
+  {
+   "method": "draws",
+   "reference": "pairs",
+   "endpoint": "token_tv",
+   "target_half_width": 0.025,
+   "pilot_sd": 0.019072440585624247,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.010162986204733998,
+   "power": [
+    {
+     "effect": 0.025,
+     "probability": 0.9943932998110413
+    },
+    {
+     "effect": 0.05,
+     "probability": 0.9999999999998092
+    }
+   ]
+  }
+ ],
+ "confirmation_seeds": [
+  4200000,
+  4201000,
+  4202000,
+  4203000,
+  4204000,
+  4205000,
+  4206000,
+  4207000,
+  4208000,
+  4209000,
+  4210000,
+  4211000,
+  4212000,
+  4213000,
+  4214000,
+  4215000
+ ]
+}

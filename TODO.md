@@ -4,7 +4,7 @@ Last updated 2026-12-03
 
 ## Resume here
 
-**Checkpoint G is complete. Task 91, the first task in Phase VII, is next and has not started.** The review records which choices and consequences can be checked in games, motor control and forecasting, and how to ask a controller for a choice from a limited set of commands. [Checkpoint G review](CHECKPOINT_G.md) · [Phase VI findings](PHASE_VI.md) · [Data and reproduction](experiments/phase_vi/README.md)
+**Checkpoint H is complete. Phase VIII begins with Task 100, which has not started.** The review records which observations can support copying a decision, predicting a changed choice and estimating consequences across the tested domains. [Checkpoint H review](CHECKPOINT_H.md) · [Phase VII results](PHASE_VII.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -55,13 +55,13 @@ D(S_P, h, C)               declared decoder producing behavior
 R(P, contract, seed)       recovery procedure returning a ValueArtifact
 ```
 
-A `policy` is therefore any history-to-action transducer: a tabular controller, MLP, time-series forecaster, robot controller, autoregressive language model, tool-using agent, or another bounded decision procedure. For large or continuous output spaces, `C(h)` may be a generated candidate set and the primary universal object will usually be action/continuation value `Q(h,a)` or energy rather than a scalar state value alone.
+A policy maps an observed history to an action or action distribution. The supported interfaces include board-game players, controllers, forecasters, token generators and a tool-using agent. For large or continuous output spaces, `C(h)` may be a generated candidate set. An action score keeps the candidate and its history visible. Claims about choices outside that set require evidence of coverage. [Scope by interface](CHECKPOINT_H.md)
 
 A `ValueArtifact` must eventually contain not only a trained network, but also its decoder, normalization, recovery contract, supported domain, provenance, uncertainty/repeated-run information, and evaluation results.
 
 ## High-level theses
 
-### PV-H1 — Universal value-form representation
+### PV-H1 — Exact value representations under stated decoders
 
 For broad policy classes, an exact value-like representation exists after fixing a decoder and minimal structure on the action space.
 
@@ -113,7 +113,7 @@ where `S` is the move score, `mu` gives the base weights and `T` is a positive t
 
 The same conceptual interface—history, candidates, policy access, counterfactual query family, decoder, normalization, and evaluation semantics—should apply across discrete games, continuous controllers, forecasting models, autoregressive sequence models, and agents, even when the concrete recovery algorithm differs.
 
-**Research route:** build adapters in increasing difficulty and publish a capability matrix specifying which semantics are supported under black-box, probability/logit, rollout, and white-box access.
+**Evidence:** the checkpoint relates ordinary choices, pair queries, samples, numerical scores, observed consequences and internal access to the meanings each can support. [Capabilities and remaining scope](CHECKPOINT_H.md)
 
 ### PV-H7 — External value recovery can become a neural interpretability program
 
@@ -701,47 +701,57 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 # Phase VII — Autoregressive models, LLMs, and agents
 
-- [ ] **91. Formalize autoregressive generation as a policy over histories.**
+- [x] **91. Formalize autoregressive generation as a policy over histories.**
+  - Completed 2026-12-03. Defined next-token scores, complete-output probabilities, outcome values, and tool returns, with explicit stopping, censoring, restriction and omitted mass. [Definitions and counterexample](formalism/sequence_policies.md)
   - Treat tokens, structured outputs, or tool calls as actions and continuations as reachable states.
   - Distinguish token score, sequence score, outcome value, and agent return.
   - **Done when:** the notation handles finite candidate sets and open-ended generation.
 
-- [ ] **92. Build a tiny autoregressive sequence-model fixture.**
+- [x] **92. Build a tiny autoregressive sequence-model fixture.**
+  - Completed 2026-12-03. Defined a frozen four-color generator. All 160 decision histories of the fixed example recover their exact rational token probabilities, and every complete-output law sums to one. [Source](src/policy_value_isomorph/sequence_policy.py) · [Exact fixtures](tests/test_sequence_policy.py)
   - Train or define a small inspectable model where logits and exact sequence probabilities are available.
   - **Done when:** token-level value-form round trips are exact.
 
-- [ ] **93. Recover value from black-box deterministic decoding.**
+- [x] **93. Recover value from black-box deterministic decoding.**
+  - Completed 2026-12-03. Compared favorite-only observation on one or two wordings, all token pairs, repeated draws and native probability targets on withheld requests. Sixteen fresh original rules supplied the planned paired comparison. [Observation channels](experiments/phase_vii/PROTOCOL.md) · [Measurements](experiments/phase_vii/access/summary.json)
   - Use constrained candidate sets, prompt/history perturbations, repeated sampling where available, and distillation.
   - **Done when:** the limits and gains of each access mode are experimentally separated.
 
-- [ ] **94. Recover and compare sequence/trajectory values.**
+- [x] **94. Recover and compare sequence/trajectory values.**
+  - Completed 2026-12-03. Compared fitted token products, direct continuation rankings, native sequence probabilities and a declared whole-output reward with explicit continuation. [Observations and uncertainty](experiments/phase_vii/trajectory/summary.json) · [Distinct-choice fixture](tests/test_sequence_outcomes.py)
   - Compare cumulative log score, learned continuation ranking, and declared outcome/return value.
   - **Done when:** token and trajectory semantics are not conflated.
 
-- [ ] **95. Run repeated-recovery stability experiments for sequence models.**
+- [x] **95. Run repeated-recovery stability experiments for sequence models.**
+  - Completed 2026-12-03. Crossed two candidate menus with two initializations per split. Measured complete-output and token rankings, distribution distances and synonymous-prompt neighborhoods, retaining all cells and their variance decomposition. [Design](experiments/phase_vii/stability/design.json) · [Results](experiments/phase_vii/stability/summary.json)
   - Measure token ordering, sequence ranking, local semantic neighborhoods, and generated-distribution agreement.
   - **Done when:** candidate-generation variance is separated from value-model variance.
 
-- [ ] **96. Add an optional small open-weight LLM adapter.**
+- [x] **96. Add an optional small open-weight LLM adapter.**
+  - Completed 2026-12-03. Exercised a pinned 134,515,008-parameter text model locally on 32 prompts. Recorded full-vocabulary probabilities of the offered letters, raw scores, ordinary choices and draws, all pairwise choices and fresh replies after removing the favorite. [Adapter](src/policy_value_isomorph/language_adapter.py) · [Per-prompt records](experiments/phase_vii/language.json)
   - Prefer a model small enough for reproducible local experiments; make `transformers` an optional dependency.
   - **Done when:** logits/probabilities, constrained candidates, and black-box-like modes can all be exercised.
 
-- [ ] **97. Add a tool-using agent adapter.**
+- [x] **97. Add a tool-using agent adapter.**
+  - Completed 2026-12-03. Enumerated all 48 history-call entries of a two-cell lookup task. The original sees only returned observations. The atlas records exact choice probabilities, tool costs and returns under two rules for finishing. [Calls and transitions](src/policy_value_isomorph/lookup_agent.py) · [Full atlas](experiments/phase_vii/agent_atlas.json)
   - Represent tool calls and structured arguments as actions, with explicit environment transition and outcome contracts.
   - **Done when:** one small agent task yields a value atlas over alternative calls and continuations.
 
-- [ ] **98. Test value-derived sampling and intervention on language/agent policies.**
+- [x] **98. Test value-derived sampling and intervention on language/agent policies.**
+  - Completed 2026-12-03. Measured how temperature, score spacing, removal and wording affected original-move prediction, sampled-output probabilities and task outcomes. Compared two fixed language prompt panels and all four tool requests, alongside independent fits of the synthetic generator. [Fixed panels](experiments/phase_vii/interventions.json) · [Repeated fits](experiments/phase_vii/sampling/summary.json)
   - Compare temperature families, alternative ranking, action removal, prompt perturbation, and downstream outcome effects.
   - **Done when:** value-based stochastic completion is tested outside board games.
 
-- [ ] **99. Produce the sequence/agent portability report.**
+- [x] **99. Produce the sequence/agent portability report.**
+  - Completed 2026-12-03. Published the sequence and tool-agent report, including the cost of access, an equal-query experiment, held-out choice predictions, examples of fit errors, and a construction with identical deterministic choices and different random outputs. [Plain-language report](PHASE_VII.md) · [Measurements and reproduction](experiments/phase_vii/README.md)
   - Include access requirements, compute costs, failure modes, and a direct comparison with native logits when available.
   - Report distributional fidelity, downstream task score, and held-out interpretive predictions separately. Identify where the game-based choice of formulation transfers.
   - **Done when:** the report gives the measured error, cost and coverage in each policy class and states the resulting scope of PV-H6.
 
 ## Checkpoint H — General policy-to-value adjudication
 
-- [ ] Evaluate the original broad objective: what method family, rather than one monolithic algorithm, now transforms arbitrary policy interfaces into declared value forms? Publish the supported adapter/semantics matrix and prune unsupported universality language.
+- [x] Evaluate how far a common family of methods turns observations from the tested policy interfaces into scores with a declared meaning. Publish the supported adapter and score meanings and scope claims to their evidence.
+  - Completed 2026-12-03. Reviewed the sequence and tool studies against the game, control and forecasting evidence. The full-vocabulary replay quantified the probability excluded by the four-answer menus even when all pairwise replacement predictions matched. Updated the representation claim and left Task 100 unopened. [Decision and capabilities](CHECKPOINT_H.md) · [Replay](scripts/review_checkpoint_h.py)
 
 ---
 

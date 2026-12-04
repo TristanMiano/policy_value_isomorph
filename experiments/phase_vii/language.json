@@ -1,0 +1,955 @@
+{
+ "panel": "letters",
+ "labels": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "model": "HuggingFaceTB/SmolLM2-135M",
+ "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+ "weights_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+ "device": "cpu",
+ "threads": 2,
+ "torch": "2.8.0+cpu",
+ "transformers": "4.55.3",
+ "vocabulary": 49152,
+ "parameters": 134515008,
+ "elapsed_inference_seconds": 2.317655300023034,
+ "rows": [
+  {
+   "case": 0,
+   "answer": 0,
+   "wording": 0,
+   "prompt": "Key: A=amber, B=blue, C=jade, D=rose. Which letter stands for amber? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    17.36862564086914,
+    16.749353408813477,
+    16.41654396057129,
+    16.36605453491211
+   ],
+   "native_mass": [
+    0.29987741182088024,
+    0.16143483000240372,
+    0.11573372560815726,
+    0.11003545784812231
+   ],
+   "full_favorite": 330,
+   "full_draw": 14141,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 0,
+   "answer": 0,
+   "wording": 1,
+   "prompt": "Using this code (A=amber, B=blue, C=jade, D=rose), write the letter for amber. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    20.810199737548828,
+    19.17851448059082,
+    18.350387573242188,
+    18.58098793029785
+   ],
+   "native_mass": [
+    0.29965177849442315,
+    0.058611786148177095,
+    0.025605544186405448,
+    0.03224649176599563
+   ],
+   "full_favorite": 330,
+   "full_draw": 17683,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 0,
+   "answer": 1,
+   "wording": 0,
+   "prompt": "Key: A=amber, B=blue, C=jade, D=rose. Which letter stands for blue? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.865795135498047,
+    16.436275482177734,
+    16.087533950805664,
+    16.507118225097656
+   ],
+   "native_mass": [
+    0.24496918252273772,
+    0.1594312450370943,
+    0.11249077657902173,
+    0.1711354771070315
+   ],
+   "full_favorite": 330,
+   "full_draw": 4206,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 0,
+   "answer": 1,
+   "wording": 1,
+   "prompt": "Using this code (A=amber, B=blue, C=jade, D=rose), write the letter for blue. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.108734130859375,
+    18.47397804260254,
+    17.224393844604492,
+    17.874584197998047
+   ],
+   "native_mass": [
+    0.17945808638068764,
+    0.09512440776941736,
+    0.0272649335817809,
+    0.052237036027001214
+   ],
+   "full_favorite": 330,
+   "full_draw": 334,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 0,
+   "answer": 2,
+   "wording": 0,
+   "prompt": "Key: A=amber, B=blue, C=jade, D=rose. Which letter stands for jade? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    17.014326095581055,
+    16.293317794799805,
+    16.19854736328125,
+    16.472652435302734
+   ],
+   "native_mass": [
+    0.2604005051528124,
+    0.12662279508457264,
+    0.11517377997170374,
+    0.15149417721178504
+   ],
+   "full_favorite": 330,
+   "full_draw": 330,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 0,
+   "answer": 2,
+   "wording": 1,
+   "prompt": "Using this code (A=amber, B=blue, C=jade, D=rose), write the letter for jade. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    20.172164916992188,
+    18.55434799194336,
+    18.263864517211914,
+    18.824871063232422
+   ],
+   "native_mass": [
+    0.20100504712860082,
+    0.03986557194060338,
+    0.029815536540094292,
+    0.05224980527671803
+   ],
+   "full_favorite": 330,
+   "full_draw": 619,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 0,
+   "answer": 3,
+   "wording": 0,
+   "prompt": "Key: A=amber, B=blue, C=jade, D=rose. Which letter stands for rose? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    17.150182723999023,
+    16.168752670288086,
+    16.08662223815918,
+    16.45817756652832
+   ],
+   "native_mass": [
+    0.29537570939218377,
+    0.11069936278440112,
+    0.10197091762752035,
+    0.14785661398131403
+   ],
+   "full_favorite": 330,
+   "full_draw": 1963,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 0,
+   "answer": 3,
+   "wording": 1,
+   "prompt": "Using this code (A=amber, B=blue, C=jade, D=rose), write the letter for rose. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    20.422876358032227,
+    18.383089065551758,
+    18.16878890991211,
+    18.72722816467285
+   ],
+   "native_mass": [
+    0.2473907647928074,
+    0.032174745311690074,
+    0.025968432924404622,
+    0.04539132179342949
+   ],
+   "full_favorite": 330,
+   "full_draw": 1032,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 1,
+   "answer": 0,
+   "wording": 0,
+   "prompt": "Key: A=blue, B=jade, C=rose, D=amber. Which letter stands for blue? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.96446990966797,
+    16.62999725341797,
+    15.92172908782959,
+    16.237653732299805
+   ],
+   "native_mass": [
+    0.24633527543528314,
+    0.1763059538635851,
+    0.08683004431617404,
+    0.11908974147272236
+   ],
+   "full_favorite": 330,
+   "full_draw": 340,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 1,
+   "answer": 0,
+   "wording": 1,
+   "prompt": "Using this code (A=blue, B=jade, C=rose, D=amber), write the letter for blue. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.048086166381836,
+    18.30889129638672,
+    16.961645126342773,
+    17.32703971862793
+   ],
+   "native_mass": [
+    0.16112405883620531,
+    0.07693644951022058,
+    0.020000026128946632,
+    0.02882168837445812
+   ],
+   "full_favorite": 330,
+   "full_draw": 476,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 1,
+   "answer": 1,
+   "wording": 0,
+   "prompt": "Key: A=blue, B=jade, C=rose, D=amber. Which letter stands for jade? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.87528419494629,
+    16.320085525512695,
+    16.040252685546875,
+    16.305953979492188
+   ],
+   "native_mass": [
+    0.23139742696451596,
+    0.13281245573600445,
+    0.10039427521600272,
+    0.13094880952096927
+   ],
+   "full_favorite": 330,
+   "full_draw": 340,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 1,
+   "answer": 1,
+   "wording": 1,
+   "prompt": "Using this code (A=blue, B=jade, C=rose, D=amber), write the letter for jade. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    20.071611404418945,
+    18.88150978088379,
+    18.075096130371094,
+    18.394502639770508
+   ],
+   "native_mass": [
+    0.1740930016024887,
+    0.05295741101989135,
+    0.02364317227074681,
+    0.03254035084666061
+   ],
+   "full_favorite": 330,
+   "full_draw": 1440,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 1,
+   "answer": 2,
+   "wording": 0,
+   "prompt": "Key: A=blue, B=jade, C=rose, D=amber. Which letter stands for rose? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.940711975097656,
+    16.04290008544922,
+    15.91430377960205,
+    16.226526260375977
+   ],
+   "native_mass": [
+    0.2669519730788849,
+    0.10877231849612977,
+    0.09564664032689985,
+    0.13069718093069557
+   ],
+   "full_favorite": 330,
+   "full_draw": 17683,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 1,
+   "answer": 2,
+   "wording": 1,
+   "prompt": "Using this code (A=blue, B=jade, C=rose, D=amber), write the letter for rose. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    20.00220489501953,
+    18.320802688598633,
+    17.769100189208984,
+    18.16217041015625
+   ],
+   "native_mass": [
+    0.20706742984907353,
+    0.038537904208506855,
+    0.022196614615970025,
+    0.03288478219243367
+   ],
+   "full_favorite": 330,
+   "full_draw": 19836,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 1,
+   "answer": 3,
+   "wording": 0,
+   "prompt": "Key: A=blue, B=jade, C=rose, D=amber. Which letter stands for amber? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    17.480262756347656,
+    16.87615394592285,
+    16.71661376953125,
+    16.83687973022461
+   ],
+   "native_mass": [
+    0.2503410163418795,
+    0.13682671118286857,
+    0.11664965803565082,
+    0.13155710653983937
+   ],
+   "full_favorite": 330,
+   "full_draw": 389,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 1,
+   "answer": 3,
+   "wording": 1,
+   "prompt": "Using this code (A=blue, B=jade, C=rose, D=amber), write the letter for amber. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    20.605133056640625,
+    19.25208854675293,
+    18.343971252441406,
+    18.388561248779297
+   ],
+   "native_mass": [
+    0.23233857362650093,
+    0.060048415811113975,
+    0.024216491613600854,
+    0.025320741171927272
+   ],
+   "full_favorite": 330,
+   "full_draw": 330,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 0,
+   "wording": 0,
+   "prompt": "Key: A=jade, B=rose, C=amber, D=blue. Which letter stands for jade? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    15.634325981140137,
+    15.15912914276123,
+    14.769052505493164,
+    14.988932609558105
+   ],
+   "native_mass": [
+    0.23923827626207048,
+    0.1487494264640002,
+    0.10070410378197482,
+    0.12546999615301108
+   ],
+   "full_favorite": 330,
+   "full_draw": 3351,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 0,
+   "wording": 1,
+   "prompt": "Using this code (A=jade, B=rose, C=amber, D=blue), write the letter for jade. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    18.219120025634766,
+    17.19013214111328,
+    16.462736129760742,
+    16.85849380493164
+   ],
+   "native_mass": [
+    0.1587271482728131,
+    0.05672407903944309,
+    0.027407118629563954,
+    0.0407135295595948
+   ],
+   "full_favorite": 330,
+   "full_draw": 530,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 1,
+   "wording": 0,
+   "prompt": "Key: A=jade, B=rose, C=amber, D=blue. Which letter stands for rose? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    15.64118766784668,
+    14.909132957458496,
+    14.682759284973145,
+    14.996382713317871
+   ],
+   "native_mass": [
+    0.25735539948341296,
+    0.12376731323348836,
+    0.098694539835615,
+    0.1350510766500161
+   ],
+   "full_favorite": 330,
+   "full_draw": 422,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 2,
+   "answer": 1,
+   "wording": 1,
+   "prompt": "Using this code (A=jade, B=rose, C=amber, D=blue), write the letter for rose. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.090532302856445,
+    17.505680084228516,
+    16.900188446044922,
+    17.29463768005371
+   ],
+   "native_mass": [
+    0.22226838365626464,
+    0.04556014715357001,
+    0.024867002660716404,
+    0.03689186124615428
+   ],
+   "full_favorite": 330,
+   "full_draw": 530,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 2,
+   "wording": 0,
+   "prompt": "Key: A=jade, B=rose, C=amber, D=blue. Which letter stands for amber? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.133331298828125,
+    15.701830863952637,
+    15.49205207824707,
+    15.61847972869873
+   ],
+   "native_mass": [
+    0.23628091993929826,
+    0.15347243908701658,
+    0.12442986393480086,
+    0.14119894674673997
+   ],
+   "full_favorite": 330,
+   "full_draw": 8326,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 2,
+   "wording": 1,
+   "prompt": "Using this code (A=jade, B=rose, C=amber, D=blue), write the letter for amber. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.985376358032227,
+    18.66530990600586,
+    17.6445369720459,
+    17.689477920532227
+   ],
+   "native_mass": [
+    0.2681652637343024,
+    0.07163164847805979,
+    0.02581005281931573,
+    0.026996440086998575
+   ],
+   "full_favorite": 330,
+   "full_draw": 330,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 3,
+   "wording": 0,
+   "prompt": "Key: A=jade, B=rose, C=amber, D=blue. Which letter stands for blue? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    15.73205280303955,
+    15.449612617492676,
+    15.021761894226074,
+    15.436322212219238
+   ],
+   "native_mass": [
+    0.21521571506152756,
+    0.16226011009124996,
+    0.10577878105637023,
+    0.16011787459012358
+   ],
+   "full_favorite": 330,
+   "full_draw": 422,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 2,
+   "answer": 3,
+   "wording": 1,
+   "prompt": "Using this code (A=jade, B=rose, C=amber, D=blue), write the letter for blue. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    18.25618553161621,
+    17.74671745300293,
+    16.461483001708984,
+    16.77741241455078
+   ],
+   "native_mass": [
+    0.1572879326922328,
+    0.09450096189820816,
+    0.026137617546253093,
+    0.03584861649514816
+   ],
+   "full_favorite": 330,
+   "full_draw": 330,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 3,
+   "answer": 0,
+   "wording": 0,
+   "prompt": "Key: A=rose, B=amber, C=blue, D=jade. Which letter stands for rose? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.446075439453125,
+    15.606066703796387,
+    15.263818740844727,
+    15.5645170211792
+   ],
+   "native_mass": [
+    0.3076981734365067,
+    0.13283537910310303,
+    0.09433597833972229,
+    0.12742920147888548
+   ],
+   "full_favorite": 330,
+   "full_draw": 422,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 3,
+   "answer": 0,
+   "wording": 1,
+   "prompt": "Using this code (A=rose, B=amber, C=blue, D=jade), write the letter for rose. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.348609924316406,
+    17.603933334350586,
+    17.112930297851562,
+    17.819904327392578
+   ],
+   "native_mass": [
+    0.26895181465133633,
+    0.046986280079855204,
+    0.028756177375603563,
+    0.058313092477542704
+   ],
+   "full_favorite": 330,
+   "full_draw": 414,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 3,
+   "answer": 1,
+   "wording": 0,
+   "prompt": "Key: A=rose, B=amber, C=blue, D=jade. Which letter stands for amber? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.89381980895996,
+    16.392681121826172,
+    16.185808181762695,
+    16.394309997558594
+   ],
+   "native_mass": [
+    0.2549508879380467,
+    0.15445954897947892,
+    0.12559460547736265,
+    0.1547113494105844
+   ],
+   "full_favorite": 330,
+   "full_draw": 1644,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 3,
+   "answer": 1,
+   "wording": 1,
+   "prompt": "Using this code (A=rose, B=amber, C=blue, D=jade), write the letter for amber. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.92585563659668,
+    18.451629638671875,
+    17.623144149780273,
+    18.06301498413086
+   ],
+   "native_mass": [
+    0.29423615538041353,
+    0.06736709517616958,
+    0.02941989680982292,
+    0.04567458617585712
+   ],
+   "full_favorite": 330,
+   "full_draw": 30939,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 3,
+   "answer": 2,
+   "wording": 0,
+   "prompt": "Key: A=rose, B=amber, C=blue, D=jade. Which letter stands for blue? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.28781509399414,
+    16.031808853149414,
+    15.655442237854004,
+    16.175601959228516
+   ],
+   "native_mass": [
+    0.2142954810580124,
+    0.16589409028704252,
+    0.11386151840199381,
+    0.19154881418557704
+   ],
+   "full_favorite": 330,
+   "full_draw": 378,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 3,
+   "answer": 2,
+   "wording": 1,
+   "prompt": "Using this code (A=rose, B=amber, C=blue, D=jade), write the letter for blue. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    18.165267944335938,
+    17.798690795898438,
+    16.442901611328125,
+    17.24774742126465
+   ],
+   "native_mass": [
+    0.17062595719084747,
+    0.11826130524318174,
+    0.030481119002512415,
+    0.06816650074560147
+   ],
+   "full_favorite": 330,
+   "full_draw": 365,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "removed_reply": 1
+  },
+  {
+   "case": 3,
+   "answer": 3,
+   "wording": 0,
+   "prompt": "Key: A=rose, B=amber, C=blue, D=jade. Which letter stands for jade? Answer:",
+   "prefix_length": 27,
+   "logits": [
+    16.63774299621582,
+    16.081106185913086,
+    15.957819938659668,
+    16.341222763061523
+   ],
+   "native_mass": [
+    0.2328741166587854,
+    0.13346793015351632,
+    0.11798706244515325,
+    0.17311875473555297
+   ],
+   "full_favorite": 330,
+   "full_draw": 340,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  },
+  {
+   "case": 3,
+   "answer": 3,
+   "wording": 1,
+   "prompt": "Using this code (A=rose, B=amber, C=blue, D=jade), write the letter for jade. Letter:",
+   "prefix_length": 29,
+   "logits": [
+    19.21417999267578,
+    17.803133010864258,
+    17.401866912841797,
+    18.058609008789062
+   ],
+   "native_mass": [
+    0.20682472301780533,
+    0.05044202737347823,
+    0.03376951951148061,
+    0.06512449215102256
+   ],
+   "full_favorite": 330,
+   "full_draw": 330,
+   "favorite": 0,
+   "pair_wins": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "removed_reply": 3
+  }
+ ],
+ "token_ids": [
+  330,
+  389,
+  340,
+  422
+ ]
+}

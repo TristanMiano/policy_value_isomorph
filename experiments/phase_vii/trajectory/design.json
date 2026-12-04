@@ -1,0 +1,62 @@
+{
+ "pilot_blocks": 8,
+ "confirmation_blocks": 16,
+ "contrasts": [
+  {
+   "method": "joint_counts",
+   "reference": "token_product",
+   "endpoint": "joint_tv",
+   "target_half_width": 0.025,
+   "pilot_sd": 0.01881789919106268,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.010027350669792925,
+   "power": [
+    {
+     "effect": 0.025,
+     "probability": 0.9953380831259745
+    },
+    {
+     "effect": 0.05,
+     "probability": 0.9999999999999273
+    }
+   ]
+  },
+  {
+   "method": "outcome",
+   "reference": "token_product",
+   "endpoint": "task_points",
+   "target_half_width": 0.1,
+   "pilot_sd": 0.14887740267342695,
+   "proposed_blocks": 16,
+   "expected_half_width": 0.07933116806808205,
+   "power": [
+    {
+     "effect": 0.1,
+     "probability": 0.5867139168738044
+    },
+    {
+     "effect": 0.2,
+     "probability": 0.9960176801446308
+    }
+   ]
+  }
+ ],
+ "confirmation_seeds": [
+  5200000,
+  5201000,
+  5202000,
+  5203000,
+  5204000,
+  5205000,
+  5206000,
+  5207000,
+  5208000,
+  5209000,
+  5210000,
+  5211000,
+  5212000,
+  5213000,
+  5214000,
+  5215000
+ ]
+}
