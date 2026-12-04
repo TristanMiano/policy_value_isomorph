@@ -1,10 +1,10 @@
 # Policy–Value Isomorph Research Program — TODO
 
-Last updated 2026-11-23
+Last updated 2026-12-03
 
 ## Resume here
 
-**Checkpoint F is complete. Task 83, the first task of Phase VI, is next and has not started.** Release the first empirical report and reproducible benchmark for tic-tac-toe, Connect Four and 4×4 Reversi before extending the study to other domains. The review measures games won, moves copied and choices predicted when the favorite is removed. [Checkpoint F review](CHECKPOINT_F.md) · [Three-game research report](PHASE_V.md) · [Diagnosis and perfect-fit controls](AGREEMENT_DIAGNOSIS.md)
+**Phase VI is in progress.** Checkpoint F released the first empirical report and reproducible benchmark for tic-tac-toe, Connect Four and 4×4 Reversi. [Checkpoint F review](CHECKPOINT_F.md) · [Three-game research report](PHASE_V.md) · [Diagnosis and perfect-fit controls](AGREEMENT_DIAGNOSIS.md)
 
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
@@ -651,7 +651,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
 
 # Phase VI — Continuous controllers and time-series policies
 
-- [ ] **83. Generalize adapters to history-based and continuous-action policies.**
+- [x] **83. Generalize adapters to history-based and continuous-action policies.**
+  - Completed 2026-12-03. A bounded action adapter keeps the full observation and action history and samples finite menus on demand. The round-trip fixture reconstructs a history-dependent decision and checks distances and bounds. [Adapter](src/policy_value_isomorph/continuous_adapter.py) · [Fixture](tests/test_continuous_adapter.py)
   - Add metric actions, candidate samplers, action bounds, and trajectory histories without forcing finite enumeration.
   - **Done when:** discrete adapters remain unchanged and a continuous toy fixture round-trips.
 
