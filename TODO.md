@@ -737,7 +737,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Represent tool calls and structured arguments as actions, with explicit environment transition and outcome contracts.
   - **Done when:** one small agent task yields a value atlas over alternative calls and continuations.
 
-- [ ] **98. Test value-derived sampling and intervention on language/agent policies.**
+- [x] **98. Test value-derived sampling and intervention on language/agent policies.**
+  - Completed 2026-12-03. Measured how temperature, score spacing, removal and wording affected original-move prediction, sampled-output probabilities and task outcomes. Compared two fixed language prompt panels and all four tool requests, alongside independent fits of the synthetic generator. [Fixed panels](experiments/phase_vii/interventions.json) · [Repeated fits](experiments/phase_vii/sampling/summary.json)
   - Compare temperature families, alternative ranking, action removal, prompt perturbation, and downstream outcome effects.
   - **Done when:** value-based stochastic completion is tested outside board games.
 

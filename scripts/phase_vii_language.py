@@ -49,16 +49,34 @@ def prompts():
             yield rotation,answer,1,f"Using this code ({key}), write the letter for {color}. Letter:"
 
 
+def color_word_prompts():
+    cases = (
+        (0, "On a clear day, the color of the sky is", "A cloudless daytime sky usually looks"),
+        (0, "A typical sapphire gemstone is deep", "The usual color of a sapphire is"),
+        (1, "The color of healthy grass is", "A freshly watered lawn usually looks"),
+        (1, "An emerald gemstone is usually", "The characteristic color of an emerald is"),
+        (2, "A ripe tomato is usually bright", "The typical color of a ripe tomato is"),
+        (2, "In America, a stop sign is painted", "The background color of a US stop sign is"),
+        (3, "The peel of a ripe banana is usually", "Most ripe bananas have a peel that is"),
+        (3, "A ripe lemon is usually bright", "The typical color of a lemon peel is"),
+    )
+    for case,(answer,first,second) in enumerate(cases):
+        for wording,prompt in enumerate((first,second)):
+            yield case,answer,wording,prompt
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--local-path")
-    parser.add_argument("--output",type=Path,default=OUT)
+    parser.add_argument("--panel",choices=("letters","colors"),default="letters")
+    parser.add_argument("--output",type=Path)
     args=parser.parse_args()
     torch.set_num_threads(2)
     if args.local_path:
         verify_local_snapshot(Path(args.local_path))
     engine=LanguageWeights.load(args.local_path)
-    letters=[engine.prefix(" "+letter) for letter in "ABCD"]
+    labels=tuple("ABCD") if args.panel=="letters" else ("blue","green","red","yellow")
+    letters=[engine.prefix(" "+label) for label in labels]
     if any(len(token)!=1 for token in letters) or len(set(letters))!=4:
         raise ValueError("the four answer labels must each be a distinct single token")
     ids=tuple(token[0] for token in letters)
@@ -66,7 +84,8 @@ def main():
     observations=[]
     rng=Random(9696)
     start=perf_counter()
-    for rotation,answer,wording,prompt in prompts():
+    examples=prompts() if args.panel=="letters" else color_word_prompts()
+    for case,answer,wording,prompt in examples:
         prefix=engine.prefix(prompt)
         raw=native.logits(prefix)
         distribution=native.probabilities(prefix)
@@ -75,12 +94,13 @@ def main():
         for a,b in combinations(ids,2):
             rank_wins[ids.index(choices.constrained(prefix,(a,b)))]+=1
         remaining=tuple(token for token in ids if token!=first)
-        observations.append(dict(rotation=rotation,answer=answer,wording=wording,prompt=prompt,
+        observations.append(dict(case=case,answer=answer,wording=wording,prompt=prompt,
             prefix_length=len(prefix),logits=raw[list(ids)].tolist(),native_mass=distribution[list(ids)].tolist(),
             full_favorite=choices.action(prefix),full_draw=samples.sample(prefix,rng),
             favorite=ids.index(first),pair_wins=rank_wins,
             removed_reply=ids.index(choices.constrained(prefix,remaining))))
-    save(args.output,dict(model=MODEL_ID,revision=REVISION,weights_sha256=WEIGHTS_SHA256,device="cpu",threads=2,
+    output=args.output or (OUT if args.panel=="letters" else OUT.with_name("language_colors.json"))
+    save(output,dict(panel=args.panel,labels=labels,model=MODEL_ID,revision=REVISION,weights_sha256=WEIGHTS_SHA256,device="cpu",threads=2,
         torch=torch.__version__,transformers=transformers.__version__,vocabulary=len(raw),
         parameters=sum(v.numel() for v in engine.model.parameters()),letter_ids=ids,
         elapsed_inference_seconds=perf_counter()-start,rows=observations))

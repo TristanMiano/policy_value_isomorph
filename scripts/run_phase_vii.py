@@ -7,6 +7,7 @@ from run_phase_vi import block_metrics, design, save, summarize
 from policy_value_isomorph.token_recovery import access_block
 from policy_value_isomorph.sequence_outcomes import trajectory_block
 from policy_value_isomorph.sequence_stability import stability_block
+from policy_value_isomorph.sequence_sampling import sampling_block
 
 OUT = Path(__file__).resolve().parents[1] / "experiments" / "phase_vii"
 STUDIES = {
@@ -18,6 +19,9 @@ STUDIES = {
     "stability": (stability_block,6100000,"vary_fit",[
         ("vary_menu","vary_fit","generated_tv",.035),
         ("vary_menu","vary_fit","sequence_order_disagreement",.035)]),
+    "sampling": (sampling_block,7100000,"pairs_1",[
+        ("pairs_0.5","pairs_1","task_points",.025),
+        ("pairs_1","draws_1","sequence_tv",.025)]),
 }
 
 
