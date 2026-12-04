@@ -1,0 +1,29 @@
+{
+ "block": 130,
+ "partition": 0,
+ "source_start": 1,
+ "frozen_weights": {
+  "ordinary/b130_s0_i1/choice64_640.npz": "ec7c23525a2328198de0305c3ddf6765ef146d212c8b600098d167d2d195606f",
+  "ordinary/b130_s0_i1/common64_384.npz": "dd231a595eef35eb25679eca844745486e1c42e44ecd96b1044d56877ab1b7d2",
+  "ordinary/b130_s0_i1/exchange64_384.npz": "aac89550469304da2edce946b0cf972c68e772da2c6896feb7629e9e5724d137",
+  "ordinary/b130_s0_i1/joint64_640.npz": "3599d02c3387cee51445a58fe01c9fdd910dc302e8d6dc093426858f9934967d",
+  "ordinary/b130_s0_i1/online64_384.npz": "758985636bc1ae97e02f3bd37cececca58e4d672f077a336ee072c934a172a77",
+  "ordinary/b130_s0_i1/q64_1280.npz": "754effac7b5cee707924141bb5361fb2b654cf8557274dbc0db40156bc1ee9d2",
+  "ordinary/b130_s0_i1/q64_256.npz": "c22aef9efe7402deed4e54e9c79871b1790e969e9e16e99defca5c4e3f2d4063",
+  "ordinary/b130_s0_i1/q64_64.npz": "07a4010072e2496b1353611dbffb51077e07e1370242ae0f0b0f4600b2bf962c",
+  "ordinary/b130_s0_i1/q64_640.npz": "bb026c4a0f6e40fde2929ec9f832e2d7a9c5a10c7f905ab60ea2bb320116d574",
+  "ordinary/b130_s0_i1/q8_256.npz": "d0880a3057f1ec284aef635125243df9ec53740c6e960ae73dc39898aa4d028c",
+  "ordinary/b130_s0_i1/q8_64.npz": "94d4322b7376f3c886ecca87b4490e21ef56327b4644fb8d657b0dea8dc755bc",
+  "ordinary/b130_s0_i1/q8_640.npz": "faa598bb133aebd9384e02a5b924e73533f8cc3bc8fb72d35852120c44ba755c",
+  "ordinary/b130_s0_i1/reconstruct64_640.npz": "333448ee610b233c6bd1aed0a1e64a343a8109da4c8005e74f4a5fe2c5f08fce",
+  "ordinary/b130_s0_i1/shared64_640.npz": "da96561957bcae386e2d530c7ecc941e1a92764953a36e0752245c5db18efcfd",
+  "ordinary/b130_s0_i1/shared_equal64_10240.npz": "b5897d3eec695053eda3951117003f2afdd8de3f25c7fd219ca5b602fa46de36",
+  "ordinary/b130_s0_i1/shared_matched64_640.npz": "697afad770d925c10954e480a1cc4f941d31de12390c7ef205dca3e3d9f7ea11",
+  "nine/b130_s0_i1/q64_256.npz": "eb2fbb3f0ab5dcd5fb140961a23435b30cc5b2de76fb056bccf479479b3d2086",
+  "nine/b130_s0_i1/q64_64.npz": "aac7b940712147903c09ecab3f29ec5a3a352f7627452e8e83ec874451b3b636",
+  "nine/b130_s0_i1/q64_640.npz": "fad0accb91b702dd223da3179c2a55c5b98df73357ca8258eddf4ced9c651914"
+ },
+ "intermediate_labels_moved": 24,
+ "intermediate_labels": 128,
+ "reader_hashes": "recursive_confirm_hashes.json"
+}

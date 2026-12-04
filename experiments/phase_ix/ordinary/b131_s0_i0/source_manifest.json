@@ -1,0 +1,29 @@
+{
+ "block": 131,
+ "partition": 0,
+ "source_start": 0,
+ "frozen_weights": {
+  "ordinary/b131_s0_i0/choice64_640.npz": "b1a3a3d4a645b1d5bd1247269366783922c3ec443460e0884c9addc46674befa",
+  "ordinary/b131_s0_i0/common64_384.npz": "cdfd95042e9e47cd49a84406505fe12250a4bb7e9fa090893eab103535e38723",
+  "ordinary/b131_s0_i0/exchange64_384.npz": "b8b43a22461eae517e5276283f97e8ecb651369a6cf5a836136e3b50e83afe44",
+  "ordinary/b131_s0_i0/joint64_640.npz": "dfbb94e3d05e0e1da7dc5ed3697511b7ca7895551f3d1cfb0667ab24818c0822",
+  "ordinary/b131_s0_i0/online64_384.npz": "a9f0b0273a8cfa5706f5fe97fe224824f38bc6a588123f4d05b6b62fd1e075f9",
+  "ordinary/b131_s0_i0/q64_1280.npz": "4646c3a3767d318eb3c5293108994d1d3ab9912e528dc8b62d5be874c6bb8875",
+  "ordinary/b131_s0_i0/q64_256.npz": "10a8c36761ba449f2aea804f51cae6c04ffc05ed6f9f8f6649eb03f508c54aee",
+  "ordinary/b131_s0_i0/q64_64.npz": "435f24f620771ec47d574db30c8c74dad46ff49e1302da1be96b24787b89ca72",
+  "ordinary/b131_s0_i0/q64_640.npz": "6f56481a4f43db7f23092b2d485746c295aa13d22a52bda3cf997cedd6641620",
+  "ordinary/b131_s0_i0/q8_256.npz": "9c8695ac3a028d91fc99f1b52e68c2185726f8ad93a4283973a3837c593d3237",
+  "ordinary/b131_s0_i0/q8_64.npz": "4c612da4b2beb12eb06d5a3903c6579f638107b039a4b2d242c6c822970abbf9",
+  "ordinary/b131_s0_i0/q8_640.npz": "e841f9025bf930c78d1a01a3bd3d52ed4aa332d80b6af485d19dbd402967a83a",
+  "ordinary/b131_s0_i0/reconstruct64_640.npz": "fe52031ef51fdcea96a6a0f5164a8ff22707866ddf5fc60869f04116e9a3e421",
+  "ordinary/b131_s0_i0/shared64_640.npz": "343d5b5bb19cd2d39de144b3da9b36404c6f58880fa93e07d3ae048a89a4f13f",
+  "ordinary/b131_s0_i0/shared_equal64_10240.npz": "e10bc51195da578469f59579629db66cb701cd3c09c912939c4d820c96418964",
+  "ordinary/b131_s0_i0/shared_matched64_640.npz": "edb1a1bcba03894942ea73c5541cfc410a3811f8865430fd04d5cec6890a59ba",
+  "nine/b131_s0_i0/q64_256.npz": "efd9db27b0f998e7f96ed275d08ef343e7483deccfa22df0a539adef496851b5",
+  "nine/b131_s0_i0/q64_64.npz": "1759426b070335f488959d8c27f3c35060bce9207f8b9f690b9a6a48cbc83600",
+  "nine/b131_s0_i0/q64_640.npz": "790c44893fc1ea1798cba82b7802bd35a85d9978e26edeb8aea234f8b466d1d7"
+ },
+ "intermediate_labels_moved": 20,
+ "intermediate_labels": 128,
+ "reader_hashes": "recursive_confirm_hashes.json"
+}
