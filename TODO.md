@@ -656,7 +656,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Add metric actions, candidate samplers, action bounds, and trajectory histories without forcing finite enumeration.
   - **Done when:** discrete adapters remain unchanged and a continuous toy fixture round-trips.
 
-- [ ] **84. Add a lightweight continuous-control environment.**
+- [x] **84. Add a lightweight continuous-control environment.**
+  - Completed 2026-12-03. Implemented a bounded-torque pendulum and four controllers. A scripted feedback rule and an independently fitted neural copy can each issue a fixed command or sample a bounded random command. [Dynamics and training](src/policy_value_isomorph/pendulum.py) · [Physics and interface checks](tests/test_phase_vi_pendulum.py)
   - Start with a reproducible Gymnasium-class task such as Pendulum; avoid MuJoCo as the first dependency.
   - **Done when:** scripted and trained deterministic/stochastic controllers are available.
 
