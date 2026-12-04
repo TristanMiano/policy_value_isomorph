@@ -1,0 +1,3498 @@
+[
+ {
+  "seed": 6100000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6100100,
+    "init_seed": 6100102,
+    "menu_seed": 6100105,
+    "test": [
+     11,
+     1,
+     10,
+     15
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5388418112489621,
+      "token_order_disagreement": 0.4125,
+      "sequence_order_disagreement": 0.5177083333333333,
+      "wording_distance_change": 0.25404623764281065
+     },
+     "vary_fit": {
+      "generated_tv": 0.060701379099868065,
+      "token_order_disagreement": 0.05416666666666667,
+      "sequence_order_disagreement": 0.022916666666666665,
+      "wording_distance_change": 0.02995483281030266
+     },
+     "menu_main": {
+      "probability_variance": 0.0022347945428495856
+     },
+     "fit_main": {
+      "probability_variance": 3.3347645744902053e-05
+     },
+     "interaction": {
+      "probability_variance": 1.3343554448833587e-05
+     },
+     "total": {
+      "probability_variance": 0.002281485743043321
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.451236550891227,
+      "native_token_order_disagreement": 0.3333333333333333,
+      "native_sequence_order_disagreement": 0.43333333333333335,
+      "native_wording_distance_change": 0.28366532604212125,
+      "omitted_token_mass": 0.2576786968412855,
+      "same_support_token_tv": 0.06586489322392748
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10996596088725547,
+      "native_token_order_disagreement": 0.15833333333333333,
+      "native_sequence_order_disagreement": 0.16979166666666667,
+      "native_wording_distance_change": 0.07048596992871506
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6100100,
+    "init_seed": 6100103,
+    "menu_seed": 6100105,
+    "test": [
+     11,
+     1,
+     10,
+     15
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5416983992480203,
+      "token_order_disagreement": 0.4,
+      "sequence_order_disagreement": 0.5239583333333333,
+      "wording_distance_change": 0.2642805823894727
+     },
+     "vary_fit": {
+      "generated_tv": 0.060701379099868065,
+      "token_order_disagreement": 0.05416666666666667,
+      "sequence_order_disagreement": 0.022916666666666665,
+      "wording_distance_change": 0.02995483281030266
+     },
+     "menu_main": {
+      "probability_variance": 0.0022347945428495856
+     },
+     "fit_main": {
+      "probability_variance": 3.3347645744902053e-05
+     },
+     "interaction": {
+      "probability_variance": 1.3343554448833587e-05
+     },
+     "total": {
+      "probability_variance": 0.002281485743043321
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.44775924007687795,
+      "native_token_order_disagreement": 0.32916666666666666,
+      "native_sequence_order_disagreement": 0.43333333333333335,
+      "native_wording_distance_change": 0.31362015885242395,
+      "omitted_token_mass": 0.2576786968412855,
+      "same_support_token_tv": 0.06841621367358723
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.113826696003273,
+      "native_token_order_disagreement": 0.15416666666666667,
+      "native_sequence_order_disagreement": 0.184375,
+      "native_wording_distance_change": 0.059069726939730824
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6100100,
+    "init_seed": 6100102,
+    "menu_seed": 6100106,
+    "test": [
+     11,
+     1,
+     10,
+     15
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5388418112489621,
+      "token_order_disagreement": 0.4125,
+      "sequence_order_disagreement": 0.5177083333333333,
+      "wording_distance_change": 0.25404623764281065
+     },
+     "vary_fit": {
+      "generated_tv": 0.06710905375675234,
+      "token_order_disagreement": 0.041666666666666664,
+      "sequence_order_disagreement": 0.03125,
+      "wording_distance_change": 0.029422430609780753
+     },
+     "menu_main": {
+      "probability_variance": 0.0022347945428495856
+     },
+     "fit_main": {
+      "probability_variance": 3.3347645744902053e-05
+     },
+     "interaction": {
+      "probability_variance": 1.3343554448833587e-05
+     },
+     "total": {
+      "probability_variance": 0.002281485743043321
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4320784328395906,
+      "native_token_order_disagreement": 0.3375,
+      "native_sequence_order_disagreement": 0.4239583333333333,
+      "native_wording_distance_change": 0.3544513647981846,
+      "omitted_token_mass": 0.24876798987087706,
+      "same_support_token_tv": 0.06492236011324265
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10996596088725547,
+      "native_token_order_disagreement": 0.15833333333333333,
+      "native_sequence_order_disagreement": 0.16979166666666667,
+      "native_wording_distance_change": 0.07048596992871506
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6100100,
+    "init_seed": 6100103,
+    "menu_seed": 6100106,
+    "test": [
+     11,
+     1,
+     10,
+     15
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5416983992480203,
+      "token_order_disagreement": 0.4,
+      "sequence_order_disagreement": 0.5239583333333333,
+      "wording_distance_change": 0.2642805823894727
+     },
+     "vary_fit": {
+      "generated_tv": 0.06710905375675234,
+      "token_order_disagreement": 0.041666666666666664,
+      "sequence_order_disagreement": 0.03125,
+      "wording_distance_change": 0.029422430609780753
+     },
+     "menu_main": {
+      "probability_variance": 0.0022347945428495856
+     },
+     "fit_main": {
+      "probability_variance": 3.3347645744902053e-05
+     },
+     "interaction": {
+      "probability_variance": 1.3343554448833587e-05
+     },
+     "total": {
+      "probability_variance": 0.002281485743043321
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.430569745372076,
+      "native_token_order_disagreement": 0.3375,
+      "native_sequence_order_disagreement": 0.4239583333333333,
+      "native_wording_distance_change": 0.3492823085341496,
+      "omitted_token_mass": 0.24876798987087706,
+      "same_support_token_tv": 0.06828834268592995
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.113826696003273,
+      "native_token_order_disagreement": 0.15416666666666667,
+      "native_sequence_order_disagreement": 0.184375,
+      "native_wording_distance_change": 0.059069726939730824
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6100110,
+    "init_seed": 6100112,
+    "menu_seed": 6100115,
+    "test": [
+     4,
+     7,
+     2,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4166687101152617,
+      "token_order_disagreement": 0.3,
+      "sequence_order_disagreement": 0.40625,
+      "wording_distance_change": 0.1405271759158862
+     },
+     "vary_fit": {
+      "generated_tv": 0.07886266019493199,
+      "token_order_disagreement": 0.075,
+      "sequence_order_disagreement": 0.046875,
+      "wording_distance_change": 0.04126313676245218
+     },
+     "menu_main": {
+      "probability_variance": 0.0013480511588657453
+     },
+     "fit_main": {
+      "probability_variance": 5.488611469261339e-05
+     },
+     "interaction": {
+      "probability_variance": 1.7194969550982954e-05
+     },
+     "total": {
+      "probability_variance": 0.0014201322431093414
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.420132058266431,
+      "native_token_order_disagreement": 0.3625,
+      "native_sequence_order_disagreement": 0.39375,
+      "native_wording_distance_change": 0.32627136982338106,
+      "omitted_token_mass": 0.24671317536010468,
+      "same_support_token_tv": 0.07381964104698069
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12165193517037137,
+      "native_token_order_disagreement": 0.20833333333333334,
+      "native_sequence_order_disagreement": 0.20625,
+      "native_wording_distance_change": 0.06758594913551777
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6100110,
+    "init_seed": 6100113,
+    "menu_seed": 6100115,
+    "test": [
+     4,
+     7,
+     2,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4121131232796203,
+      "token_order_disagreement": 0.29583333333333334,
+      "sequence_order_disagreement": 0.4010416666666667,
+      "wording_distance_change": 0.11803910318070474
+     },
+     "vary_fit": {
+      "generated_tv": 0.07886266019493199,
+      "token_order_disagreement": 0.075,
+      "sequence_order_disagreement": 0.046875,
+      "wording_distance_change": 0.04126313676245218
+     },
+     "menu_main": {
+      "probability_variance": 0.0013480511588657453
+     },
+     "fit_main": {
+      "probability_variance": 5.488611469261339e-05
+     },
+     "interaction": {
+      "probability_variance": 1.7194969550982954e-05
+     },
+     "total": {
+      "probability_variance": 0.0014201322431093414
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.42031241654339885,
+      "native_token_order_disagreement": 0.3625,
+      "native_sequence_order_disagreement": 0.396875,
+      "native_wording_distance_change": 0.33865867992811843,
+      "omitted_token_mass": 0.24671317536010468,
+      "same_support_token_tv": 0.0623381687782427
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.09540471664871422,
+      "native_token_order_disagreement": 0.22083333333333333,
+      "native_sequence_order_disagreement": 0.20625,
+      "native_wording_distance_change": 0.030884970715779038
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6100110,
+    "init_seed": 6100112,
+    "menu_seed": 6100116,
+    "test": [
+     4,
+     7,
+     2,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4166687101152617,
+      "token_order_disagreement": 0.3,
+      "sequence_order_disagreement": 0.40625,
+      "wording_distance_change": 0.1405271759158862
+     },
+     "vary_fit": {
+      "generated_tv": 0.08762309974472186,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.04583333333333333,
+      "wording_distance_change": 0.052554131853801575
+     },
+     "menu_main": {
+      "probability_variance": 0.0013480511588657453
+     },
+     "fit_main": {
+      "probability_variance": 5.488611469261339e-05
+     },
+     "interaction": {
+      "probability_variance": 1.7194969550982954e-05
+     },
+     "total": {
+      "probability_variance": 0.0014201322431093414
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4287861206765397,
+      "native_token_order_disagreement": 0.3541666666666667,
+      "native_sequence_order_disagreement": 0.39791666666666664,
+      "native_wording_distance_change": 0.3471974318612121,
+      "omitted_token_mass": 0.2518884365593443,
+      "same_support_token_tv": 0.06830899314545995
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12165193517037137,
+      "native_token_order_disagreement": 0.20833333333333334,
+      "native_sequence_order_disagreement": 0.20625,
+      "native_wording_distance_change": 0.06758594913551777
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6100110,
+    "init_seed": 6100113,
+    "menu_seed": 6100116,
+    "test": [
+     4,
+     7,
+     2,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4121131232796203,
+      "token_order_disagreement": 0.29583333333333334,
+      "sequence_order_disagreement": 0.4010416666666667,
+      "wording_distance_change": 0.11803910318070474
+     },
+     "vary_fit": {
+      "generated_tv": 0.08762309974472186,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.04583333333333333,
+      "wording_distance_change": 0.052554131853801575
+     },
+     "menu_main": {
+      "probability_variance": 0.0013480511588657453
+     },
+     "fit_main": {
+      "probability_variance": 5.488611469261339e-05
+     },
+     "interaction": {
+      "probability_variance": 1.7194969550982954e-05
+     },
+     "total": {
+      "probability_variance": 0.0014201322431093414
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.42885923595846087,
+      "native_token_order_disagreement": 0.375,
+      "native_sequence_order_disagreement": 0.3875,
+      "native_wording_distance_change": 0.37651719100761105,
+      "omitted_token_mass": 0.2518884365593443,
+      "same_support_token_tv": 0.06660103730483152
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.09540471664871422,
+      "native_token_order_disagreement": 0.22083333333333333,
+      "native_sequence_order_disagreement": 0.20625,
+      "native_wording_distance_change": 0.030884970715779038
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6101000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6101100,
+    "init_seed": 6101102,
+    "menu_seed": 6101105,
+    "test": [
+     11,
+     10,
+     2,
+     6
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4555436563803231,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.4270833333333333,
+      "wording_distance_change": 0.1403957002124595
+     },
+     "vary_fit": {
+      "generated_tv": 0.09318084221755059,
+      "token_order_disagreement": 0.05,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.03344098638023045
+     },
+     "menu_main": {
+      "probability_variance": 0.0017184260204987224
+     },
+     "fit_main": {
+      "probability_variance": 6.920558171288779e-05
+     },
+     "interaction": {
+      "probability_variance": 2.69293888468679e-05
+     },
+     "total": {
+      "probability_variance": 0.0018145609910584783
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.449923195001523,
+      "native_token_order_disagreement": 0.32916666666666666,
+      "native_sequence_order_disagreement": 0.44479166666666664,
+      "native_wording_distance_change": 0.3390790657499893,
+      "omitted_token_mass": 0.25443987019560976,
+      "same_support_token_tv": 0.07781767050433726
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10920327347437248,
+      "native_token_order_disagreement": 0.2125,
+      "native_sequence_order_disagreement": 0.215625,
+      "native_wording_distance_change": 0.019700342967870075
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6101100,
+    "init_seed": 6101103,
+    "menu_seed": 6101105,
+    "test": [
+     11,
+     10,
+     2,
+     6
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4688852353803348,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.41875,
+      "wording_distance_change": 0.1634819116745716
+     },
+     "vary_fit": {
+      "generated_tv": 0.09318084221755059,
+      "token_order_disagreement": 0.05,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.03344098638023045
+     },
+     "menu_main": {
+      "probability_variance": 0.0017184260204987224
+     },
+     "fit_main": {
+      "probability_variance": 6.920558171288779e-05
+     },
+     "interaction": {
+      "probability_variance": 2.69293888468679e-05
+     },
+     "total": {
+      "probability_variance": 0.0018145609910584783
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4569164954681464,
+      "native_token_order_disagreement": 0.3458333333333333,
+      "native_sequence_order_disagreement": 0.46145833333333336,
+      "native_wording_distance_change": 0.3481370696391811,
+      "omitted_token_mass": 0.25443987019560976,
+      "same_support_token_tv": 0.11258969651195354
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1686506230599056,
+      "native_token_order_disagreement": 0.25833333333333336,
+      "native_sequence_order_disagreement": 0.259375,
+      "native_wording_distance_change": 0.03975499493939427
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6101100,
+    "init_seed": 6101102,
+    "menu_seed": 6101106,
+    "test": [
+     11,
+     10,
+     2,
+     6
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4555436563803231,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.4270833333333333,
+      "wording_distance_change": 0.1403957002124595
+     },
+     "vary_fit": {
+      "generated_tv": 0.08193401993191272,
+      "token_order_disagreement": 0.06666666666666667,
+      "sequence_order_disagreement": 0.041666666666666664,
+      "wording_distance_change": 0.04276859343350979
+     },
+     "menu_main": {
+      "probability_variance": 0.0017184260204987224
+     },
+     "fit_main": {
+      "probability_variance": 6.920558171288779e-05
+     },
+     "interaction": {
+      "probability_variance": 2.69293888468679e-05
+     },
+     "total": {
+      "probability_variance": 0.0018145609910584783
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.44013904643154256,
+      "native_token_order_disagreement": 0.3958333333333333,
+      "native_sequence_order_disagreement": 0.446875,
+      "native_wording_distance_change": 0.27283519940793627,
+      "omitted_token_mass": 0.2651979166190774,
+      "same_support_token_tv": 0.07393102744058229
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10920327347437248,
+      "native_token_order_disagreement": 0.2125,
+      "native_sequence_order_disagreement": 0.215625,
+      "native_wording_distance_change": 0.019700342967870075
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6101100,
+    "init_seed": 6101103,
+    "menu_seed": 6101106,
+    "test": [
+     11,
+     10,
+     2,
+     6
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4688852353803348,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.41875,
+      "wording_distance_change": 0.1634819116745716
+     },
+     "vary_fit": {
+      "generated_tv": 0.08193401993191272,
+      "token_order_disagreement": 0.06666666666666667,
+      "sequence_order_disagreement": 0.041666666666666664,
+      "wording_distance_change": 0.04276859343350979
+     },
+     "menu_main": {
+      "probability_variance": 0.0017184260204987224
+     },
+     "fit_main": {
+      "probability_variance": 6.920558171288779e-05
+     },
+     "interaction": {
+      "probability_variance": 2.69293888468679e-05
+     },
+     "total": {
+      "probability_variance": 0.0018145609910584783
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45110154451781037,
+      "native_token_order_disagreement": 0.42083333333333334,
+      "native_sequence_order_disagreement": 0.459375,
+      "native_wording_distance_change": 0.3065443325704265,
+      "omitted_token_mass": 0.2651979166190774,
+      "same_support_token_tv": 0.10770835821557127
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1686506230599056,
+      "native_token_order_disagreement": 0.25833333333333336,
+      "native_sequence_order_disagreement": 0.259375,
+      "native_wording_distance_change": 0.03975499493939427
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6101110,
+    "init_seed": 6101112,
+    "menu_seed": 6101115,
+    "test": [
+     3,
+     8,
+     11,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.40126991701293113,
+      "token_order_disagreement": 0.3458333333333333,
+      "sequence_order_disagreement": 0.39479166666666665,
+      "wording_distance_change": 0.27041155424661334
+     },
+     "vary_fit": {
+      "generated_tv": 0.07999173072366794,
+      "token_order_disagreement": 0.10833333333333334,
+      "sequence_order_disagreement": 0.05,
+      "wording_distance_change": 0.040167853220884106
+     },
+     "menu_main": {
+      "probability_variance": 0.0014111115737415452
+     },
+     "fit_main": {
+      "probability_variance": 6.289501832316003e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4605587884347834e-05
+     },
+     "total": {
+      "probability_variance": 0.001488612179949053
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.43183151795374164,
+      "native_token_order_disagreement": 0.3333333333333333,
+      "native_sequence_order_disagreement": 0.4125,
+      "native_wording_distance_change": 0.4478695240710357,
+      "omitted_token_mass": 0.25021033813658267,
+      "same_support_token_tv": 0.0802363757480954
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1260540489676152,
+      "native_token_order_disagreement": 0.22916666666666666,
+      "native_sequence_order_disagreement": 0.22916666666666666,
+      "native_wording_distance_change": 0.04653658563426291
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6101110,
+    "init_seed": 6101113,
+    "menu_seed": 6101115,
+    "test": [
+     3,
+     8,
+     11,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.40582227293435036,
+      "token_order_disagreement": 0.35,
+      "sequence_order_disagreement": 0.4239583333333333,
+      "wording_distance_change": 0.2645816975547364
+     },
+     "vary_fit": {
+      "generated_tv": 0.07999173072366794,
+      "token_order_disagreement": 0.10833333333333334,
+      "sequence_order_disagreement": 0.05,
+      "wording_distance_change": 0.040167853220884106
+     },
+     "menu_main": {
+      "probability_variance": 0.0014111115737415452
+     },
+     "fit_main": {
+      "probability_variance": 6.289501832316003e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4605587884347834e-05
+     },
+     "total": {
+      "probability_variance": 0.001488612179949053
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4285502888881492,
+      "native_token_order_disagreement": 0.35,
+      "native_sequence_order_disagreement": 0.41458333333333336,
+      "native_wording_distance_change": 0.482775874747841,
+      "omitted_token_mass": 0.25021033813658267,
+      "same_support_token_tv": 0.08938289354310855
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12959682034800551,
+      "native_token_order_disagreement": 0.2791666666666667,
+      "native_sequence_order_disagreement": 0.24895833333333334,
+      "native_wording_distance_change": 0.01445180804745978
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6101110,
+    "init_seed": 6101112,
+    "menu_seed": 6101116,
+    "test": [
+     3,
+     8,
+     11,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.40126991701293113,
+      "token_order_disagreement": 0.3458333333333333,
+      "sequence_order_disagreement": 0.39479166666666665,
+      "wording_distance_change": 0.27041155424661334
+     },
+     "vary_fit": {
+      "generated_tv": 0.08100631575633338,
+      "token_order_disagreement": 0.10416666666666667,
+      "sequence_order_disagreement": 0.05625,
+      "wording_distance_change": 0.027508821555302224
+     },
+     "menu_main": {
+      "probability_variance": 0.0014111115737415452
+     },
+     "fit_main": {
+      "probability_variance": 6.289501832316003e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4605587884347834e-05
+     },
+     "total": {
+      "probability_variance": 0.001488612179949053
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.38594540885427386,
+      "native_token_order_disagreement": 0.2875,
+      "native_sequence_order_disagreement": 0.34270833333333334,
+      "native_wording_distance_change": 0.34909492585312263,
+      "omitted_token_mass": 0.23019113397038024,
+      "same_support_token_tv": 0.0726292773911894
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1260540489676152,
+      "native_token_order_disagreement": 0.22916666666666666,
+      "native_sequence_order_disagreement": 0.22916666666666666,
+      "native_wording_distance_change": 0.04653658563426291
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6101110,
+    "init_seed": 6101113,
+    "menu_seed": 6101116,
+    "test": [
+     3,
+     8,
+     11,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.40582227293435036,
+      "token_order_disagreement": 0.35,
+      "sequence_order_disagreement": 0.4239583333333333,
+      "wording_distance_change": 0.2645816975547364
+     },
+     "vary_fit": {
+      "generated_tv": 0.08100631575633338,
+      "token_order_disagreement": 0.10416666666666667,
+      "sequence_order_disagreement": 0.05625,
+      "wording_distance_change": 0.027508821555302224
+     },
+     "menu_main": {
+      "probability_variance": 0.0014111115737415452
+     },
+     "fit_main": {
+      "probability_variance": 6.289501832316003e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4605587884347834e-05
+     },
+     "total": {
+      "probability_variance": 0.001488612179949053
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.3847563461649302,
+      "native_token_order_disagreement": 0.325,
+      "native_sequence_order_disagreement": 0.3614583333333333,
+      "native_wording_distance_change": 0.3607932371386141,
+      "omitted_token_mass": 0.23019113397038024,
+      "same_support_token_tv": 0.08535534911008728
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12959682034800551,
+      "native_token_order_disagreement": 0.2791666666666667,
+      "native_sequence_order_disagreement": 0.24895833333333334,
+      "native_wording_distance_change": 0.01445180804745978
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6102000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6102100,
+    "init_seed": 6102102,
+    "menu_seed": 6102105,
+    "test": [
+     6,
+     7,
+     12,
+     11
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.47324011219934614,
+      "token_order_disagreement": 0.4,
+      "sequence_order_disagreement": 0.44375,
+      "wording_distance_change": 0.15397320348675492
+     },
+     "vary_fit": {
+      "generated_tv": 0.06803980745762246,
+      "token_order_disagreement": 0.09166666666666666,
+      "sequence_order_disagreement": 0.034375,
+      "wording_distance_change": 0.019888734834607846
+     },
+     "menu_main": {
+      "probability_variance": 0.0018862688829177346
+     },
+     "fit_main": {
+      "probability_variance": 4.852697549415963e-05
+     },
+     "interaction": {
+      "probability_variance": 2.937119330964174e-05
+     },
+     "total": {
+      "probability_variance": 0.001964167051721536
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4439776697658646,
+      "native_token_order_disagreement": 0.3541666666666667,
+      "native_sequence_order_disagreement": 0.403125,
+      "native_wording_distance_change": 0.44469756056326587,
+      "omitted_token_mass": 0.2559391995050619,
+      "same_support_token_tv": 0.07275562836070053
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10398701422322981,
+      "native_token_order_disagreement": 0.15,
+      "native_sequence_order_disagreement": 0.128125,
+      "native_wording_distance_change": 0.03737511418388553
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6102100,
+    "init_seed": 6102103,
+    "menu_seed": 6102105,
+    "test": [
+     6,
+     7,
+     12,
+     11
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.475010755053316,
+      "token_order_disagreement": 0.4125,
+      "sequence_order_disagreement": 0.46041666666666664,
+      "wording_distance_change": 0.13997716622830086
+     },
+     "vary_fit": {
+      "generated_tv": 0.06803980745762246,
+      "token_order_disagreement": 0.09166666666666666,
+      "sequence_order_disagreement": 0.034375,
+      "wording_distance_change": 0.019888734834607846
+     },
+     "menu_main": {
+      "probability_variance": 0.0018862688829177346
+     },
+     "fit_main": {
+      "probability_variance": 4.852697549415963e-05
+     },
+     "interaction": {
+      "probability_variance": 2.937119330964174e-05
+     },
+     "total": {
+      "probability_variance": 0.001964167051721536
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.44763147275440585,
+      "native_token_order_disagreement": 0.42083333333333334,
+      "native_sequence_order_disagreement": 0.42291666666666666,
+      "native_wording_distance_change": 0.4248088257286581,
+      "omitted_token_mass": 0.2559391995050619,
+      "same_support_token_tv": 0.08037295223239863
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1264025573970296,
+      "native_token_order_disagreement": 0.25833333333333336,
+      "native_sequence_order_disagreement": 0.18125,
+      "native_wording_distance_change": 0.05359154676634822
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6102100,
+    "init_seed": 6102102,
+    "menu_seed": 6102106,
+    "test": [
+     6,
+     7,
+     12,
+     11
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.47324011219934614,
+      "token_order_disagreement": 0.4,
+      "sequence_order_disagreement": 0.44375,
+      "wording_distance_change": 0.15397320348675492
+     },
+     "vary_fit": {
+      "generated_tv": 0.08028128953080561,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.03854166666666667,
+      "wording_distance_change": 0.012558681077339803
+     },
+     "menu_main": {
+      "probability_variance": 0.0018862688829177346
+     },
+     "fit_main": {
+      "probability_variance": 4.852697549415963e-05
+     },
+     "interaction": {
+      "probability_variance": 2.937119330964174e-05
+     },
+     "total": {
+      "probability_variance": 0.001964167051721536
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.3872622609601696,
+      "native_token_order_disagreement": 0.2791666666666667,
+      "native_sequence_order_disagreement": 0.3302083333333333,
+      "native_wording_distance_change": 0.3135116023266348,
+      "omitted_token_mass": 0.2251828605822352,
+      "same_support_token_tv": 0.07507966658082824
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10398701422322981,
+      "native_token_order_disagreement": 0.15,
+      "native_sequence_order_disagreement": 0.128125,
+      "native_wording_distance_change": 0.03737511418388553
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6102100,
+    "init_seed": 6102103,
+    "menu_seed": 6102106,
+    "test": [
+     6,
+     7,
+     12,
+     11
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.475010755053316,
+      "token_order_disagreement": 0.4125,
+      "sequence_order_disagreement": 0.46041666666666664,
+      "wording_distance_change": 0.13997716622830086
+     },
+     "vary_fit": {
+      "generated_tv": 0.08028128953080561,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.03854166666666667,
+      "wording_distance_change": 0.012558681077339803
+     },
+     "menu_main": {
+      "probability_variance": 0.0018862688829177346
+     },
+     "fit_main": {
+      "probability_variance": 4.852697549415963e-05
+     },
+     "interaction": {
+      "probability_variance": 2.937119330964174e-05
+     },
+     "total": {
+      "probability_variance": 0.001964167051721536
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.39203551027791533,
+      "native_token_order_disagreement": 0.31666666666666665,
+      "native_sequence_order_disagreement": 0.33958333333333335,
+      "native_wording_distance_change": 0.30236786856992004,
+      "omitted_token_mass": 0.2251828605822352,
+      "same_support_token_tv": 0.07800558993940768
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1264025573970296,
+      "native_token_order_disagreement": 0.25833333333333336,
+      "native_sequence_order_disagreement": 0.18125,
+      "native_wording_distance_change": 0.05359154676634822
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6102110,
+    "init_seed": 6102112,
+    "menu_seed": 6102115,
+    "test": [
+     8,
+     10,
+     9,
+     5
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.44245799800649277,
+      "token_order_disagreement": 0.3458333333333333,
+      "sequence_order_disagreement": 0.384375,
+      "wording_distance_change": 0.15121445360275712
+     },
+     "vary_fit": {
+      "generated_tv": 0.06653876234730105,
+      "token_order_disagreement": 0.029166666666666667,
+      "sequence_order_disagreement": 0.025,
+      "wording_distance_change": 0.027925919617257648
+     },
+     "menu_main": {
+      "probability_variance": 0.001590815754256013
+     },
+     "fit_main": {
+      "probability_variance": 3.895488640666009e-05
+     },
+     "interaction": {
+      "probability_variance": 1.0983475511285647e-05
+     },
+     "total": {
+      "probability_variance": 0.0016407541161739586
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4479896594825183,
+      "native_token_order_disagreement": 0.3416666666666667,
+      "native_sequence_order_disagreement": 0.403125,
+      "native_wording_distance_change": 0.2553100389529773,
+      "omitted_token_mass": 0.25748217717631816,
+      "same_support_token_tv": 0.07912655524253957
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11101590567943939,
+      "native_token_order_disagreement": 0.14583333333333334,
+      "native_sequence_order_disagreement": 0.14479166666666668,
+      "native_wording_distance_change": 0.03167702315411136
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6102110,
+    "init_seed": 6102113,
+    "menu_seed": 6102115,
+    "test": [
+     8,
+     10,
+     9,
+     5
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.44818523851317915,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.39895833333333336,
+      "wording_distance_change": 0.13464860369451687
+     },
+     "vary_fit": {
+      "generated_tv": 0.06653876234730105,
+      "token_order_disagreement": 0.029166666666666667,
+      "sequence_order_disagreement": 0.025,
+      "wording_distance_change": 0.027925919617257648
+     },
+     "menu_main": {
+      "probability_variance": 0.001590815754256013
+     },
+     "fit_main": {
+      "probability_variance": 3.895488640666009e-05
+     },
+     "interaction": {
+      "probability_variance": 1.0983475511285647e-05
+     },
+     "total": {
+      "probability_variance": 0.0016407541161739586
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45100749986875166,
+      "native_token_order_disagreement": 0.3458333333333333,
+      "native_sequence_order_disagreement": 0.4114583333333333,
+      "native_wording_distance_change": 0.27778590874245346,
+      "omitted_token_mass": 0.25748217717631816,
+      "same_support_token_tv": 0.09579344154798194
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12651196541083487,
+      "native_token_order_disagreement": 0.1625,
+      "native_sequence_order_disagreement": 0.16875,
+      "native_wording_distance_change": 0.02986718593716517
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6102110,
+    "init_seed": 6102112,
+    "menu_seed": 6102116,
+    "test": [
+     8,
+     10,
+     9,
+     5
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.44245799800649277,
+      "token_order_disagreement": 0.3458333333333333,
+      "sequence_order_disagreement": 0.384375,
+      "wording_distance_change": 0.15121445360275712
+     },
+     "vary_fit": {
+      "generated_tv": 0.05980821610324341,
+      "token_order_disagreement": 0.025,
+      "sequence_order_disagreement": 0.029166666666666667,
+      "wording_distance_change": 0.01617436339600445
+     },
+     "menu_main": {
+      "probability_variance": 0.001590815754256013
+     },
+     "fit_main": {
+      "probability_variance": 3.895488640666009e-05
+     },
+     "interaction": {
+      "probability_variance": 1.0983475511285647e-05
+     },
+     "total": {
+      "probability_variance": 0.0016407541161739586
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45072633434522535,
+      "native_token_order_disagreement": 0.3375,
+      "native_sequence_order_disagreement": 0.37916666666666665,
+      "native_wording_distance_change": 0.29611217158815717,
+      "omitted_token_mass": 0.24801787073370418,
+      "same_support_token_tv": 0.08098058002005804
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11101590567943939,
+      "native_token_order_disagreement": 0.14583333333333334,
+      "native_sequence_order_disagreement": 0.14479166666666668,
+      "native_wording_distance_change": 0.03167702315411136
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6102110,
+    "init_seed": 6102113,
+    "menu_seed": 6102116,
+    "test": [
+     8,
+     10,
+     9,
+     5
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.44818523851317915,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.39895833333333336,
+      "wording_distance_change": 0.13464860369451687
+     },
+     "vary_fit": {
+      "generated_tv": 0.05980821610324341,
+      "token_order_disagreement": 0.025,
+      "sequence_order_disagreement": 0.029166666666666667,
+      "wording_distance_change": 0.01617436339600445
+     },
+     "menu_main": {
+      "probability_variance": 0.001590815754256013
+     },
+     "fit_main": {
+      "probability_variance": 3.895488640666009e-05
+     },
+     "interaction": {
+      "probability_variance": 1.0983475511285647e-05
+     },
+     "total": {
+      "probability_variance": 0.0016407541161739586
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45579246605065127,
+      "native_token_order_disagreement": 0.3375,
+      "native_sequence_order_disagreement": 0.3854166666666667,
+      "native_wording_distance_change": 0.31228653498416165,
+      "omitted_token_mass": 0.24801787073370418,
+      "same_support_token_tv": 0.09319303576993285
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12651196541083487,
+      "native_token_order_disagreement": 0.1625,
+      "native_sequence_order_disagreement": 0.16875,
+      "native_wording_distance_change": 0.02986718593716517
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6103000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6103100,
+    "init_seed": 6103102,
+    "menu_seed": 6103105,
+    "test": [
+     10,
+     14,
+     6,
+     3
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5706913889883638,
+      "token_order_disagreement": 0.425,
+      "sequence_order_disagreement": 0.53125,
+      "wording_distance_change": 0.226137135943105
+     },
+     "vary_fit": {
+      "generated_tv": 0.0825812880556363,
+      "token_order_disagreement": 0.08333333333333333,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.0228917406687828
+     },
+     "menu_main": {
+      "probability_variance": 0.0022826947225207343
+     },
+     "fit_main": {
+      "probability_variance": 5.2569279197448016e-05
+     },
+     "interaction": {
+      "probability_variance": 2.5221488903872906e-05
+     },
+     "total": {
+      "probability_variance": 0.002360485490622055
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4429586013677139,
+      "native_token_order_disagreement": 0.32916666666666666,
+      "native_sequence_order_disagreement": 0.42083333333333334,
+      "native_wording_distance_change": 0.35951444373229036,
+      "omitted_token_mass": 0.2521960994434461,
+      "same_support_token_tv": 0.06875095907212794
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11225170818395316,
+      "native_token_order_disagreement": 0.19583333333333333,
+      "native_sequence_order_disagreement": 0.15625,
+      "native_wording_distance_change": 0.017855014569054917
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6103100,
+    "init_seed": 6103103,
+    "menu_seed": 6103105,
+    "test": [
+     10,
+     14,
+     6,
+     3
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5791984635896636,
+      "token_order_disagreement": 0.42083333333333334,
+      "sequence_order_disagreement": 0.5197916666666667,
+      "wording_distance_change": 0.25590473398297675
+     },
+     "vary_fit": {
+      "generated_tv": 0.0825812880556363,
+      "token_order_disagreement": 0.08333333333333333,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.0228917406687828
+     },
+     "menu_main": {
+      "probability_variance": 0.0022826947225207343
+     },
+     "fit_main": {
+      "probability_variance": 5.2569279197448016e-05
+     },
+     "interaction": {
+      "probability_variance": 2.5221488903872906e-05
+     },
+     "total": {
+      "probability_variance": 0.002360485490622055
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4450071319852581,
+      "native_token_order_disagreement": 0.3458333333333333,
+      "native_sequence_order_disagreement": 0.41875,
+      "native_wording_distance_change": 0.36779731594524845,
+      "omitted_token_mass": 0.2521960994434461,
+      "same_support_token_tv": 0.06929321685407994
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.0997518661562101,
+      "native_token_order_disagreement": 0.22916666666666666,
+      "native_sequence_order_disagreement": 0.15,
+      "native_wording_distance_change": 0.03571579480259565
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6103100,
+    "init_seed": 6103102,
+    "menu_seed": 6103106,
+    "test": [
+     10,
+     14,
+     6,
+     3
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5706913889883638,
+      "token_order_disagreement": 0.425,
+      "sequence_order_disagreement": 0.53125,
+      "wording_distance_change": 0.226137135943105
+     },
+     "vary_fit": {
+      "generated_tv": 0.08501948530199824,
+      "token_order_disagreement": 0.0875,
+      "sequence_order_disagreement": 0.034375,
+      "wording_distance_change": 0.048425957043312096
+     },
+     "menu_main": {
+      "probability_variance": 0.0022826947225207343
+     },
+     "fit_main": {
+      "probability_variance": 5.2569279197448016e-05
+     },
+     "interaction": {
+      "probability_variance": 2.5221488903872906e-05
+     },
+     "total": {
+      "probability_variance": 0.002360485490622055
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4293191069872723,
+      "native_token_order_disagreement": 0.3375,
+      "native_sequence_order_disagreement": 0.41458333333333336,
+      "native_wording_distance_change": 0.3272377517377877,
+      "omitted_token_mass": 0.2396871184371184,
+      "same_support_token_tv": 0.06654596174666999
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11225170818395316,
+      "native_token_order_disagreement": 0.19583333333333333,
+      "native_sequence_order_disagreement": 0.15625,
+      "native_wording_distance_change": 0.017855014569054917
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6103100,
+    "init_seed": 6103103,
+    "menu_seed": 6103106,
+    "test": [
+     10,
+     14,
+     6,
+     3
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5791984635896636,
+      "token_order_disagreement": 0.42083333333333334,
+      "sequence_order_disagreement": 0.5197916666666667,
+      "wording_distance_change": 0.25590473398297675
+     },
+     "vary_fit": {
+      "generated_tv": 0.08501948530199824,
+      "token_order_disagreement": 0.0875,
+      "sequence_order_disagreement": 0.034375,
+      "wording_distance_change": 0.048425957043312096
+     },
+     "menu_main": {
+      "probability_variance": 0.0022826947225207343
+     },
+     "fit_main": {
+      "probability_variance": 5.2569279197448016e-05
+     },
+     "interaction": {
+      "probability_variance": 2.5221488903872906e-05
+     },
+     "total": {
+      "probability_variance": 0.002360485490622055
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4310592893745532,
+      "native_token_order_disagreement": 0.35,
+      "native_sequence_order_disagreement": 0.409375,
+      "native_wording_distance_change": 0.3216629690235832,
+      "omitted_token_mass": 0.2396871184371184,
+      "same_support_token_tv": 0.06304605477302505
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.0997518661562101,
+      "native_token_order_disagreement": 0.22916666666666666,
+      "native_sequence_order_disagreement": 0.15,
+      "native_wording_distance_change": 0.03571579480259565
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6103110,
+    "init_seed": 6103112,
+    "menu_seed": 6103115,
+    "test": [
+     4,
+     9,
+     10,
+     8
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5475496448167867,
+      "token_order_disagreement": 0.42916666666666664,
+      "sequence_order_disagreement": 0.5260416666666666,
+      "wording_distance_change": 0.139064979735406
+     },
+     "vary_fit": {
+      "generated_tv": 0.0871227515694305,
+      "token_order_disagreement": 0.058333333333333334,
+      "sequence_order_disagreement": 0.034375,
+      "wording_distance_change": 0.03915581692905459
+     },
+     "menu_main": {
+      "probability_variance": 0.002320869118351699
+     },
+     "fit_main": {
+      "probability_variance": 5.760247083953921e-05
+     },
+     "interaction": {
+      "probability_variance": 3.507040660328155e-05
+     },
+     "total": {
+      "probability_variance": 0.0024135419957945197
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.46820326369923193,
+      "native_token_order_disagreement": 0.3541666666666667,
+      "native_sequence_order_disagreement": 0.45,
+      "native_wording_distance_change": 0.35853245533454126,
+      "omitted_token_mass": 0.26737632611099593,
+      "same_support_token_tv": 0.06549227073850669
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.138266879119758,
+      "native_token_order_disagreement": 0.175,
+      "native_sequence_order_disagreement": 0.20104166666666667,
+      "native_wording_distance_change": 0.032755075681140264
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6103110,
+    "init_seed": 6103113,
+    "menu_seed": 6103115,
+    "test": [
+     4,
+     9,
+     10,
+     8
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.556685262417417,
+      "token_order_disagreement": 0.45416666666666666,
+      "sequence_order_disagreement": 0.5291666666666667,
+      "wording_distance_change": 0.1247343893737663
+     },
+     "vary_fit": {
+      "generated_tv": 0.0871227515694305,
+      "token_order_disagreement": 0.058333333333333334,
+      "sequence_order_disagreement": 0.034375,
+      "wording_distance_change": 0.03915581692905459
+     },
+     "menu_main": {
+      "probability_variance": 0.002320869118351699
+     },
+     "fit_main": {
+      "probability_variance": 5.760247083953921e-05
+     },
+     "interaction": {
+      "probability_variance": 3.507040660328155e-05
+     },
+     "total": {
+      "probability_variance": 0.0024135419957945197
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.479456940168704,
+      "native_token_order_disagreement": 0.37083333333333335,
+      "native_sequence_order_disagreement": 0.459375,
+      "native_wording_distance_change": 0.3530850401966497,
+      "omitted_token_mass": 0.26737632611099593,
+      "same_support_token_tv": 0.06555736170509308
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1477582216384091,
+      "native_token_order_disagreement": 0.2,
+      "native_sequence_order_disagreement": 0.24583333333333332,
+      "native_wording_distance_change": 0.021194684531474474
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6103110,
+    "init_seed": 6103112,
+    "menu_seed": 6103116,
+    "test": [
+     4,
+     9,
+     10,
+     8
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5475496448167867,
+      "token_order_disagreement": 0.42916666666666664,
+      "sequence_order_disagreement": 0.5260416666666666,
+      "wording_distance_change": 0.139064979735406
+     },
+     "vary_fit": {
+      "generated_tv": 0.08467265558243992,
+      "token_order_disagreement": 0.075,
+      "sequence_order_disagreement": 0.041666666666666664,
+      "wording_distance_change": 0.03180938049219226
+     },
+     "menu_main": {
+      "probability_variance": 0.002320869118351699
+     },
+     "fit_main": {
+      "probability_variance": 5.760247083953921e-05
+     },
+     "interaction": {
+      "probability_variance": 3.507040660328155e-05
+     },
+     "total": {
+      "probability_variance": 0.0024135419957945197
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4410075931689792,
+      "native_token_order_disagreement": 0.30833333333333335,
+      "native_sequence_order_disagreement": 0.421875,
+      "native_wording_distance_change": 0.33367256437564563,
+      "omitted_token_mass": 0.24444071616713123,
+      "same_support_token_tv": 0.0713739956629543
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.138266879119758,
+      "native_token_order_disagreement": 0.175,
+      "native_sequence_order_disagreement": 0.20104166666666667,
+      "native_wording_distance_change": 0.032755075681140264
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6103110,
+    "init_seed": 6103113,
+    "menu_seed": 6103116,
+    "test": [
+     4,
+     9,
+     10,
+     8
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.556685262417417,
+      "token_order_disagreement": 0.45416666666666666,
+      "sequence_order_disagreement": 0.5291666666666667,
+      "wording_distance_change": 0.1247343893737663
+     },
+     "vary_fit": {
+      "generated_tv": 0.08467265558243992,
+      "token_order_disagreement": 0.075,
+      "sequence_order_disagreement": 0.041666666666666664,
+      "wording_distance_change": 0.03180938049219226
+     },
+     "menu_main": {
+      "probability_variance": 0.002320869118351699
+     },
+     "fit_main": {
+      "probability_variance": 5.760247083953921e-05
+     },
+     "interaction": {
+      "probability_variance": 3.507040660328155e-05
+     },
+     "total": {
+      "probability_variance": 0.0024135419957945197
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4500859102925147,
+      "native_token_order_disagreement": 0.325,
+      "native_sequence_order_disagreement": 0.4322916666666667,
+      "native_wording_distance_change": 0.34600172214838265,
+      "omitted_token_mass": 0.24444071616713123,
+      "same_support_token_tv": 0.06439895671633128
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1477582216384091,
+      "native_token_order_disagreement": 0.2,
+      "native_sequence_order_disagreement": 0.24583333333333332,
+      "native_wording_distance_change": 0.021194684531474474
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6104000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6104100,
+    "init_seed": 6104102,
+    "menu_seed": 6104105,
+    "test": [
+     8,
+     10,
+     3,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4194225175890326,
+      "token_order_disagreement": 0.36666666666666664,
+      "sequence_order_disagreement": 0.39791666666666664,
+      "wording_distance_change": 0.17284793771754997
+     },
+     "vary_fit": {
+      "generated_tv": 0.049902727904856774,
+      "token_order_disagreement": 0.04583333333333333,
+      "sequence_order_disagreement": 0.025,
+      "wording_distance_change": 0.027046638322466218
+     },
+     "menu_main": {
+      "probability_variance": 0.0015300487469035425
+     },
+     "fit_main": {
+      "probability_variance": 1.827614640313851e-05
+     },
+     "interaction": {
+      "probability_variance": 1.1109999878113555e-05
+     },
+     "total": {
+      "probability_variance": 0.0015594348931847945
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.44498960602074955,
+      "native_token_order_disagreement": 0.3125,
+      "native_sequence_order_disagreement": 0.45416666666666666,
+      "native_wording_distance_change": 0.4733652704975713,
+      "omitted_token_mass": 0.24342860695708984,
+      "same_support_token_tv": 0.07846776854278317
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10307744044946635,
+      "native_token_order_disagreement": 0.15833333333333333,
+      "native_sequence_order_disagreement": 0.16979166666666667,
+      "native_wording_distance_change": 0.037842492024219784
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6104100,
+    "init_seed": 6104103,
+    "menu_seed": 6104105,
+    "test": [
+     8,
+     10,
+     3,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.43230969473443676,
+      "token_order_disagreement": 0.375,
+      "sequence_order_disagreement": 0.39166666666666666,
+      "wording_distance_change": 0.16709103235740938
+     },
+     "vary_fit": {
+      "generated_tv": 0.049902727904856774,
+      "token_order_disagreement": 0.04583333333333333,
+      "sequence_order_disagreement": 0.025,
+      "wording_distance_change": 0.027046638322466218
+     },
+     "menu_main": {
+      "probability_variance": 0.0015300487469035425
+     },
+     "fit_main": {
+      "probability_variance": 1.827614640313851e-05
+     },
+     "interaction": {
+      "probability_variance": 1.1109999878113555e-05
+     },
+     "total": {
+      "probability_variance": 0.0015594348931847945
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4429614609798933,
+      "native_token_order_disagreement": 0.325,
+      "native_sequence_order_disagreement": 0.45208333333333334,
+      "native_wording_distance_change": 0.46629960586438735,
+      "omitted_token_mass": 0.24342860695708984,
+      "same_support_token_tv": 0.0771925716837956
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10991574494938605,
+      "native_token_order_disagreement": 0.19166666666666668,
+      "native_sequence_order_disagreement": 0.18020833333333333,
+      "native_wording_distance_change": 0.013513906062217178
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6104100,
+    "init_seed": 6104102,
+    "menu_seed": 6104106,
+    "test": [
+     8,
+     10,
+     3,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4194225175890326,
+      "token_order_disagreement": 0.36666666666666664,
+      "sequence_order_disagreement": 0.39791666666666664,
+      "wording_distance_change": 0.17284793771754997
+     },
+     "vary_fit": {
+      "generated_tv": 0.052767810224503324,
+      "token_order_disagreement": 0.04583333333333333,
+      "sequence_order_disagreement": 0.027083333333333334,
+      "wording_distance_change": 0.025516097095821588
+     },
+     "menu_main": {
+      "probability_variance": 0.0015300487469035425
+     },
+     "fit_main": {
+      "probability_variance": 1.827614640313851e-05
+     },
+     "interaction": {
+      "probability_variance": 1.1109999878113555e-05
+     },
+     "total": {
+      "probability_variance": 0.0015594348931847945
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.41600002477328263,
+      "native_token_order_disagreement": 0.3541666666666667,
+      "native_sequence_order_disagreement": 0.3854166666666667,
+      "native_wording_distance_change": 0.43783328064957394,
+      "omitted_token_mass": 0.24627959924428824,
+      "same_support_token_tv": 0.07225641940753391
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10307744044946635,
+      "native_token_order_disagreement": 0.15833333333333333,
+      "native_sequence_order_disagreement": 0.16979166666666667,
+      "native_wording_distance_change": 0.037842492024219784
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6104100,
+    "init_seed": 6104103,
+    "menu_seed": 6104106,
+    "test": [
+     8,
+     10,
+     3,
+     7
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.43230969473443676,
+      "token_order_disagreement": 0.375,
+      "sequence_order_disagreement": 0.39166666666666666,
+      "wording_distance_change": 0.16709103235740938
+     },
+     "vary_fit": {
+      "generated_tv": 0.052767810224503324,
+      "token_order_disagreement": 0.04583333333333333,
+      "sequence_order_disagreement": 0.027083333333333334,
+      "wording_distance_change": 0.025516097095821588
+     },
+     "menu_main": {
+      "probability_variance": 0.0015300487469035425
+     },
+     "fit_main": {
+      "probability_variance": 1.827614640313851e-05
+     },
+     "interaction": {
+      "probability_variance": 1.1109999878113555e-05
+     },
+     "total": {
+      "probability_variance": 0.0015594348931847945
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4167765359366681,
+      "native_token_order_disagreement": 0.36666666666666664,
+      "native_sequence_order_disagreement": 0.39166666666666666,
+      "native_wording_distance_change": 0.4267181599445065,
+      "omitted_token_mass": 0.24627959924428824,
+      "same_support_token_tv": 0.07196165142665462
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10991574494938605,
+      "native_token_order_disagreement": 0.19166666666666668,
+      "native_sequence_order_disagreement": 0.18020833333333333,
+      "native_wording_distance_change": 0.013513906062217178
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6104110,
+    "init_seed": 6104112,
+    "menu_seed": 6104115,
+    "test": [
+     13,
+     5,
+     6,
+     10
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.43929531912349984,
+      "token_order_disagreement": 0.3125,
+      "sequence_order_disagreement": 0.415625,
+      "wording_distance_change": 0.34044946748498656
+     },
+     "vary_fit": {
+      "generated_tv": 0.06335935467332396,
+      "token_order_disagreement": 0.07916666666666666,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.018301379628139866
+     },
+     "menu_main": {
+      "probability_variance": 0.00175961117308294
+     },
+     "fit_main": {
+      "probability_variance": 3.469143855389571e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4880909766448164e-05
+     },
+     "total": {
+      "probability_variance": 0.0018091835214032838
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4046632255750354,
+      "native_token_order_disagreement": 0.3375,
+      "native_sequence_order_disagreement": 0.40208333333333335,
+      "native_wording_distance_change": 0.3170037304423049,
+      "omitted_token_mass": 0.23573068929926935,
+      "same_support_token_tv": 0.07380240417292225
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11030886890232033,
+      "native_token_order_disagreement": 0.23333333333333334,
+      "native_sequence_order_disagreement": 0.2,
+      "native_wording_distance_change": 0.021381379872512124
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6104110,
+    "init_seed": 6104113,
+    "menu_seed": 6104115,
+    "test": [
+     13,
+     5,
+     6,
+     10
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.44224750771636206,
+      "token_order_disagreement": 0.3125,
+      "sequence_order_disagreement": 0.415625,
+      "wording_distance_change": 0.34035522307996546
+     },
+     "vary_fit": {
+      "generated_tv": 0.06335935467332396,
+      "token_order_disagreement": 0.07916666666666666,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.018301379628139866
+     },
+     "menu_main": {
+      "probability_variance": 0.00175961117308294
+     },
+     "fit_main": {
+      "probability_variance": 3.469143855389571e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4880909766448164e-05
+     },
+     "total": {
+      "probability_variance": 0.0018091835214032838
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4062859180705856,
+      "native_token_order_disagreement": 0.3416666666666667,
+      "native_sequence_order_disagreement": 0.3854166666666667,
+      "native_wording_distance_change": 0.326277937763595,
+      "omitted_token_mass": 0.23573068929926935,
+      "same_support_token_tv": 0.06492182256511207
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.08764578888403167,
+      "native_token_order_disagreement": 0.225,
+      "native_sequence_order_disagreement": 0.15208333333333332,
+      "native_wording_distance_change": 0.005001315885642527
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6104110,
+    "init_seed": 6104112,
+    "menu_seed": 6104116,
+    "test": [
+     13,
+     5,
+     6,
+     10
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.43929531912349984,
+      "token_order_disagreement": 0.3125,
+      "sequence_order_disagreement": 0.415625,
+      "wording_distance_change": 0.34044946748498656
+     },
+     "vary_fit": {
+      "generated_tv": 0.06763839361802398,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.03125,
+      "wording_distance_change": 0.03836852778719005
+     },
+     "menu_main": {
+      "probability_variance": 0.00175961117308294
+     },
+     "fit_main": {
+      "probability_variance": 3.469143855389571e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4880909766448164e-05
+     },
+     "total": {
+      "probability_variance": 0.0018091835214032838
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45106736368973993,
+      "native_token_order_disagreement": 0.38333333333333336,
+      "native_sequence_order_disagreement": 0.46145833333333336,
+      "native_wording_distance_change": 0.5577504008574707,
+      "omitted_token_mass": 0.2608317140714133,
+      "same_support_token_tv": 0.07550419462053837
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11030886890232033,
+      "native_token_order_disagreement": 0.23333333333333334,
+      "native_sequence_order_disagreement": 0.2,
+      "native_wording_distance_change": 0.021381379872512124
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6104110,
+    "init_seed": 6104113,
+    "menu_seed": 6104116,
+    "test": [
+     13,
+     5,
+     6,
+     10
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.44224750771636206,
+      "token_order_disagreement": 0.3125,
+      "sequence_order_disagreement": 0.415625,
+      "wording_distance_change": 0.34035522307996546
+     },
+     "vary_fit": {
+      "generated_tv": 0.06763839361802398,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.03125,
+      "wording_distance_change": 0.03836852778719005
+     },
+     "menu_main": {
+      "probability_variance": 0.00175961117308294
+     },
+     "fit_main": {
+      "probability_variance": 3.469143855389571e-05
+     },
+     "interaction": {
+      "probability_variance": 1.4880909766448164e-05
+     },
+     "total": {
+      "probability_variance": 0.0018091835214032838
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45248154512981364,
+      "native_token_order_disagreement": 0.37083333333333335,
+      "native_sequence_order_disagreement": 0.44479166666666664,
+      "native_wording_distance_change": 0.5467124453195256,
+      "omitted_token_mass": 0.2608317140714133,
+      "same_support_token_tv": 0.06623908912443113
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.08764578888403167,
+      "native_token_order_disagreement": 0.225,
+      "native_sequence_order_disagreement": 0.15208333333333332,
+      "native_wording_distance_change": 0.005001315885642527
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6105000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6105100,
+    "init_seed": 6105102,
+    "menu_seed": 6105105,
+    "test": [
+     9,
+     5,
+     3,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5330685576041332,
+      "token_order_disagreement": 0.45,
+      "sequence_order_disagreement": 0.45729166666666665,
+      "wording_distance_change": 0.12226873286441885
+     },
+     "vary_fit": {
+      "generated_tv": 0.06463854603916686,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.036458333333333336,
+      "wording_distance_change": 0.02478525157240223
+     },
+     "menu_main": {
+      "probability_variance": 0.0021433833508385934
+     },
+     "fit_main": {
+      "probability_variance": 4.061981694990326e-05
+     },
+     "interaction": {
+      "probability_variance": 1.5032133600022546e-05
+     },
+     "total": {
+      "probability_variance": 0.0021990353013885194
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.42046590264120576,
+      "native_token_order_disagreement": 0.32916666666666666,
+      "native_sequence_order_disagreement": 0.36354166666666665,
+      "native_wording_distance_change": 0.2868875357970041,
+      "omitted_token_mass": 0.2342797538815852,
+      "same_support_token_tv": 0.07240338382852955
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.13180526410344878,
+      "native_token_order_disagreement": 0.2,
+      "native_sequence_order_disagreement": 0.19270833333333334,
+      "native_wording_distance_change": 0.018134369650616794
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6105100,
+    "init_seed": 6105103,
+    "menu_seed": 6105105,
+    "test": [
+     9,
+     5,
+     3,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5229605650278588,
+      "token_order_disagreement": 0.42916666666666664,
+      "sequence_order_disagreement": 0.42916666666666664,
+      "wording_distance_change": 0.1359722886895243
+     },
+     "vary_fit": {
+      "generated_tv": 0.06463854603916686,
+      "token_order_disagreement": 0.07083333333333333,
+      "sequence_order_disagreement": 0.036458333333333336,
+      "wording_distance_change": 0.02478525157240223
+     },
+     "menu_main": {
+      "probability_variance": 0.0021433833508385934
+     },
+     "fit_main": {
+      "probability_variance": 4.061981694990326e-05
+     },
+     "interaction": {
+      "probability_variance": 1.5032133600022546e-05
+     },
+     "total": {
+      "probability_variance": 0.0021990353013885194
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4215677688479161,
+      "native_token_order_disagreement": 0.3,
+      "native_sequence_order_disagreement": 0.35625,
+      "native_wording_distance_change": 0.27481899520322955,
+      "omitted_token_mass": 0.2342797538815852,
+      "same_support_token_tv": 0.07187147676088179
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.13605943497162526,
+      "native_token_order_disagreement": 0.15833333333333333,
+      "native_sequence_order_disagreement": 0.18229166666666666,
+      "native_wording_distance_change": 0.0020826386725304805
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6105100,
+    "init_seed": 6105102,
+    "menu_seed": 6105106,
+    "test": [
+     9,
+     5,
+     3,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5330685576041332,
+      "token_order_disagreement": 0.45,
+      "sequence_order_disagreement": 0.45729166666666665,
+      "wording_distance_change": 0.12226873286441885
+     },
+     "vary_fit": {
+      "generated_tv": 0.07333333585427362,
+      "token_order_disagreement": 0.08333333333333333,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.020239232192066886
+     },
+     "menu_main": {
+      "probability_variance": 0.0021433833508385934
+     },
+     "fit_main": {
+      "probability_variance": 4.061981694990326e-05
+     },
+     "interaction": {
+      "probability_variance": 1.5032133600022546e-05
+     },
+     "total": {
+      "probability_variance": 0.0021990353013885194
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45592502072599767,
+      "native_token_order_disagreement": 0.37916666666666665,
+      "native_sequence_order_disagreement": 0.4,
+      "native_wording_distance_change": 0.409156268661423,
+      "omitted_token_mass": 0.2618466011431682,
+      "same_support_token_tv": 0.07833853291306189
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.13180526410344878,
+      "native_token_order_disagreement": 0.2,
+      "native_sequence_order_disagreement": 0.19270833333333334,
+      "native_wording_distance_change": 0.018134369650616794
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6105100,
+    "init_seed": 6105103,
+    "menu_seed": 6105106,
+    "test": [
+     9,
+     5,
+     3,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5229605650278588,
+      "token_order_disagreement": 0.42916666666666664,
+      "sequence_order_disagreement": 0.42916666666666664,
+      "wording_distance_change": 0.1359722886895243
+     },
+     "vary_fit": {
+      "generated_tv": 0.07333333585427362,
+      "token_order_disagreement": 0.08333333333333333,
+      "sequence_order_disagreement": 0.03958333333333333,
+      "wording_distance_change": 0.020239232192066886
+     },
+     "menu_main": {
+      "probability_variance": 0.0021433833508385934
+     },
+     "fit_main": {
+      "probability_variance": 4.061981694990326e-05
+     },
+     "interaction": {
+      "probability_variance": 1.5032133600022546e-05
+     },
+     "total": {
+      "probability_variance": 0.0021990353013885194
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4586768614916061,
+      "native_token_order_disagreement": 0.3541666666666667,
+      "native_sequence_order_disagreement": 0.39166666666666666,
+      "native_wording_distance_change": 0.4107912838927539,
+      "omitted_token_mass": 0.2618466011431682,
+      "same_support_token_tv": 0.08021527819088888
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.13605943497162526,
+      "native_token_order_disagreement": 0.15833333333333333,
+      "native_sequence_order_disagreement": 0.18229166666666666,
+      "native_wording_distance_change": 0.0020826386725304805
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6105110,
+    "init_seed": 6105112,
+    "menu_seed": 6105115,
+    "test": [
+     2,
+     0,
+     10,
+     13
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5018315665671882,
+      "token_order_disagreement": 0.375,
+      "sequence_order_disagreement": 0.42916666666666664,
+      "wording_distance_change": 0.12487025809349886
+     },
+     "vary_fit": {
+      "generated_tv": 0.09945556901359881,
+      "token_order_disagreement": 0.09583333333333334,
+      "sequence_order_disagreement": 0.040625,
+      "wording_distance_change": 0.02401425283233663
+     },
+     "menu_main": {
+      "probability_variance": 0.0020567888949138665
+     },
+     "fit_main": {
+      "probability_variance": 6.454513344972147e-05
+     },
+     "interaction": {
+      "probability_variance": 3.198822069818394e-05
+     },
+     "total": {
+      "probability_variance": 0.0021533222490617713
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.48944501588271444,
+      "native_token_order_disagreement": 0.38333333333333336,
+      "native_sequence_order_disagreement": 0.4239583333333333,
+      "native_wording_distance_change": 0.26726341173519735,
+      "omitted_token_mass": 0.2679484969011453,
+      "same_support_token_tv": 0.09085311724057929
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12256668767377116,
+      "native_token_order_disagreement": 0.2,
+      "native_sequence_order_disagreement": 0.1625,
+      "native_wording_distance_change": 0.023819418486427893
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6105110,
+    "init_seed": 6105113,
+    "menu_seed": 6105115,
+    "test": [
+     2,
+     0,
+     10,
+     13
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.485677994048078,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.42083333333333334,
+      "wording_distance_change": 0.13743538247740958
+     },
+     "vary_fit": {
+      "generated_tv": 0.09945556901359881,
+      "token_order_disagreement": 0.09583333333333334,
+      "sequence_order_disagreement": 0.040625,
+      "wording_distance_change": 0.02401425283233663
+     },
+     "menu_main": {
+      "probability_variance": 0.0020567888949138665
+     },
+     "fit_main": {
+      "probability_variance": 6.454513344972147e-05
+     },
+     "interaction": {
+      "probability_variance": 3.198822069818394e-05
+     },
+     "total": {
+      "probability_variance": 0.0021533222490617713
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.49066419735285627,
+      "native_token_order_disagreement": 0.37083333333333335,
+      "native_sequence_order_disagreement": 0.43333333333333335,
+      "native_wording_distance_change": 0.2683781354570305,
+      "omitted_token_mass": 0.2679484969011453,
+      "same_support_token_tv": 0.08086747886313787
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10979897462861171,
+      "native_token_order_disagreement": 0.17916666666666667,
+      "native_sequence_order_disagreement": 0.15729166666666666,
+      "native_wording_distance_change": 0.029874173245830603
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6105110,
+    "init_seed": 6105112,
+    "menu_seed": 6105116,
+    "test": [
+     2,
+     0,
+     10,
+     13
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.5018315665671882,
+      "token_order_disagreement": 0.375,
+      "sequence_order_disagreement": 0.42916666666666664,
+      "wording_distance_change": 0.12487025809349886
+     },
+     "vary_fit": {
+      "generated_tv": 0.08019117523425029,
+      "token_order_disagreement": 0.05416666666666667,
+      "sequence_order_disagreement": 0.028125,
+      "wording_distance_change": 0.013260078693705296
+     },
+     "menu_main": {
+      "probability_variance": 0.0020567888949138665
+     },
+     "fit_main": {
+      "probability_variance": 6.454513344972147e-05
+     },
+     "interaction": {
+      "probability_variance": 3.198822069818394e-05
+     },
+     "total": {
+      "probability_variance": 0.0021533222490617713
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.39970983505487634,
+      "native_token_order_disagreement": 0.2833333333333333,
+      "native_sequence_order_disagreement": 0.3302083333333333,
+      "native_wording_distance_change": 0.2753443174257752,
+      "omitted_token_mass": 0.23214424672318676,
+      "same_support_token_tv": 0.08649464685505301
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.12256668767377116,
+      "native_token_order_disagreement": 0.2,
+      "native_sequence_order_disagreement": 0.1625,
+      "native_wording_distance_change": 0.023819418486427893
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6105110,
+    "init_seed": 6105113,
+    "menu_seed": 6105116,
+    "test": [
+     2,
+     0,
+     10,
+     13
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.485677994048078,
+      "token_order_disagreement": 0.35833333333333334,
+      "sequence_order_disagreement": 0.42083333333333334,
+      "wording_distance_change": 0.13743538247740958
+     },
+     "vary_fit": {
+      "generated_tv": 0.08019117523425029,
+      "token_order_disagreement": 0.05416666666666667,
+      "sequence_order_disagreement": 0.028125,
+      "wording_distance_change": 0.013260078693705296
+     },
+     "menu_main": {
+      "probability_variance": 0.0020567888949138665
+     },
+     "fit_main": {
+      "probability_variance": 6.454513344972147e-05
+     },
+     "interaction": {
+      "probability_variance": 3.198822069818394e-05
+     },
+     "total": {
+      "probability_variance": 0.0021533222490617713
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.3993827352670737,
+      "native_token_order_disagreement": 0.30416666666666664,
+      "native_sequence_order_disagreement": 0.33958333333333335,
+      "native_wording_distance_change": 0.2763072439033565,
+      "omitted_token_mass": 0.23214424672318676,
+      "same_support_token_tv": 0.08106160043558089
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10979897462861171,
+      "native_token_order_disagreement": 0.17916666666666667,
+      "native_sequence_order_disagreement": 0.15729166666666666,
+      "native_wording_distance_change": 0.029874173245830603
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6106000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6106100,
+    "init_seed": 6106102,
+    "menu_seed": 6106105,
+    "test": [
+     6,
+     15,
+     12,
+     14
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.3478319621676661,
+      "token_order_disagreement": 0.3125,
+      "sequence_order_disagreement": 0.37604166666666666,
+      "wording_distance_change": 0.22487640426061145
+     },
+     "vary_fit": {
+      "generated_tv": 0.0977161950990712,
+      "token_order_disagreement": 0.09166666666666666,
+      "sequence_order_disagreement": 0.05,
+      "wording_distance_change": 0.009845420256121992
+     },
+     "menu_main": {
+      "probability_variance": 0.001213040224996373
+     },
+     "fit_main": {
+      "probability_variance": 7.487958059851582e-05
+     },
+     "interaction": {
+      "probability_variance": 2.161965362759411e-05
+     },
+     "total": {
+      "probability_variance": 0.0013095394592224831
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.40418337549928585,
+      "native_token_order_disagreement": 0.3125,
+      "native_sequence_order_disagreement": 0.3927083333333333,
+      "native_wording_distance_change": 0.26279704224060796,
+      "omitted_token_mass": 0.24250166336656281,
+      "same_support_token_tv": 0.059816427208135556
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.09863839917101182,
+      "native_token_order_disagreement": 0.17916666666666667,
+      "native_sequence_order_disagreement": 0.17604166666666668,
+      "native_wording_distance_change": 0.02275806331944839
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6106100,
+    "init_seed": 6106103,
+    "menu_seed": 6106105,
+    "test": [
+     6,
+     15,
+     12,
+     14
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.33191310183177264,
+      "token_order_disagreement": 0.29583333333333334,
+      "sequence_order_disagreement": 0.365625,
+      "wording_distance_change": 0.19554054507818514
+     },
+     "vary_fit": {
+      "generated_tv": 0.0977161950990712,
+      "token_order_disagreement": 0.09166666666666666,
+      "sequence_order_disagreement": 0.05,
+      "wording_distance_change": 0.009845420256121992
+     },
+     "menu_main": {
+      "probability_variance": 0.001213040224996373
+     },
+     "fit_main": {
+      "probability_variance": 7.487958059851582e-05
+     },
+     "interaction": {
+      "probability_variance": 2.161965362759411e-05
+     },
+     "total": {
+      "probability_variance": 0.0013095394592224831
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.40438213016078867,
+      "native_token_order_disagreement": 0.2708333333333333,
+      "native_sequence_order_disagreement": 0.38229166666666664,
+      "native_wording_distance_change": 0.26727886435340836,
+      "omitted_token_mass": 0.24250166336656281,
+      "same_support_token_tv": 0.05818433304784293
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10592849459665366,
+      "native_token_order_disagreement": 0.12083333333333333,
+      "native_sequence_order_disagreement": 0.17604166666666668,
+      "native_wording_distance_change": 0.03728467466428392
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6106100,
+    "init_seed": 6106102,
+    "menu_seed": 6106106,
+    "test": [
+     6,
+     15,
+     12,
+     14
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.3478319621676661,
+      "token_order_disagreement": 0.3125,
+      "sequence_order_disagreement": 0.37604166666666666,
+      "wording_distance_change": 0.22487640426061145
+     },
+     "vary_fit": {
+      "generated_tv": 0.09254397856449612,
+      "token_order_disagreement": 0.09166666666666666,
+      "sequence_order_disagreement": 0.052083333333333336,
+      "wording_distance_change": 0.04496833846059638
+     },
+     "menu_main": {
+      "probability_variance": 0.001213040224996373
+     },
+     "fit_main": {
+      "probability_variance": 7.487958059851582e-05
+     },
+     "interaction": {
+      "probability_variance": 2.161965362759411e-05
+     },
+     "total": {
+      "probability_variance": 0.0013095394592224831
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45234632932499375,
+      "native_token_order_disagreement": 0.375,
+      "native_sequence_order_disagreement": 0.46875,
+      "native_wording_distance_change": 0.44944886008455776,
+      "omitted_token_mass": 0.25616133471576424,
+      "same_support_token_tv": 0.06221351207136246
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.09863839917101182,
+      "native_token_order_disagreement": 0.17916666666666667,
+      "native_sequence_order_disagreement": 0.17604166666666668,
+      "native_wording_distance_change": 0.02275806331944839
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6106100,
+    "init_seed": 6106103,
+    "menu_seed": 6106106,
+    "test": [
+     6,
+     15,
+     12,
+     14
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.33191310183177264,
+      "token_order_disagreement": 0.29583333333333334,
+      "sequence_order_disagreement": 0.365625,
+      "wording_distance_change": 0.19554054507818514
+     },
+     "vary_fit": {
+      "generated_tv": 0.09254397856449612,
+      "token_order_disagreement": 0.09166666666666666,
+      "sequence_order_disagreement": 0.052083333333333336,
+      "wording_distance_change": 0.04496833846059638
+     },
+     "menu_main": {
+      "probability_variance": 0.001213040224996373
+     },
+     "fit_main": {
+      "probability_variance": 7.487958059851582e-05
+     },
+     "interaction": {
+      "probability_variance": 2.161965362759411e-05
+     },
+     "total": {
+      "probability_variance": 0.0013095394592224831
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45303258658131257,
+      "native_token_order_disagreement": 0.3416666666666667,
+      "native_sequence_order_disagreement": 0.46041666666666664,
+      "native_wording_distance_change": 0.4044805216239614,
+      "omitted_token_mass": 0.25616133471576424,
+      "same_support_token_tv": 0.052942798265280124
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.10592849459665366,
+      "native_token_order_disagreement": 0.12083333333333333,
+      "native_sequence_order_disagreement": 0.17604166666666668,
+      "native_wording_distance_change": 0.03728467466428392
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6106110,
+    "init_seed": 6106112,
+    "menu_seed": 6106115,
+    "test": [
+     15,
+     3,
+     4,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.47640213243669527,
+      "token_order_disagreement": 0.3958333333333333,
+      "sequence_order_disagreement": 0.4479166666666667,
+      "wording_distance_change": 0.19256510260230708
+     },
+     "vary_fit": {
+      "generated_tv": 0.11304929064759522,
+      "token_order_disagreement": 0.1,
+      "sequence_order_disagreement": 0.05416666666666667,
+      "wording_distance_change": 0.04223125453737657
+     },
+     "menu_main": {
+      "probability_variance": 0.0017872397479557407
+     },
+     "fit_main": {
+      "probability_variance": 0.00010517018544793318
+     },
+     "interaction": {
+      "probability_variance": 3.2651699609469494e-05
+     },
+     "total": {
+      "probability_variance": 0.0019250616330131433
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.44029393649941784,
+      "native_token_order_disagreement": 0.3625,
+      "native_sequence_order_disagreement": 0.44166666666666665,
+      "native_wording_distance_change": 0.4341880231922747,
+      "omitted_token_mass": 0.2519551296049373,
+      "same_support_token_tv": 0.09209510702965536
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1301917051177292,
+      "native_token_order_disagreement": 0.25833333333333336,
+      "native_sequence_order_disagreement": 0.24166666666666667,
+      "native_wording_distance_change": 0.0044463244247333125
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6106110,
+    "init_seed": 6106113,
+    "menu_seed": 6106115,
+    "test": [
+     15,
+     3,
+     4,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.46690545860993954,
+      "token_order_disagreement": 0.3958333333333333,
+      "sequence_order_disagreement": 0.45,
+      "wording_distance_change": 0.24167793781166824
+     },
+     "vary_fit": {
+      "generated_tv": 0.11304929064759522,
+      "token_order_disagreement": 0.1,
+      "sequence_order_disagreement": 0.05416666666666667,
+      "wording_distance_change": 0.04223125453737657
+     },
+     "menu_main": {
+      "probability_variance": 0.0017872397479557407
+     },
+     "fit_main": {
+      "probability_variance": 0.00010517018544793318
+     },
+     "interaction": {
+      "probability_variance": 3.2651699609469494e-05
+     },
+     "total": {
+      "probability_variance": 0.0019250616330131433
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4331965028689682,
+      "native_token_order_disagreement": 0.32083333333333336,
+      "native_sequence_order_disagreement": 0.4083333333333333,
+      "native_wording_distance_change": 0.43221337741683985,
+      "omitted_token_mass": 0.2519551296049373,
+      "same_support_token_tv": 0.07436177074909024
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11745640496405,
+      "native_token_order_disagreement": 0.15,
+      "native_sequence_order_disagreement": 0.178125,
+      "native_wording_distance_change": 0.01992718087831305
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6106110,
+    "init_seed": 6106112,
+    "menu_seed": 6106116,
+    "test": [
+     15,
+     3,
+     4,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.47640213243669527,
+      "token_order_disagreement": 0.3958333333333333,
+      "sequence_order_disagreement": 0.4479166666666667,
+      "wording_distance_change": 0.19256510260230708
+     },
+     "vary_fit": {
+      "generated_tv": 0.11466008449066417,
+      "token_order_disagreement": 0.10833333333333334,
+      "sequence_order_disagreement": 0.0625,
+      "wording_distance_change": 0.03750165230287178
+     },
+     "menu_main": {
+      "probability_variance": 0.0017872397479557407
+     },
+     "fit_main": {
+      "probability_variance": 0.00010517018544793318
+     },
+     "interaction": {
+      "probability_variance": 3.2651699609469494e-05
+     },
+     "total": {
+      "probability_variance": 0.0019250616330131433
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.47332935629193,
+      "native_token_order_disagreement": 0.38333333333333336,
+      "native_sequence_order_disagreement": 0.4625,
+      "native_wording_distance_change": 0.3380821993962766,
+      "omitted_token_mass": 0.2531501261647312,
+      "same_support_token_tv": 0.08861705874769629
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.1301917051177292,
+      "native_token_order_disagreement": 0.25833333333333336,
+      "native_sequence_order_disagreement": 0.24166666666666667,
+      "native_wording_distance_change": 0.0044463244247333125
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6106110,
+    "init_seed": 6106113,
+    "menu_seed": 6106116,
+    "test": [
+     15,
+     3,
+     4,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.46690545860993954,
+      "token_order_disagreement": 0.3958333333333333,
+      "sequence_order_disagreement": 0.45,
+      "wording_distance_change": 0.24167793781166824
+     },
+     "vary_fit": {
+      "generated_tv": 0.11466008449066417,
+      "token_order_disagreement": 0.10833333333333334,
+      "sequence_order_disagreement": 0.0625,
+      "wording_distance_change": 0.03750165230287178
+     },
+     "menu_main": {
+      "probability_variance": 0.0017872397479557407
+     },
+     "fit_main": {
+      "probability_variance": 0.00010517018544793318
+     },
+     "interaction": {
+      "probability_variance": 3.2651699609469494e-05
+     },
+     "total": {
+      "probability_variance": 0.0019250616330131433
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4637603818741259,
+      "native_token_order_disagreement": 0.3333333333333333,
+      "native_sequence_order_disagreement": 0.4354166666666667,
+      "native_wording_distance_change": 0.35080114807773555,
+      "omitted_token_mass": 0.2531501261647312,
+      "same_support_token_tv": 0.0701122056115979
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.11745640496405,
+      "native_token_order_disagreement": 0.15,
+      "native_sequence_order_disagreement": 0.178125,
+      "native_wording_distance_change": 0.01992718087831305
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6107000,
+  "rows": [
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6107100,
+    "init_seed": 6107102,
+    "menu_seed": 6107105,
+    "test": [
+     15,
+     14,
+     11,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.3945131064545891,
+      "token_order_disagreement": 0.36666666666666664,
+      "sequence_order_disagreement": 0.384375,
+      "wording_distance_change": 0.17212295250851312
+     },
+     "vary_fit": {
+      "generated_tv": 0.06983618721117074,
+      "token_order_disagreement": 0.0375,
+      "sequence_order_disagreement": 0.023958333333333335,
+      "wording_distance_change": 0.031244544919534628
+     },
+     "menu_main": {
+      "probability_variance": 0.0014876437673981148
+     },
+     "fit_main": {
+      "probability_variance": 4.859677551497755e-05
+     },
+     "interaction": {
+      "probability_variance": 7.766149786977953e-06
+     },
+     "total": {
+      "probability_variance": 0.0015440066927000704
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4298652000109212,
+      "native_token_order_disagreement": 0.2875,
+      "native_sequence_order_disagreement": 0.4197916666666667,
+      "native_wording_distance_change": 0.5373028574776748,
+      "omitted_token_mass": 0.25128544774810796,
+      "same_support_token_tv": 0.04321538728077624
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.07115189105786789,
+      "native_token_order_disagreement": 0.0875,
+      "native_sequence_order_disagreement": 0.09791666666666667,
+      "native_wording_distance_change": 0.011673347043902296
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6107100,
+    "init_seed": 6107103,
+    "menu_seed": 6107105,
+    "test": [
+     15,
+     14,
+     11,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.3874829582053808,
+      "token_order_disagreement": 0.36666666666666664,
+      "sequence_order_disagreement": 0.3875,
+      "wording_distance_change": 0.1350515170312443
+     },
+     "vary_fit": {
+      "generated_tv": 0.06983618721117074,
+      "token_order_disagreement": 0.0375,
+      "sequence_order_disagreement": 0.023958333333333335,
+      "wording_distance_change": 0.031244544919534628
+     },
+     "menu_main": {
+      "probability_variance": 0.0014876437673981148
+     },
+     "fit_main": {
+      "probability_variance": 4.859677551497755e-05
+     },
+     "interaction": {
+      "probability_variance": 7.766149786977953e-06
+     },
+     "total": {
+      "probability_variance": 0.0015440066927000704
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.42874964175262087,
+      "native_token_order_disagreement": 0.275,
+      "native_sequence_order_disagreement": 0.42291666666666666,
+      "native_wording_distance_change": 0.5645184141908445,
+      "omitted_token_mass": 0.25128544774810796,
+      "same_support_token_tv": 0.053235960484964165
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.08145867692713793,
+      "native_token_order_disagreement": 0.1,
+      "native_sequence_order_disagreement": 0.11041666666666666,
+      "native_wording_distance_change": 0.013917474676135345
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6107100,
+    "init_seed": 6107102,
+    "menu_seed": 6107106,
+    "test": [
+     15,
+     14,
+     11,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.3945131064545891,
+      "token_order_disagreement": 0.36666666666666664,
+      "sequence_order_disagreement": 0.384375,
+      "wording_distance_change": 0.17212295250851312
+     },
+     "vary_fit": {
+      "generated_tv": 0.061958099685844356,
+      "token_order_disagreement": 0.0375,
+      "sequence_order_disagreement": 0.027083333333333334,
+      "wording_distance_change": 0.03958123861810149
+     },
+     "menu_main": {
+      "probability_variance": 0.0014876437673981148
+     },
+     "fit_main": {
+      "probability_variance": 4.859677551497755e-05
+     },
+     "interaction": {
+      "probability_variance": 7.766149786977953e-06
+     },
+     "total": {
+      "probability_variance": 0.0015440066927000704
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4562871019179017,
+      "native_token_order_disagreement": 0.32916666666666666,
+      "native_sequence_order_disagreement": 0.4791666666666667,
+      "native_wording_distance_change": 0.5066293854304658,
+      "omitted_token_mass": 0.2700602339919618,
+      "same_support_token_tv": 0.04474765345092049
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.07115189105786789,
+      "native_token_order_disagreement": 0.0875,
+      "native_sequence_order_disagreement": 0.09791666666666667,
+      "native_wording_distance_change": 0.011673347043902296
+     }
+    }
+   },
+   {
+    "split": 0,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6107100,
+    "init_seed": 6107103,
+    "menu_seed": 6107106,
+    "test": [
+     15,
+     14,
+     11,
+     0
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.3874829582053808,
+      "token_order_disagreement": 0.36666666666666664,
+      "sequence_order_disagreement": 0.3875,
+      "wording_distance_change": 0.1350515170312443
+     },
+     "vary_fit": {
+      "generated_tv": 0.061958099685844356,
+      "token_order_disagreement": 0.0375,
+      "sequence_order_disagreement": 0.027083333333333334,
+      "wording_distance_change": 0.03958123861810149
+     },
+     "menu_main": {
+      "probability_variance": 0.0014876437673981148
+     },
+     "fit_main": {
+      "probability_variance": 4.859677551497755e-05
+     },
+     "interaction": {
+      "probability_variance": 7.766149786977953e-06
+     },
+     "total": {
+      "probability_variance": 0.0015440066927000704
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4562871019179017,
+      "native_token_order_disagreement": 0.3333333333333333,
+      "native_sequence_order_disagreement": 0.48333333333333334,
+      "native_wording_distance_change": 0.5227741924123638,
+      "omitted_token_mass": 0.2700602339919618,
+      "same_support_token_tv": 0.05213737710345871
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.08145867692713793,
+      "native_token_order_disagreement": 0.1,
+      "native_sequence_order_disagreement": 0.11041666666666666,
+      "native_wording_distance_change": 0.013917474676135345
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 0,
+    "data_seed": 6107110,
+    "init_seed": 6107112,
+    "menu_seed": 6107115,
+    "test": [
+     7,
+     11,
+     9,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4535769532569779,
+      "token_order_disagreement": 0.425,
+      "sequence_order_disagreement": 0.459375,
+      "wording_distance_change": 0.05530951084134357
+     },
+     "vary_fit": {
+      "generated_tv": 0.07657302652650473,
+      "token_order_disagreement": 0.03333333333333333,
+      "sequence_order_disagreement": 0.021875,
+      "wording_distance_change": 0.03425363231686568
+     },
+     "menu_main": {
+      "probability_variance": 0.001874099743335154
+     },
+     "fit_main": {
+      "probability_variance": 5.473497565135308e-05
+     },
+     "interaction": {
+      "probability_variance": 2.398396794640505e-05
+     },
+     "total": {
+      "probability_variance": 0.0019528186869329119
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.45203930010078275,
+      "native_token_order_disagreement": 0.2833333333333333,
+      "native_sequence_order_disagreement": 0.44375,
+      "native_wording_distance_change": 0.4568153348584234,
+      "omitted_token_mass": 0.2399661216674031,
+      "same_support_token_tv": 0.057636518333068196
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.0909692722256436,
+      "native_token_order_disagreement": 0.07916666666666666,
+      "native_sequence_order_disagreement": 0.1,
+      "native_wording_distance_change": 0.0097162120807326
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 0,
+    "data_seed": 6107110,
+    "init_seed": 6107113,
+    "menu_seed": 6107115,
+    "test": [
+     7,
+     11,
+     9,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.48012119534361614,
+      "token_order_disagreement": 0.4375,
+      "sequence_order_disagreement": 0.4791666666666667,
+      "wording_distance_change": 0.036162965991297896
+     },
+     "vary_fit": {
+      "generated_tv": 0.07657302652650473,
+      "token_order_disagreement": 0.03333333333333333,
+      "sequence_order_disagreement": 0.021875,
+      "wording_distance_change": 0.03425363231686568
+     },
+     "menu_main": {
+      "probability_variance": 0.001874099743335154
+     },
+     "fit_main": {
+      "probability_variance": 5.473497565135308e-05
+     },
+     "interaction": {
+      "probability_variance": 2.398396794640505e-05
+     },
+     "total": {
+      "probability_variance": 0.0019528186869329119
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4502897746537817,
+      "native_token_order_disagreement": 0.2916666666666667,
+      "native_sequence_order_disagreement": 0.43854166666666666,
+      "native_wording_distance_change": 0.4728939995576911,
+      "omitted_token_mass": 0.2399661216674031,
+      "same_support_token_tv": 0.06164825066556799
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.08509060864790666,
+      "native_token_order_disagreement": 0.1125,
+      "native_sequence_order_disagreement": 0.09583333333333334,
+      "native_wording_distance_change": 0.010674299758664107
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 0,
+    "menu": 1,
+    "data_seed": 6107110,
+    "init_seed": 6107112,
+    "menu_seed": 6107116,
+    "test": [
+     7,
+     11,
+     9,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.4535769532569779,
+      "token_order_disagreement": 0.425,
+      "sequence_order_disagreement": 0.459375,
+      "wording_distance_change": 0.05530951084134357
+     },
+     "vary_fit": {
+      "generated_tv": 0.07124233634390989,
+      "token_order_disagreement": 0.029166666666666667,
+      "sequence_order_disagreement": 0.027083333333333334,
+      "wording_distance_change": 0.031754985535955
+     },
+     "menu_main": {
+      "probability_variance": 0.001874099743335154
+     },
+     "fit_main": {
+      "probability_variance": 5.473497565135308e-05
+     },
+     "interaction": {
+      "probability_variance": 2.398396794640505e-05
+     },
+     "total": {
+      "probability_variance": 0.0019528186869329119
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.42708011026594866,
+      "native_token_order_disagreement": 0.3,
+      "native_sequence_order_disagreement": 0.41770833333333335,
+      "native_wording_distance_change": 0.4765510279052708,
+      "omitted_token_mass": 0.2585297996058049,
+      "same_support_token_tv": 0.05623450328886581
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.0909692722256436,
+      "native_token_order_disagreement": 0.07916666666666666,
+      "native_sequence_order_disagreement": 0.1,
+      "native_wording_distance_change": 0.0097162120807326
+     }
+    }
+   },
+   {
+    "split": 1,
+    "init": 1,
+    "menu": 1,
+    "data_seed": 6107110,
+    "init_seed": 6107113,
+    "menu_seed": 6107116,
+    "test": [
+     7,
+     11,
+     9,
+     12
+    ],
+    "metrics": {
+     "vary_menu": {
+      "generated_tv": 0.48012119534361614,
+      "token_order_disagreement": 0.4375,
+      "sequence_order_disagreement": 0.4791666666666667,
+      "wording_distance_change": 0.036162965991297896
+     },
+     "vary_fit": {
+      "generated_tv": 0.07124233634390989,
+      "token_order_disagreement": 0.029166666666666667,
+      "sequence_order_disagreement": 0.027083333333333334,
+      "wording_distance_change": 0.031754985535955
+     },
+     "menu_main": {
+      "probability_variance": 0.001874099743335154
+     },
+     "fit_main": {
+      "probability_variance": 5.473497565135308e-05
+     },
+     "interaction": {
+      "probability_variance": 2.398396794640505e-05
+     },
+     "total": {
+      "probability_variance": 0.0019528186869329119
+     },
+     "restricted_fit": {
+      "native_generated_tv": 0.4300860718300517,
+      "native_token_order_disagreement": 0.30416666666666664,
+      "native_sequence_order_disagreement": 0.41354166666666664,
+      "native_wording_distance_change": 0.49045855483240874,
+      "omitted_token_mass": 0.2585297996058049,
+      "same_support_token_tv": 0.051788731204566466
+     },
+     "all_tokens": {
+      "native_generated_tv": 0.08509060864790666,
+      "native_token_order_disagreement": 0.1125,
+      "native_sequence_order_disagreement": 0.09583333333333334,
+      "native_wording_distance_change": 0.010674299758664107
+     }
+    }
+   }
+  ]
+ }
+]

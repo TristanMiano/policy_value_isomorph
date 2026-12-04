@@ -6,6 +6,7 @@ from pathlib import Path
 from run_phase_vi import block_metrics, design, save, summarize
 from policy_value_isomorph.token_recovery import access_block
 from policy_value_isomorph.sequence_outcomes import trajectory_block
+from policy_value_isomorph.sequence_stability import stability_block
 
 OUT = Path(__file__).resolve().parents[1] / "experiments" / "phase_vii"
 STUDIES = {
@@ -14,6 +15,9 @@ STUDIES = {
     "trajectory": (trajectory_block,5100000,"token_product",[
         ("joint_counts","token_product","joint_tv",.025),
         ("outcome","token_product","task_points",.10)]),
+    "stability": (stability_block,6100000,"vary_fit",[
+        ("vary_menu","vary_fit","generated_tv",.035),
+        ("vary_menu","vary_fit","sequence_order_disagreement",.035)]),
 }
 
 

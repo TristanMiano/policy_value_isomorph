@@ -722,7 +722,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Compare cumulative log score, learned continuation ranking, and declared outcome/return value.
   - **Done when:** token and trajectory semantics are not conflated.
 
-- [ ] **95. Run repeated-recovery stability experiments for sequence models.**
+- [x] **95. Run repeated-recovery stability experiments for sequence models.**
+  - Completed 2026-12-03. Crossed two candidate menus with two initializations per split. Measured complete-output and token rankings, distribution distances and synonymous-prompt neighborhoods, retaining all cells and their variance decomposition. [Design](experiments/phase_vii/stability/design.json) · [Results](experiments/phase_vii/stability/summary.json)
   - Measure token ordering, sequence ranking, local semantic neighborhoods, and generated-distribution agreement.
   - **Done when:** candidate-generation variance is separated from value-model variance.
 
