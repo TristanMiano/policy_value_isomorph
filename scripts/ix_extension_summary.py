@@ -90,9 +90,9 @@ def read_groups(game: str, arm: str, blocks: range) -> dict[str, np.ndarray]:
                     )
                 )
                 previous = exact.get("previous_held96", exact["held96"])
-                arrays["largest_recheck_shift"].append(
-                    np.max(np.abs(previous - exact["held96"]))
-                )
+                change = exact["held96"] - previous
+                arrays["largest_recheck_shift"].append(np.max(np.abs(change)))
+                arrays["other43_recheck_shift"].append(change[:32, 1:].mean(-1))
     return {k: np.stack(v) for k, v in arrays.items()}
 
 
@@ -182,6 +182,9 @@ def write_tables(blocks: range, destination) -> None:
             }
             replay[arm]["largest_single_group_teacher_job_prize_shift"] = float(
                 data["largest_recheck_shift"].max()
+            )
+            replay[arm]["largest_pooled_other43_teacher_prize_shift"] = float(
+                np.abs(data["other43_recheck_shift"].mean(0)).max()
             )
             for panel, ids in PANELS.items():
                 for mode in ["held96", "held192", "initial"]:

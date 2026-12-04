@@ -4,6 +4,8 @@
 
 ## What the second player could reuse
 
+The three-game extension tests how the original ranking changes with 32 individual teachers, sampled training labels and two different games. It also measures what survives into the third player at three training budgets. [Phase IX extension](PHASE_IX_EXTENSION.md)
+
 Checkpoint J revisited the ranking across the entire reward collection, including the same comparison with winning removed for every teacher. It also replayed the archived descendants with a forward probability calculation. [Checkpoint J findings](CHECKPOINT_J.md)
 
 A *payoff-span point* is one percentage point of the declared range from −1 to +1. One point means 0.02 more expected prize. Each result below gives the mean and sample standard deviation across 32 independent groups, followed by the paired 95% confidence interval. Each group had two independent board partitions, two network starts per partition and twelve fresh prizes. The 384 new prize draws were evenly divided among six families. Four families were familiar from development. Two introduced new ways to score connected groups and pairs of marks across the center.

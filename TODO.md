@@ -4,7 +4,7 @@ Last updated 2026-12-04
 
 ## Resume here
 
-**Next is Phase X, Task 110, reconciling the claim ledger.** Phase IX and Checkpoint J are complete. Ordinary winning ranked first among individual teaching rewards on the equally weighted downstream jobs, including when winning itself was removed. The review records how the ranks change with the job weights, starting boards and controls, and which advantages survived another generation. [Checkpoint J review](CHECKPOINT_J.md) · [Phase IX findings](PHASE_IX.md) · [Task 110](#phase-x--synthesis-release-and-future-branches)
+**Next is Phase X, Task 110, reconciling the claim ledger.** Checkpoint J found that ordinary winning ranked first among 16 individual teaching rewards in its original tic-tac-toe experiment, including when winning was removed from the later jobs. The Phase IX extension compares 32 teaching rewards in three games and follows their effects through another generation. [Three-game results](PHASE_IX_EXTENSION.md) · [Original Checkpoint J review](CHECKPOINT_J.md) · [Task 110](#phase-x--synthesis-release-and-future-branches)
 
 Checkpoint I is complete. Its two-game review compared the original and value networks on the same boards and measured the moves changed by altering their hidden units. [Checkpoint I decision](CHECKPOINT_I.md) · [Policy and value comparisons](experiments/phase_viii/checkpoint_i/results.md) · [Phase VIII research](PHASE_VIII.md)
 
@@ -897,6 +897,11 @@ Which tic-tac-toe scoring rules teach a player distinctions that other players c
 Completed 4 December 2026. The review replayed 3,556 saved players with a forward game calculation and reconstructed the reported comparisons from all 128 fits. [Checkpoint J decision](CHECKPOINT_J.md) · [Review data and fixed selection](experiments/phase_ix/checkpoint_j/SELECTION.md)
 
 ---
+
+## Phase IX extension — Which teaching rewards transfer across games?
+
+- [x] Repeat the 16-reward comparison in tic-tac-toe and Connect Four, add 4×4 Reversi, and expand to 32 teachers. Match starts, opponents and later jobs. Measure what the original player earns and calibrate the sampled training labels against exact tic-tac-toe calculations.
+- [x] Compare winning, losing and creating two opportunities on reserved scoring rules. Reweight the later jobs by family. Measure how the original advantage changes across three middle purposes and 32, 128 or 512 final training positions. [Findings](PHASE_IX_EXTENSION.md) · [Rules, repetitions and fitted players](experiments/phase_ix_extension/README.md)
 
 # Phase X — Synthesis, release, and future branches
 
