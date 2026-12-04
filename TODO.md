@@ -6,6 +6,8 @@ Last updated 2026-12-03
 
 **Checkpoint H is complete. Phase VIII begins with Task 100, which has not started.** The review records which observations can support copying a decision, predicting a changed choice and estimating consequences across the tested domains. [Checkpoint H review](CHECKPOINT_H.md) · [Phase VII results](PHASE_VII.md)
 
+A completed detour tested learning a discounted whole-game value directly from a frozen original's moves in tic-tac-toe and Connect Four. It includes exact reward comparisons, held-out move agreement, external game outcomes and a control for who moves last. [Findings and reproduction](experiments/inverse_value/README.md)
+
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
 Complete exactly one numbered task or one checkpoint per focused work session unless Tristan explicitly requests a larger batch. Preserve completed history, record negative results, and treat checkpoint revisions as part of the research rather than as administrative cleanup.

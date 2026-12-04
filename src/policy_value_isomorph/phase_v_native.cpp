@@ -328,6 +328,58 @@ struct Engine : Rules {
         }
         return a;
     }
+    int panel_reply(State s, int opponent, U seed, int ply) {
+        int steps = 0, calls = 0;
+        return sample(law(s, {double(opponent), 0, 0, -1}, steps, calls), legal(s),
+                      noise(seed + ply * 397));
+    }
+    // Uniform continuations use the same state/replicate stream as VisitPlanner.
+    // Mode 0 queries the original for auditing only, 1 reads training demonstrations,
+    // 2 reproduces the archived two-stage Q teacher, and 3 holds terminal frequency at 1/2.
+    py::array_t<double> terminal_returns(const std::vector<State> &roots, U seed, int paths, int mode,
+                                         const std::vector<State> &seen, const std::vector<int> &moves) {
+        if (paths <= 0) throw std::invalid_argument("positive number of continuations required");
+        if (seen.size() != moves.size() || mode < 0 || mode > 3)
+            throw std::invalid_argument("unknown terminal score or mismatched demonstrations");
+        std::unordered_map<State, int, Hash> demonstrated;
+        for (size_t i = 0; i < seen.size(); ++i) demonstrated.emplace(seen[i], moves[i]);
+        py::array_t<double> result({int(roots.size()), actions});
+        auto z = result.mutable_unchecked<2>();
+        for (int i = 0; i < int(roots.size()); ++i) {
+            State root = roots[i];
+            unsigned offered = legal(root);
+            for (int first_move = 0; first_move < actions; ++first_move) {
+                z(i, first_move) = 0;
+                if (!(offered & (1u << first_move))) continue;
+                for (int rep = 0; rep < paths; ++rep) {
+                    State s = root;
+                    int a = first_move;
+                    double factor = 1;
+                    U key = scramble(seed + rep);
+                    for (;;) {
+                        State child = next(s, a);
+                        unsigned options = legal(child);
+                        if (!options) {
+                            double utility;
+                            if (mode == 0) utility = a == best(s, 0).move;
+                            else if (mode == 2) utility = std::sqrt(score(s, child, a, 2));
+                            else if (mode == 3) utility = std::sqrt(0.5);
+                            else {
+                                auto it = demonstrated.find(s);
+                                utility = it == demonstrated.end() ? 1. / bits(legal(s)) : double(a == it->second);
+                            }
+                            z(i, first_move) += factor * utility / paths;
+                            break;
+                        }
+                        s = child;
+                        a = nth(options, noise(key ^ Hash{}(s)));
+                        factor *= -.9;
+                    }
+                }
+            }
+        }
+        return result;
+    }
     std::vector<State> trajectory(State s, Spec x, Spec o, U seed) {
         std::vector<State> path{s};
         int steps = 0, calls = 0;
@@ -547,6 +599,8 @@ PYBIND11_MODULE(_phase_v_native, m) {
         .def("continuation_visits", &Engine::continuation_visits)
         .def("fitted_paths", &Engine::fitted_paths)
         .def("match", &Engine::match)
+        .def("panel_reply", &Engine::panel_reply)
+        .def("terminal_returns", &Engine::terminal_returns)
         .def("trajectory", &Engine::trajectory)
         .def_readwrite("draw_value", &Engine::draw_value);
     py::class_<WinPlanner>(m, "WinPlanner")
