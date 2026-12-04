@@ -1,6 +1,6 @@
 # Checkpoint I · What the players and the value networks represent
 
-**Review decision, 3 December 2026.** Keep the project title *Policy-to-Value Reconstruction Demo*. The experiments support a specific internal interpretation. Some hidden units contribute to choosing the original player's favorite move. Others carry information about what is likely to happen to the player who just moved or to the player about to reply. Which interpretation fits depends on the training objective, the board and how the unit connects to the output. The original player and its reconstruction can favor the same move while computing it differently. Tasks 100–109 and both Phase VIII modules are complete. Phase IX begins with Task 110.
+**Review decision, 3 December 2026.** Keep the project title *Policy-to-Value Reconstruction Demo*. The experiments support a specific internal interpretation. Some hidden units contribute to choosing the original player's favorite move. Others carry information about what is likely to happen to the player who just moved or to the player about to reply. Which interpretation fits depends on the training objective, the board and how the unit connects to the output. The original player and its reconstruction can favor the same move while computing it differently. Tasks 100–109 and both Phase VIII modules are complete. At the time of this review the next scheduled item was synthesis Task 110. The current roadmap places the cross-reward study before synthesis. [Current task](TODO.md#resume-here)
 
 ## Ask both networks about the same board
 
