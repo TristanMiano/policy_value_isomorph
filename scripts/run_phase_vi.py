@@ -10,6 +10,7 @@ from scipy.special import ndtr
 from scipy.stats import chi2, t
 
 from policy_value_isomorph.control_recovery import control_block
+from policy_value_isomorph.continuous_sampling import sampling_block
 from policy_value_isomorph.phase_iv_statistics import compare, describe, holm
 
 OUT = Path(__file__).resolve().parents[1] / "experiments" / "phase_vi"
@@ -17,6 +18,9 @@ OUT = Path(__file__).resolve().parents[1] / "experiments" / "phase_vi"
 DESIGNS = {"control": (1010000, "local", [
     ("menu", "local", "action_error", .035), ("return", "local", "return40", 3.0)])}
 RUN = {"control": control_block}
+DESIGNS["sampling"] = (2010000, "physical", [
+    ("physical", "equal", "quantile_error", .025), ("warm", "physical", "return40", 2.)])
+RUN["sampling"] = sampling_block
 
 
 def save(path: Path, value: object) -> None:
@@ -77,9 +81,11 @@ def summarize(blocks, plan, reference):
     for name, metrics in blocks[0].items():
         for endpoint in metrics:
             row = dict(method=name, endpoint=endpoint, **describe([b[name][endpoint] for b in blocks]))
+            ref = "fixed_command" if name.startswith("fixed_") else reference
             same_units = endpoint != "curvature" or name != "return"
-            if name != reference and same_units and endpoint in blocks[0][reference]:
-                row["paired"] = compare(delta(blocks, name, reference, endpoint))
+            if name != ref and same_units and endpoint in blocks[0][ref]:
+                row["reference"] = ref
+                row["paired"] = compare(delta(blocks, name, ref, endpoint))
             rows.append(row)
     holm([r["paired"] for r in rows if "paired" in r])
     return dict(reference=reference, primary=primary, measures=rows)

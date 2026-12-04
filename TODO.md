@@ -666,7 +666,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Compare exact distance-to-action encodings, local policy distillation, sampled candidate rankings, and return critics.
   - **Done when:** 1D/2D slices and local geometry metrics are validated.
 
-- [ ] **86. Measure continuous-domain stability and stochastic completion.**
+- [x] **86. Measure continuous-domain stability and stochastic completion.**
+  - Completed 2026-12-03. Sixteen fresh original controllers supplied repeated fits and paired physical episodes. Measured probability and behavior changes with sampling temperature, physical units, cell spacing, and independent fits. Two sampling widths with the same deterministic favorite produced different action distributions. [Design and scope](experiments/phase_vi/PROTOCOL.md) · [Measured effects](experiments/phase_vi/sampling/summary.json)
   - Account for base measures, action scaling, candidate density, and temperature.
   - **Done when:** induced densities and controller behavior are compared across independent recoveries.
 
