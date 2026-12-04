@@ -727,7 +727,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Measure token ordering, sequence ranking, local semantic neighborhoods, and generated-distribution agreement.
   - **Done when:** candidate-generation variance is separated from value-model variance.
 
-- [ ] **96. Add an optional small open-weight LLM adapter.**
+- [x] **96. Add an optional small open-weight LLM adapter.**
+  - Completed 2026-12-03. Exercised a pinned 134,515,008-parameter text model locally on 32 prompts. Recorded full-vocabulary probabilities of the offered letters, raw scores, ordinary choices and draws, all pairwise choices and fresh replies after removing the favorite. [Adapter](src/policy_value_isomorph/language_adapter.py) · [Per-prompt records](experiments/phase_vii/language.json)
   - Prefer a model small enough for reproducible local experiments; make `transformers` an optional dependency.
   - **Done when:** logits/probabilities, constrained candidates, and black-box-like modes can all be exercised.
 
