@@ -30,7 +30,7 @@ def model_rows(block,k,f,fixed=False):
         yield "menu",[torch.zeros_like(x[:,:1])]
         rand=Bank(1,[10,64,64,64,64,9],seed(block,k,f,108))
         yield "untrained",[v[0] for v in rand(x[None],hidden=True)]
-        for name,tag in (("reconstruct","reconstruct64_640"),("shared","shared64_640"),("shared_equal","shared_equal64_10240")):
+        for name,tag in (("reconstruct","reconstruct64_640"),("shared","shared64_640"),("shared_equal","shared_equal64_10240"),("shared_matched","shared_matched64_640")):
             if (dst/(tag+".npz")).exists():
                 model=restore(dst/(tag+".npz"))
                 yield name,[v[0] for v in model(x[None],hidden=True)]

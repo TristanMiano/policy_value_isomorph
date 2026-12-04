@@ -52,6 +52,12 @@ class Graph:
             for n,subset in enumerate((ids[:a],ids[a:b],ids[b:])):
                 group[np.isin(self.orbit,subset) & (self.ply==ply)]=n
         group[0]=2
+        if self.fixed:
+            normal=graph(False)
+            lookup=np.full(3**9,-1,dtype=np.int8)
+            lookup[normal.ids]=normal.split(block,k)
+            common=lookup[self.ids]>=0
+            group[common]=lookup[self.ids[common]]
         return group
 
 @lru_cache
@@ -150,17 +156,11 @@ def solve(g,terminal,random=False):
         val[:,p,other]=(val[:,child,other]*legal).sum(2)/legal.sum(1)
     return q,val
 
-def starts(g,split,common=False):
+def starts(g,split):
     result=np.zeros((2,len(g.cells),2))
     result[0,0,:]=.5
     eligible=(split==2)&~g.end&(g.ply>0)
-    if common:
-        # A common-start comparison uses precisely the ordinary graph's held boards.
-        small=graph(False)
-        eligible=np.isin(g.ids,small.ids[split_common(small,split,g)]) if common is True else np.isin(g.ids,common)
     for seat in (0,1):
         p=eligible&(g.ply%2==seat);result[1,p,seat]=.5/p.sum()
     return result
 
-def split_common(small,split,g):
-    return (np.isin(small.ids,g.ids[split==2]) & ~small.end & (small.ply>0))

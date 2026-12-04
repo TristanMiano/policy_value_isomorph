@@ -67,23 +67,40 @@ def sourcefit(g,q,part,block,k,f,mode,width=64,steps=640,selected=None):
     multi=mode.startswith("shared")
     outputs={"reconstruct":10,"joint":18}.get(mode,9*n if multi else 9)
     model=Bank(1 if multi or mode=="reconstruct" else n,[10,*[width]*4,outputs],seed(block,k,f,108))
-    opt=torch.optim.Adam(model.parameters(),lr=.002,fused=(DEVICE=="cuda"))
+    opt=torch.optim.Adam(model.parameters(),lr=.002,fused=(DEVICE=="cuda"),capturable=(DEVICE=="cuda"))
     draws=rng(block,k,f,110).choice(ids,(steps,128))
     batches=torch.as_tensor(draws,device=DEVICE)
-    def loss(i):
+    def loss(i,sampled=False):
         z=model(x[:,i]);m=mask[i]
         if mode=="reconstruct":return (z-x[:,i]).square().mean((1,2))
         if multi:z=z[0].reshape(len(i),n,9).transpose(0,1)
         pred=z[:,:,-9:]
         mse=(((pred-tgt[:,i]).square()*m).sum(2)/den[i]).mean(1)
+        if mode=="shared_matched" and sampled:
+            # Each of 16 rewards labels exactly eight of the 128 sampled roots.
+            byroot=((pred-tgt[:,i]).square()*m).sum(2)/den[i]
+            j=torch.arange(len(i),device=DEVICE)
+            return byroot[j%n,j].mean().reshape(1)
         if mode in ("choice","joint"):
             logp=z[:,:,:9].masked_fill(m==0,-1e5).log_softmax(2)
             ce=-(choice[:,i]*logp).sum(2).mean(1)
             return ce if mode=="choice" else ce+mse
         return mse
     history={};dst=folder(block,k,f,g.fixed);dst.mkdir(parents=True,exist_ok=True)
+    use_graph=DEVICE=="cuda" and os.getenv("PVI_IX_EAGER")!="1"
+    captured=None
     for step,i in enumerate(batches,1):
-        opt.zero_grad(set_to_none=True);loss(i).sum().backward();opt.step()
+        if use_graph and step>=5:
+            if captured is None:
+                static=i.clone();captured=torch.cuda.CUDAGraph()
+                opt.zero_grad(set_to_none=True)
+                with torch.cuda.graph(captured):
+                    loss(static,sampled=True).sum().backward()
+                    opt.step()
+            static.copy_(i)
+            captured.replay()
+        else:
+            opt.zero_grad(set_to_none=True);loss(i,sampled=True).sum().backward();opt.step()
         if step in {64,256,640,steps}:
             with torch.no_grad():
                 history[step]=[loss(tensor(a,torch.long)).cpu().tolist() for a in (ids,valid)]
@@ -94,7 +111,7 @@ def sourcefit(g,q,part,block,k,f,mode,width=64,steps=640,selected=None):
 def train_slot(block,k,f,fixed=False,extra=False):
     dst=folder(block,k,f,fixed);dst.mkdir(exist_ok=True,parents=True)
     g=graph(fixed);names,groups,r=rewards(g);q,_=solve(g,r);part=g.split(block,k)
-    modes=[("q",64,1280),("reconstruct",64,640),("shared",64,640),("shared_equal",64,640*len(names))]
+    modes=[("q",64,1280),("reconstruct",64,640),("shared",64,640),("shared_equal",64,640*len(names)),("shared_matched",64,640)]
     if fixed:modes=[("q",64,640)]
     if extra:modes=[("choice",64,640),("joint",64,640),("q",8,640)]
     for mode,width,steps in modes:
