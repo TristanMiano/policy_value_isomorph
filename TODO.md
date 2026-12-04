@@ -681,7 +681,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Make context/history, output candidates, transition/evaluation semantics, and task loss explicit.
   - **Done when:** the mapping is not merely metaphorical and supports counterfactual candidate scoring.
 
-- [ ] **89. Implement a forecasting-policy pilot.**
+- [x] **89. Implement a forecasting-policy pilot.**
+  - Completed 2026-12-03. Completed the planned 16 independent forecasters with whole series withheld and four reconstructions per original. Measured copying error, distributions over alternative forecasts, and realized prediction loss. [Measured effects](experiments/phase_vi/forecast/summary.json) · [Alternative forecasts and predictive uncertainty](experiments/phase_vi/forecast/alternatives.png)
   - Use a small deterministic and probabilistic forecaster; recover decoder score and negative-loss/return-like value over candidate forecasts.
   - **Done when:** nearby forecast alternatives and uncertainty can be visualized.
 

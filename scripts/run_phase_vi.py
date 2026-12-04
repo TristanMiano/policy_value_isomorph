@@ -11,6 +11,7 @@ from scipy.stats import chi2, t
 
 from policy_value_isomorph.control_recovery import control_block
 from policy_value_isomorph.continuous_sampling import sampling_block
+from policy_value_isomorph.forecast_recovery import forecast_block
 from policy_value_isomorph.phase_iv_statistics import compare, describe, holm
 
 OUT = Path(__file__).resolve().parents[1] / "experiments" / "phase_vi"
@@ -21,6 +22,9 @@ RUN = {"control": control_block}
 DESIGNS["sampling"] = (2010000, "physical", [
     ("physical", "equal", "quantile_error", .025), ("warm", "physical", "return40", 2.)])
 RUN["sampling"] = sampling_block
+DESIGNS["forecast"] = (3010000, "sample_copy", [
+    ("outcome", "sample_copy", "mse", .015), ("outcome", "sample_copy", "menu_error", .035)])
+RUN["forecast"] = forecast_block
 
 
 def save(path: Path, value: object) -> None:
