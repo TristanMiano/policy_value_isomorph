@@ -20,6 +20,8 @@ The visit-only VNM follow-up refitted the networks using board occupancy and sup
 
 The cross-reward tic-tac-toe study measures what a second player earns for a new purpose when it can see only a first player’s frozen internal activities. A third player then receives the second player’s activities and learns another purpose. [Checkpoint J and the ranking across all rewards](CHECKPOINT_J.md) · [Phase IX findings](PHASE_IX.md) · [Reward definitions and study design](PHASE_IX_DESIGN.md) · [Roadmap](TODO.md#resume-here)
 
+The Phase IX extension repeats this experiment in tic-tac-toe, Connect Four and 4×4 Reversi with 32 possible teaching rewards. It measures what each original learned, what a later player can reuse, and how much of winning's advantage survives a change of purpose. [Three-game findings](PHASE_IX_EXTENSION.md) · [Scoring rules and reproduction](experiments/phase_ix_extension/README.md)
+
 The research protocols keep quantitative questions numerical, require definitions at first use, preserve plausible readings of the thesis and give constructive examples and limitations comparable scrutiny. [Research stance](RESEARCH_STANCE.md) · [Mandatory protocols](AGENTS.md#mandatory-research-protocols)
 
 The continuous-control and forecasting experiments compare scores learned from original decisions with scores learned from their consequences. They measure how closely a reconstruction copies motor commands or forecasts, how well it performs the task, and which choice it predicts when options change. [Phase VI findings](PHASE_VI.md) · [Reproduction and independent measurements](experiments/phase_vi/README.md)

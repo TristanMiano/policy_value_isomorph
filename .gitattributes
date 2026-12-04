@@ -12,3 +12,6 @@ experiments/tictactoe_choice_training/**/*.npz binary
 experiments/phase_ix/**/*.npz binary
 experiments/phase_ix/**/*.json text eol=lf
 experiments/phase_ix/**/*.tsv text eol=lf
+experiments/phase_ix_extension/**/*.npz binary
+experiments/phase_ix_extension/**/*.zip binary
+experiments/phase_ix_extension/**/*.tsv text eol=lf

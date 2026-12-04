@@ -1,0 +1,31 @@
+# Rebuild the per-position training arrays and full local fit cache from collection seeds.
+**/b???/data.npz
+**/b???/*/results.npz
+**/b???/*/single.npz
+**/b???/*/shared_all.npz
+**/b???/*/shared_matched.npz
+# Two independently initialized examples include full per-game outputs and original weights.
+!**/b001/*/results.npz
+!**/b100/*/results.npz
+!**/b001/*/single.npz
+!**/b100/*/single.npz
+!**/b001/*/shared_*.npz
+!**/b100/*/shared_*.npz
+**/*.part.npz
+# Complete individual records ship in lossless 16-group archives.
+**/b???/checks.npz
+**/b???/collection.npz
+**/b???/*/group.npz
+**/b???/*/enumerated.npz
+**/b???/*/source_diagnostics.npz
+!**/b001/checks.npz
+!**/b001/collection.npz
+!**/b001/*/group.npz
+!**/b001/*/enumerated.npz
+!**/b001/*/source_diagnostics.npz
+!**/b100/checks.npz
+!**/b100/collection.npz
+!**/b100/*/group.npz
+!**/b100/*/enumerated.npz
+!**/b100/*/source_diagnostics.npz
+**/*.part.zip

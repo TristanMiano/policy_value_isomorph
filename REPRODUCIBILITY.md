@@ -26,6 +26,8 @@ The hidden-unit study uses the existing Phase V environment. It includes the fro
 
 ## Determinism and seeds
 
+The Phase IX cross-reward extension uses the existing `phase-ix` extra and a Linux C++17 compiler with OpenMP. Group archives support rebuilding the comparisons without a GPU. [Commands, fitted players and archive layouts](experiments/phase_ix_extension/README.md#reading-and-reproducing-the-evidence)
+
 A **seed** is an integer used to repeat the same sequence of random choices. Use `seed` in `generate_off_policy_dataset` to reproduce positions from games in which both players draw uniformly among legal moves at every turn. For networks trained to copy moves or predict payoffs, use it in `train_policy_mlp`, `train_value_mlp` or `train_q_mlp`. The command-line programs accept `--seed` for data generation, training and evaluation. The training and evaluation recipes use seed 13. The short end-to-end check uses seed 28.
 
 ## Continuing a training run
