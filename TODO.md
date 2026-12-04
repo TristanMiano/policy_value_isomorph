@@ -707,7 +707,8 @@ Tasks 60–61 run before the backend migration. Use their graph, manifests, and 
   - Distinguish token score, sequence score, outcome value, and agent return.
   - **Done when:** the notation handles finite candidate sets and open-ended generation.
 
-- [ ] **92. Build a tiny autoregressive sequence-model fixture.**
+- [x] **92. Build a tiny autoregressive sequence-model fixture.**
+  - Completed 2026-12-03. Defined a frozen four-color generator. All 160 decision histories of the fixed example recover their exact rational token probabilities, and every complete-output law sums to one. [Source](src/policy_value_isomorph/sequence_policy.py) · [Exact fixtures](tests/test_sequence_policy.py)
   - Train or define a small inspectable model where logits and exact sequence probabilities are available.
   - **Done when:** token-level value-form round trips are exact.
 
