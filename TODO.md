@@ -4,7 +4,9 @@ Last updated 2026-12-04
 
 ## Resume here
 
-**Checkpoint I is complete. Phase IX starts with Task 110, which has not started.** The two-game review compared the original and value networks on the same boards and measured the moves changed by altering their hidden units. [Checkpoint I decision](CHECKPOINT_I.md) · [Policy and value comparisons](experiments/phase_viii/checkpoint_i/results.md) · [Phase VIII research](PHASE_VIII.md)
+**Next is Phase IX, Task 118. Specify what counts as transfer and verify the closest prior work.** A teaching reward is the scoring rule under which the first player learns. Transfer measures how well a new player learns a different scoring rule from the first player's frozen internal activities. Start by specifying what each player may see, how to score its play, and what this experiment adds to existing work. Phase IX runs through Task 131 and Checkpoint J. Phase X then begins with Task 110. Task numbers identify work permanently, and the phase order sets execution order. [Phase IX tasks](#phase-ix--cross-reward-representation-transfer-and-recursive-judgment) · [Experiment design](PHASE_IX_DESIGN.md)
+
+Checkpoint I is complete. Its two-game review compared the original and value networks on the same boards and measured the moves changed by altering their hidden units. [Checkpoint I decision](CHECKPOINT_I.md) · [Policy and value comparisons](experiments/phase_viii/checkpoint_i/results.md) · [Phase VIII research](PHASE_VIII.md)
 
 A completed follow-up compared every hidden layer of a frozen player with the corresponding layers of value networks trained on its own moves. It includes four-layer experiments in both games, the original two-layer tic-tac-toe players, and the earlier Connect Four value networks that used straight-line patterns. [Findings and limits](LAYER_DEPTH.md) · [Data and reproduction](experiments/layer_depth/README.md)
 
@@ -827,7 +829,76 @@ The completed study compares networks trained to predict the original's chosen m
 
 ---
 
-# Phase IX — Synthesis, release, and future branches
+# Phase IX — Cross-Reward Representation Transfer and Recursive Judgment
+
+Which tic-tac-toe scoring rules teach a player distinctions that other players can use? An **encoder** is the part of a network that converts a board into internal activities. A **readout** learns to choose moves using only those frozen activities. In a third generation, the next player inherits the second player's internal activities. This tests how much useful structure persists across successive purposes. A player's return is its expected payoff over complete games. Its regret is how much payoff it gives up relative to the best player facing the same opponent from the same starting boards. Each repetition uses new training randomness and withholds board groups from fitting to measure performance on unseen positions. The phase uses new task IDs 118–131. [Design, reward definitions, measures and prior work](PHASE_IX_DESIGN.md)
+
+- [ ] **118. Specify what counts as transfer and verify the closest prior work.**
+  - After Checkpoint I and the whole-layer follow-up, compare source-move agreement, readable board information and earned payoff under a new reward. Which claims would each measurement support?
+  - **Done when** the study contract identifies who sees boards, rewards and legal moves at each stage, and a cited evidence table compares the named papers and Value Logic results by method, finding and remaining question.
+
+- [ ] **119. Define and partition the reward population.**
+  - After 118, compare outcome preferences, game length, square ownership, patterns, mixed features and random terminal scores. How much duplication arises from rescaling, reversing or rotating a rule?
+  - **Done when** the versioned reward registry specifies formula, seat, timing, scale, seed, family weight, tie convention and horizon for each rule, with separate development and sealed target lists and worked scoring examples.
+
+- [ ] **120. Build the exact game evaluator and audit its information boundaries.**
+  - After 119, calculate what each legal move earns against a uniformly random opponent, first under optimal subsequent play and then under each actual learner. Compare backward calculation with independent enumeration.
+  - **Done when** fixtures replay ordinary and nine-placement games, both seats, multiple-line endings, reward symmetries and disjoint board groups. Publish the input audit and the exact random and optimal reference returns per reward and start population.
+
+- [ ] **121. Train and freeze matched source players.**
+  - After 120, how closely does a network predicting returns for all moves learn its assigned reward on common boards? Compare equal training budgets and several checkpoints against the exact values.
+  - **Done when** source weights, board partitions, optimization settings, training losses, legal action errors and actual source returns are saved per repeat. Document source underfitting and retain its checkpoints for matched comparisons.
+
+- [ ] **122. Build frozen-input learners and comparison encoders.**
+  - After 121, compare a weighted sum of frozen activities with a small nonlinear readout at each layer. What can raw cells, a legal-move menu alone, a random network, a board-reconstruction network and a network trained on several rewards supply?
+  - **Done when** every row runs on matched target boards and budgets, tests verify that each learned readout sees only the specified input and the encoder stays fixed, and reloadable example weights reproduce choices.
+
+- [ ] **123. Pilot the complete source-to-target table.**
+  - After 122, which differences depend most on the reward family, the number of target boards, the network layer or the training start? Run the planned 16-reward pilot in five independent blocks, keeping individual repetitions.
+  - **Done when** all ordered pairs, including same-reward pairs, have return and error curves on empty and intermediate starts, with a record of runtime, memory, target variation and the cost of the later comparisons.
+
+- [ ] **124. Fix the confirmation design from pilot variation.**
+  - After 123, compare allocations of fresh reward draws, board partitions, source starts and readout starts for the specified precision of paired effects. Include the later interaction and third-generation comparisons in the budget.
+  - **Done when** the dated design fixes populations, estimands, family weights, primary comparisons, uncertainty methods, repeat counts, compute budget, selection rules and untouched evaluation seeds before confirmation begins.
+
+- [ ] **125. Measure the confirmation transfer matrix.**
+  - After 124, what return does each frozen source support on each target? Compare own-reward, other-reward and other-family transfer against Task 122's controls, at each budget and depth.
+  - **Done when** every planned cell has per-repeat results, actual return, regret, learning curves, family-balanced summaries, weakest-family results and paired uncertainty. Keep empty-board and intermediate-start results separately.
+
+- [ ] **126. Test how teacher rankings generalize.**
+  - After 125, compare the development-selected teachers on fresh target draws, wholly reserved families and altered family weights. Measure the effect of width, limited data and precision of stored activities on usable information.
+  - **Done when** the locked ordering, fresh returns, rank uncertainty, board-reconstruction and capacity controls, and changes in advantage relative to raw boards and shared training are published together.
+
+- [ ] **127. Compare learning move choices with learning their returns.**
+  - After 125, train matched sources to predict only the preferred moves, only action values, or both. How much does the transfer profile depend on the training target and on how well the source itself plays?
+  - **Done when** the three source types have matched-board transfer comparisons, independently fitted same-objective controls, source-fit curves and paired estimates on the preselected reward panel.
+
+- [ ] **128. Compare fixed examples with learning through play.**
+  - After 125 and 127, how much of a teacher's advantage comes from the boards it visits? Compare equal interaction budgets, learning from a common collection of games and exchanging collections across rewards.
+  - **Done when** complete game records, coverage by position and action, fit losses, own-task returns and paired transfer differences distinguish exposure to different examples from the use made of shared examples.
+
+- [ ] **129. Change what ends the game.**
+  - After 120 and 125, compare ordinary stopping at a line with always placing nine marks. How much does the return earned from a conventional-win teacher depend on lines already deciding when play ends?
+  - **Done when** both rule sets have separately computed references, matched comparisons on boards legal in both, full-population results and explicit accounting for rewards that become constant.
+
+- [ ] **130. Train and evaluate a third generation.**
+  - After 124–126, freeze the second learner's hidden layer and fit a third player on fresh final rewards. Compare descendants of strong, middle and weak development sources at the same intermediate reward, final target and capacity.
+  - **Done when** each source–intermediate–final chain can be replayed alongside direct, random-intermediate and depth-matched controls, with paired changes in return and in the ordering of the original teachers.
+
+- [ ] **131. Interpret transfer and successive judgments.**
+  - After 126–130, compare conventional winning, alternative teachers, opposed goals, specialists and shared training. Where do advantages persist, grow, reverse or shrink after another generation?
+  - **Done when** a plain-language phase report and claim-ledger entry identify each supported comparison, its uncertainty, population, alternative explanation and limiting case. Link the evidence to Value Logic's question about judging judges.
+
+## Checkpoint J — What makes a reward a useful teacher?
+
+- [ ] After 131, independently replay a selection fixed before the review, including a difficult target family, matched controls and a three-generation chain. Trace each headline to individual runs, family weights, denominators and paired uncertainty. Account for every planned comparison and any loss of precision.
+- [ ] Publish the checkpoint decision, the strongest supported interpretation, a counterexample or limiting condition and open obligations. Record which findings enter the final papers. Completion depends on answering the questions and documenting scope, irrespective of which reward ranks first or how closely the ranks cluster. Set the next task to 110 and stop.
+
+---
+
+# Phase X — Synthesis, release, and future branches
+
+Begin after Checkpoint J. Tasks 110–117 retain their original identities and order. Include Phase IX evidence in the ledger, benchmark, empirical paper and audit.
 
 - [ ] **110. Reconcile the complete claim ledger.**
   - Give every atomic claim a final current disposition, scope, evidence, and next experiment or proof obligation.
