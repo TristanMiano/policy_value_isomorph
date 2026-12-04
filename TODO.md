@@ -8,6 +8,8 @@ Last updated 2026-12-03
 
 A completed detour tested learning a discounted whole-game value directly from a frozen original's moves in tic-tac-toe and Connect Four. It includes exact reward comparisons, held-out move agreement, external game outcomes and a control for who moves last. [Findings and reproduction](experiments/inverse_value/README.md)
 
+Carry all tested methods and controls forward as available comparisons. In both games the two board-scoring methods that estimate a complete game's expected score copied fewer moves and won more games on average than the line-pattern network trained on immediate move counts. The size of the difference depends on the game and on which direct method is used as the reference. [Paired differences and method catalog](experiments/inverse_value/README.md#how-much-did-planning-change-copying-and-winning)
+
 Von Neumann–Morgenstern (VNM) selection compares moves by the expected score of complete games. The supplied-outcome standard combines game results with learned move frequencies and considers four possible opponents. Keep direct selection (the highest immediate fitted frequency), the VNM comparison scoring games entirely from visits, and games against an exact copy of the tested player in reports. [Win-rate standard, matched comparisons and reproduction](experiments/win_selection/README.md)
 
 Complete exactly one numbered task or one checkpoint per focused work session unless Tristan explicitly requests a larger batch. Preserve completed history, record negative results, and treat checkpoint revisions as part of the research rather than as administrative cleanup.
