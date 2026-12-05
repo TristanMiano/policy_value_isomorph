@@ -1,0 +1,13 @@
+{
+  "first": 148,
+  "last": 371,
+  "n": 224,
+  "pooled_n": 272,
+  "initial_confirmation": [
+    100,
+    147
+  ],
+  "precision_basis": "Disjoint 48-group confirmation. Use every remaining group in the original three-game study.",
+  "projected_maximum_individual_95pct_halfwidth_paired_prize": 0.000806387734415909,
+  "projected_maximum_individual_95pct_halfwidth_percent_beaten": 3.8245233873283833
+}

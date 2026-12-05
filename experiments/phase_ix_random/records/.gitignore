@@ -1,0 +1,4 @@
+# Replication groups are distributed in archives. Existing pilot and first-study
+# records are tracked individually; newly regenerated loose files are caches.
+*/b*.npz
+*/*.part.zip

@@ -1,0 +1,29 @@
+{
+  "tictactoe": {
+    "structured_rank": 1.0,
+    "structured_rank_by_stage": {
+      "initial": 1.0,
+      "replication": 1.0,
+      "pooled": 1.0
+    },
+    "largest_job_difference": 0.0
+  },
+  "connect4": {
+    "structured_rank": 2.0,
+    "structured_rank_by_stage": {
+      "initial": 4.0,
+      "replication": 2.0,
+      "pooled": 2.0
+    },
+    "largest_job_difference": 0.0
+  },
+  "reversi4": {
+    "structured_rank": 18.0,
+    "structured_rank_by_stage": {
+      "initial": 8.0,
+      "replication": 19.0,
+      "pooled": 18.0
+    },
+    "largest_job_difference": 0.0
+  }
+}
